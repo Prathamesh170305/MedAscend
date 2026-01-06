@@ -1,0 +1,37 @@
+# --- PYTHON & VIRTUAL ENVIRONMENTS ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# --- ENVIRONMENT VARIABLES (CRITICAL SECURITY) ---
+# Ignores .env files in ALL subfolders automatically
+.env
+
+# --- DATABASES & STORAGE ---
+# Ignore the huge vector database files
+Data_Extraction/chroma_db_storage/
+*/chroma_db_storage/
+
+# Ignore temporary notebook databases (ephemeral data)
+Notebook_System/temp_notebook_data/
+*/temp_notebook_data/
+
+# --- IDE & OS SETTINGS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- STREAMLIT SPECIFIC ---
+.streamlit/secrets.toml
+# Keep config.toml if you have theme settings, otherwise ignore .streamlit/
+
+# --- LOGS & TEMP FILES ---
+*.log
+*.tmp
+temp/
