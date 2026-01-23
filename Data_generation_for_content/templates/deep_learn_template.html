@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.topic_name }}</title>
+    <style>
+        /* --- EMBED LOCAL VARIABLE FONT --- */
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: normal;
+            font-style: normal;
+        }
+        
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        /* --- PAGE LAYOUT --- */
+        @page {
+            size: A4;
+            margin: 1.5cm;
+            @bottom-center {
+                content: "Page " counter(page);
+                font-family: 'Handwriting', cursive;
+                font-size: 12pt;
+                color: #888;
+            }
+        }
+
+        body {
+            font-family: 'Handwriting', cursive, sans-serif;
+            font-size: 16pt; /* Increased for readability */
+            line-height: 1.3;
+            color: #2c3e50;
+        }
+
+        /* --- HEADERS --- */
+        .header-section {
+            border-bottom: 4px solid #f39c12; /* Thick marker line */
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+        }
+
+        h1.main-title {
+            color: #d35400;
+            font-size: 36pt; /* Big marker title */
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .meta-info {
+            font-size: 14pt;
+            color: #7f8c8d;
+            font-weight: bold;
+            margin-top: 5px;
+            display: flex;
+            gap: 20px;
+        }
+
+        h2 {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Hand-drawn shape */
+            font-size: 22pt;
+            margin-top: 30px;
+            display: inline-block;
+        }
+
+        h3 {
+            color: #16a085;
+            border-bottom: 2px dashed #1abc9c;
+            display: inline-block;
+            margin-top: 0;
+        }
+
+        /* --- VIGNETTE BOX (Sticky Note Style) --- */
+        .vignette-box {
+            background-color: #e8f6f3;
+            border: 2px solid #1abc9c;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+        .job-tag {
+            background-color: #fff;
+            border: 1px solid #16a085;
+            padding: 8px;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        /* --- TABLES (Hand-drawn grid look) --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14pt;
+        }
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 8px;
+            text-align: left;
+            border: 2px solid #2c3e50;
+        }
+        td {
+            border: 1px solid #7f8c8d;
+            padding: 8px;
+            vertical-align: top;
+        }
+        .bold-term {
+            font-weight: bold;
+            color: #c0392b;
+        }
+        .memory-col {
+            color: #8e44ad;
+            font-weight: bold;
+        }
+        tr:nth-child(even) { background-color: #f4f6f7; }
+        .highlight-row { background-color: #fff9c4 !important; } /* Yellow highlighter */
+
+        /* --- FLOWCHARTS & DIAGRAMS --- */
+        .flowchart-container {
+            border: 3px solid #2980b9;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 20px 0;
+            text-align: center;
+            background-color: #fff;
+        }
+        .diagram-img {
+            max-width: 95%;
+            height: auto;
+            margin-top: 10px;
+        }
+        .box-title {
+            background-color: #2980b9;
+            color: white;
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* --- COMPARISON TABLES --- */
+        .comparison-container {
+            margin: 20px 0;
+            border: 2px solid #d35400;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        .comparison-container .box-title {
+            background-color: #d35400;
+        }
+
+        /* --- MLI BOX --- */
+        .mli-box {
+            background-color: #fdf2e9;
+            border-left: 5px solid #d35400;
+            padding: 10px;
+            margin: 15px 0;
+        }
+        .mli-box ul { margin: 5px 0 0 20px; padding: 0; }
+
+        /* --- FACT BOX --- */
+        .fact-box {
+            background-color: #fffde7; /* Post-it yellow */
+            border: 1px solid #f1c40f;
+            padding: 10px;
+            margin: 15px 0;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            transform: rotate(-1deg); /* Slight tilt for handwritten feel */
+        }
+        .fact-box h4 {
+            margin: 0 0 5px 0;
+            color: #f39c12;
+            border-bottom: 1px dashed #f39c12;
+        }
+
+        /* --- TRAP ALERTS --- */
+        .trap-section {
+            margin-top: 30px;
+            border: 3px solid #c0392b;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #fff5f5;
+        }
+        .trap-section h2 {
+            background-color: #c0392b;
+            margin-top: 0;
+            font-size: 20pt;
+        }
+        .trap-item {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #c0392b;
+        }
+        .trap-label { color: #c0392b; font-weight: bold; font-size: 18pt; }
+        .truth-label { color: #27ae60; font-weight: bold; font-size: 18pt; }
+
+        /* UTILS */
+        .page-break-inside-avoid { page-break-inside: avoid; }
+
+    </style>
+</head>
+<body>
+
+    <div class="header-section">
+        <h1 class="main-title">{{ data.topic_name }}</h1>
+        <div class="meta-info">
+            <span>⏱️ {{ data.duration }}</span>
+            <span>💀 DEEP LEARN MODE v7.1</span>
+        </div>
+    </div>
+
+    <div class="vignette-box">
+        <h3>🎬 THE SCENE</h3>
+        <p>{{ data.clinical_vignette.scene }}</p>
+        <div class="job-tag">
+            <strong>👨‍⚕️ YOUR JOB TODAY:</strong> {{ data.clinical_vignette.job_today }}
+        </div>
+    </div>
+
+    <h2>📖 Visual Dictionary</h2>
+    <table class="dictionary-table">
+        <thead>
+            <tr>
+                <th>Term</th>
+                <th>Meaning (Textbook)</th>
+                <th>💡 Memory Tip</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in data.visual_dictionary %}
+            <tr>
+                <td class="bold-term">{{ item.term }}</td>
+                <td>{{ item.meaning }}</td>
+                <td class="memory-col">{{ item.memory_tip }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    {% for block in data.content_blocks %}
+        
+        {% if block.type == "mechanism_flowchart" %}
+        <div class="flowchart-container page-break-inside-avoid">
+            <div class="box-title">⚙️ MECHANISM: {{ block.title }}</div>
+            <div class="img-wrapper">
+                <img src="file://{{ block.image_path }}" class="diagram-img">
+            </div>
+        </div>
+
+        {% elif block.type == "comparison_table" %}
+        <div class="comparison-container page-break-inside-avoid">
+            <div class="box-title">🔄 {{ block.title }}</div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>{{ block.columns[0] }}</th>
+                        <th>{{ block.columns[1] }}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in block.rows %}
+                    <tr class="{% if row.is_key_diff %}highlight-row{% endif %}">
+                        <td>{{ row.param }}</td>
+                        <td>{{ row.val_a }}</td>
+                        <td>{{ row.val_b }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% elif block.type == "mli_box" %}
+        <div class="mli-box page-break-inside-avoid">
+            <div class="box-title">⚖️ {{ block.title }}</div>
+            <ul>
+                {% for point in block.points %}
+                <li>{{ point }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        
+        {% elif block.type == "fact_box" %}
+        <div class="fact-box page-break-inside-avoid">
+            <h4>{{ block.title }}</h4>
+            <ul>
+                {% for item in block.content %}
+                <li>{{ item }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        {% endif %}
+    {% endfor %}
+
+    <div class="trap-section page-break-inside-avoid">
+        <h2>❌ TRAP ALERTS & COMPLETENESS</h2>
+        {% for trap in data.trap_alerts %}
+        <div class="trap-item">
+            <span class="trap-label">TRAP:</span> {{ trap.trap }}<br>
+            <span class="truth-label">TRUTH:</span> {{ trap.truth }}
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>

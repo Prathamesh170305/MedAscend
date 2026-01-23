@@ -1,0 +1,126 @@
+@page {
+    size: A4;
+    margin: 1.5cm;
+    @bottom-center {
+        content: "Page " counter(page);
+        font-family: 'Helvetica', sans-serif;
+        font-size: 9pt;
+        color: #666;
+    }
+}
+
+body {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    color: #333;
+    line-height: 1.5;
+    font-size: 11pt;
+}
+
+/* HEADER */
+.header-section {
+    border-bottom: 3px solid #000;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+.main-title {
+    font-size: 24pt;
+    text-transform: uppercase;
+    color: #1a237e; /* Deep Blue */
+    margin: 0;
+}
+.meta-info {
+    font-weight: bold;
+    color: #d32f2f; /* Dark Red */
+    display: flex;
+    justify-content: space-between;
+}
+
+/* VIGNETTE */
+.vignette-box {
+    background-color: #f3f3f3;
+    border-left: 5px solid #2e7d32; /* Green */
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+}
+.job-tag {
+    margin-top: 10px;
+    background: #fff;
+    padding: 5px;
+    border: 1px dashed #2e7d32;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+th {
+    background-color: #1565c0; /* Blue header */
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+.memory-col {
+    background-color: #fff9c4; /* Pale Yellow */
+    font-style: italic;
+}
+.highlight-row {
+    background-color: #fff3e0; /* Pale Orange for Key Diffs */
+    font-weight: bold;
+}
+
+/* BOXES */
+.box-title {
+    background-color: #000;
+    color: #ffd700; /* Gold Text */
+    padding: 5px 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px 5px 0 0;
+}
+.flowchart-container, .comparison-container, .mli-box {
+    border: 2px solid #000;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    background: #fff;
+}
+.mli-box {
+    border-color: #d32f2f;
+}
+.mli-box .box-title {
+    background-color: #d32f2f;
+    color: #fff;
+}
+.img-wrapper {
+    text-align: center;
+    padding: 15px;
+}
+.diagram-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TRAPS */
+.trap-section {
+    margin-top: 30px;
+    border-top: 2px dashed #000;
+    padding-top: 20px;
+}
+.trap-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #ffebee; /* Light Red */
+    border-left: 4px solid #b71c1c;
+}
+.trap-label { color: #b71c1c; font-weight: bold; }
+.truth-label { color: #1b5e20; font-weight: bold; }
+
+.page-break-inside-avoid {
+    page-break-inside: avoid;
+}

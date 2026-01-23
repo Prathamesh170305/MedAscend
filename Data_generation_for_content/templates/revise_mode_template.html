@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.topic_name }} - Revise Mode</title>
+    <style>
+        /* --- EMBED LOCAL VARIABLE FONT --- */
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        /* --- PAGE SETTINGS --- */
+        @page {
+            size: A4;
+            margin: 1cm;
+            @bottom-center {
+                content: "Revise Mode | Page " counter(page);
+                font-family: 'Handwriting', cursive;
+                font-size: 12pt;
+                color: #888;
+            }
+        }
+
+        /* --- GLOBAL STYLES --- */
+        body {
+            font-family: 'Handwriting', cursive, sans-serif;
+            font-size: 15pt; /* Increased for handwritten readability */
+            color: #222;
+            line-height: 1.25;
+        }
+
+        /* --- HEADERS --- */
+        h1 {
+            font-size: 28pt;
+            color: #c0392b; /* Urgent Red */
+            border-bottom: 3px solid #c0392b;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        h2 {
+            background-color: #2c3e50;
+            color: white;
+            font-size: 18pt;
+            padding: 5px 12px;
+            margin-top: 20px;
+            /* Sketchy border radius */
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+            text-transform: uppercase;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        /* --- DEFINITIONS (2-Column) --- */
+        .def-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            font-size: 14pt;
+            margin-bottom: 20px;
+        }
+        .def-item {
+            border-bottom: 1px dashed #7f8c8d;
+            padding-bottom: 4px;
+        }
+        .term { 
+            font-weight: bold; 
+            color: #2980b9; 
+            font-size: 16pt;
+        }
+
+        /* --- RAPID BLOCKS (Hand-drawn Boxes) --- */
+        .rapid-block {
+            border: 2px solid #2c3e50;
+            /* Hand-drawn box effect */
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+            background-color: #fff;
+            overflow: hidden; /* Keeps content inside rounded corners */
+        }
+        .block-header {
+            background-color: #ecf0f1;
+            padding: 6px 12px;
+            font-weight: bold;
+            font-size: 16pt;
+            border-bottom: 2px solid #2c3e50;
+            color: #2c3e50;
+        }
+        .block-content {
+            padding: 8px 12px;
+            font-size: 14pt;
+        }
+        .block-content ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .block-content li {
+            margin-bottom: 4px;
+        }
+
+        /* --- TABLES --- */
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            font-size: 14pt; 
+            margin: 15px 0; 
+        }
+        th { 
+            background: #95a5a6; 
+            color: white; 
+            padding: 6px; 
+            text-align: left; 
+            font-size: 15pt;
+            border: 1px solid #2c3e50;
+        }
+        td { 
+            border: 1px solid #7f8c8d; 
+            padding: 6px; 
+            vertical-align: top;
+        }
+        tr:nth-child(even) { background: #f4f6f7; }
+
+        /* --- TRAP ALERTS (Urgent Look) --- */
+        .trap-box {
+            border: 3px solid #c0392b;
+            background: #fdedec;
+            padding: 10px;
+            margin: 15px 0;
+            font-size: 14pt;
+            border-radius: 5px;
+            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+        .trap-item {
+            margin-bottom: 6px;
+            border-bottom: 1px dashed #c0392b;
+            padding-bottom: 4px;
+        }
+        .trap-item:last-child { border-bottom: none; }
+
+        /* --- Q&A SECTION --- */
+        .qa-table td.answer { 
+            color: #27ae60; /* Green ink */
+            font-weight: bold; 
+            background-color: #eafaf1;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <h1>⚡ {{ data.topic_name }} <span style="font-size: 18pt; color: #7f8c8d; text-transform: none; font-weight: normal;">(Rapid Review)</span></h1>
+    
+    <div class="def-container">
+        {% for def in data.definitions %}
+        <div class="def-item">
+            <span class="term">{{ def.term }}</span>: {{ def.text }} {{ def.stars }}
+        </div>
+        {% endfor %}
+    </div>
+
+    {% if data.rapid_blocks %}
+    <h2>⚡ Rapid Blocks (Scan Fast)</h2>
+    {% for block in data.rapid_blocks %}
+    <div class="rapid-block">
+        <div class="block-header">{{ block.title }}</div>
+        <div class="block-content">
+            <ul>
+                {% for line in block.lines %}
+                <li>{{ line | safe }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    {% if data.reference_data %}
+    <h2>🔢 Numbers & Mnemonics</h2>
+    <table>
+        <tr><th style="width: 25%">Category</th><th>Details</th></tr>
+        {% for ref in data.reference_data %}
+        <tr>
+            <td><strong>{{ ref.category }}</strong></td>
+            <td>{{ ref.content | safe }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endif %}
+
+    {% if data.traps %}
+    <h2>⚠️ Trap Alerts</h2>
+    <div class="trap-box">
+        {% for trap in data.traps %}
+        <div class="trap-item">
+            ❌ {{ trap.wrong }} &nbsp; ➡️ &nbsp; ✅ <strong>{{ trap.right }}</strong>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if data.qa_list %}
+    <h2>🎯 Self-Test</h2>
+    <table class="qa-table">
+        <thead>
+            <tr><th style="width: 60%;">❓ Question</th><th>✅ Answer</th></tr>
+        </thead>
+        <tbody>
+            {% for qa in data.qa_list %}
+            <tr>
+                <td>{{ qa.question }}</td>
+                <td class="answer">{{ qa.answer }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% endif %}
+
+</body>
+</html>

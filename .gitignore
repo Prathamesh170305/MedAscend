@@ -35,3 +35,9 @@ Thumbs.db
 *.log
 *.tmp
 temp/
+
+
+# --- GOOGLE CREDENTIALS ---
+Data_Extraction/token.json
+Data_Extraction/credentials.json
+*.json  # Optional: be careful if you have other json config files you DO want to keep

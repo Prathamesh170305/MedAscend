@@ -1,27 +1,33 @@
 import os
 import json
-from groq import Groq
+import sys
+from openai import OpenAI  # <--- CHANGED FROM GROQ
 from dotenv import load_dotenv
 
-# --- IMPORT LOCAL DATABASE ---
-from database import query_subject_db
+# --- SETUP PATHS TO FIND DATABASE ---
+current_dir = os.path.dirname(os.path.abspath(__file__))
+agents_path = os.path.join(current_dir, '..', 'Agents_to_chat')
+sys.path.append(agents_path)
+
+# --- IMPORT DATABASE ---
+try:
+    from database import query_subject_db
+except ImportError:
+    # Fallback if running from root
+    from Agents_to_chat.database import query_subject_db
 
 # --- LOAD API KEY ---
 load_dotenv() 
-api_key = os.getenv("GROQ_API_KEY")
+api_key = os.getenv("OPENAI_API_KEY")
 
+# Fallback path logic
 if not api_key:
-    current_dir = os.path.dirname(os.path.abspath(__file__))
-    agent_env_path = os.path.join(current_dir, '..', 'Agents', '.env')
+    agent_env_path = os.path.join(agents_path, '.env')
     load_dotenv(agent_env_path)
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = os.getenv("OPENAI_API_KEY")
 
-if not api_key:
-    raise ValueError("❌ CRITICAL ERROR: GROQ_API_KEY not found.")
-
-client = Groq(api_key=api_key)
-# We can use the 70B model safely now because JSON is easier for it
-MODEL_ID = "llama-3.1-8b-instant"
+client = OpenAI(api_key=api_key)
+MODEL_ID = "gpt-4o"  # Using Smart Model for complex logic
 
 def json_to_mermaid(data, map_type):
     """
@@ -36,11 +42,10 @@ def json_to_mermaid(data, map_type):
     mermaid_lines = [orientation]
     
     # 2. Add Nodes
-    # We create a dictionary to map IDs to Labels to ensure safe names
     # Syntax: NodeID[Label Text]
     for node in data.get("nodes", []):
         n_id = node['id'].replace(" ", "_") # Safety: No spaces in IDs
-        label = node['label'].replace("(", "").replace(")", "") # Safety: No Parens in Labels
+        label = node['label'].replace("(", "").replace(")", "").replace('"', '') # Safety
         mermaid_lines.append(f'    {n_id}["{label}"]')
 
     # 3. Add Edges
@@ -50,18 +55,19 @@ def json_to_mermaid(data, map_type):
         dst = edge['to'].replace(" ", "_")
         mermaid_lines.append(f'    {src} --> {dst}')
 
-    # 4. Join with Newlines (Python handles this perfectly)
     return "\n".join(mermaid_lines)
 
-def generate_mindmap_code(subject, topic, map_type):
+def generate_mindmap_code(subject, topic, map_type="Algorithm"):
     print(f"   [MindMap] Generating JSON for {subject}: {topic}")
 
+    # 1. Retrieve Context
     docs, metas = query_subject_db(subject, topic, n_results=10)
-    if not docs: return {"error": f"No data found for {topic}"}
+    if not docs: 
+        return {"error": f"No data found for {topic}"}
     
     context_text = "\n".join(docs[:5])
 
-    # Prompt requesting pure JSON
+    # 2. Prompt for JSON
     system_prompt = f"""
     You are a Medical Visualizer. Analyze the text and structure a diagram.
     
@@ -75,6 +81,8 @@ def generate_mindmap_code(subject, topic, map_type):
     3. Keep labels concise (2-5 words).
     4. "id" must be a single word (e.g., "Diagnosis", "Step1").
     5. Ensure the logic flows correctly for a '{map_type}'.
+    
+    IMPORTANT: Return ONLY valid JSON.
     """
 
     user_prompt = f"CONTEXT:\n{context_text}"
@@ -98,7 +106,7 @@ def generate_mindmap_code(subject, topic, map_type):
         
         # Convert JSON -> Mermaid String
         final_code = json_to_mermaid(data, map_type)
-        return final_code
+        return {"mermaid_code": final_code}
 
     except Exception as e:
         return {"error": str(e)}

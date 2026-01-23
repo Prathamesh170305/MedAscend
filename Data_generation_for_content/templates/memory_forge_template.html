@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.topic_name }} - Memory Forge</title>
+    <style>
+        /* --- EMBED LOCAL VARIABLE FONT --- */
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        /* --- PAGE SETTINGS --- */
+        @page {
+            size: A4;
+            margin: 1.5cm;
+            @bottom-center {
+                content: "Worksheet | Page " counter(page);
+                font-family: 'Handwriting', cursive;
+                font-size: 12pt;
+                color: #888;
+            }
+        }
+
+        /* --- GLOBAL STYLES --- */
+        body {
+            font-family: 'Handwriting', cursive, sans-serif;
+            font-size: 16pt; /* Large size for readability */
+            line-height: 1.5; /* Extra spacing for writing answers */
+            color: #2c3e50;
+        }
+
+        /* --- HEADER --- */
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #2c3e50;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        h1 {
+            margin: 0;
+            color: #d35400; /* Burnt Orange */
+            text-transform: uppercase;
+            font-size: 32pt;
+            font-weight: bold;
+        }
+        .sub-head {
+            color: #7f8c8d;
+            font-style: italic;
+            font-size: 16pt;
+            margin-top: 5px;
+        }
+
+        /* --- SECTION BOXES --- */
+        .section-box {
+            border: 2px solid #2c3e50; /* Look like pen ink */
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Hand-drawn effect */
+            padding: 5px;
+        }
+        
+        .section-title { 
+            background-color: #2c3e50; 
+            color: #fff; 
+            padding: 8px 15px; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            font-size: 18pt;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+            margin: -10px -10px 10px -5px; /* Offset title slightly */
+            display: inline-block;
+            transform: rotate(-1deg);
+        }
+        
+        .content-box { padding: 10px 15px; }
+
+        /* --- ITEMS & BLANKS --- */
+        ul { list-style: none; padding: 0; }
+        
+        li { 
+            margin-bottom: 12px; 
+            border-bottom: 1px dashed #bdc3c7; /* Notebook line */
+            padding-bottom: 5px;
+        }
+        
+        /* The blank line for writing */
+        .blank-line { 
+            display: inline-block; 
+            min-width: 120px; 
+            border-bottom: 2px dotted #2c3e50; 
+            margin: 0 5px;
+        }
+        
+        /* Hidden answer key (for printing worksheets) */
+        .answer { 
+            color: #27ae60; 
+            font-weight: bold; 
+            font-family: 'Handwriting'; 
+            /* To make answers visible for PDF generation, remove display:none 
+               Or keep it hidden if you want students to fill it out. 
+               Currently set to VISIBLE for the generated PDF so they can check. */
+            font-size: 14pt;
+        } 
+
+        /* --- RAPID FIRE GRID --- */
+        .grid-container { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 20px; 
+        }
+        
+        /* --- SCENARIOS --- */
+        .scenario-box { 
+            background: #fdf2e9; /* Light orange paper */
+            border-left: 4px solid #d35400; 
+            padding: 10px; 
+            margin-bottom: 15px; 
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+        }
+        .question { 
+            font-weight: bold; 
+            margin-top: 8px; 
+            color: #c0392b;
+        }
+
+        /* --- FOOTER SCORE --- */
+        .score-box { 
+            text-align: right; 
+            font-weight: bold; 
+            margin-top: 10px; 
+            color: #c0392b; 
+            font-size: 20pt;
+            transform: rotate(-2deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>🧠 {{ data.topic_name }}</h1>
+        <div class="sub-head">Memory Forge v6.0 | Active Recall Workout</div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">📝 Forge 1: Fill-in-the-Blanks</div>
+        <div class="content-box">
+            <ul>
+            {% for item in data.fill_in_blanks %}
+                <li>
+                    {{ item.question }} 
+                    <span style="float:right; color:#27ae60;">👉 <strong>{{ item.answer }}</strong></span>
+                </li>
+            {% endfor %}
+            </ul>
+            <div class="score-box">Score: ____ / {{ data.fill_in_blanks|length }}</div>
+        </div>
+    </div>
+
+    {% if data.mnemonics %}
+    <div class="section-box">
+        <div class="section-title">🎵 Forge 2: Mnemonic Expansion</div>
+        <div class="content-box">
+            <ul>
+            {% for m in data.mnemonics %}
+                <li>
+                    <strong style="color:#8e44ad; font-size:18pt;">{{ m.code }}</strong> = __________________________ 
+                    <br><span style="color:#888; font-size:12pt;">(Ans: {{ m.expansion }})</span>
+                </li>
+            {% endfor %}
+            </ul>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="section-box">
+        <div class="section-title">❌ Forge 3: Spot The Error</div>
+        <div class="content-box">
+            <ul>
+            {% for item in data.spot_error %}
+                <li>
+                    "{{ item.statement }}"
+                    <br>
+                    Ans: <strong style="color:#c0392b;">{{ "TRUE" if item.is_correct else "FALSE" }}</strong> 
+                    {% if not item.is_correct %} &mdash; <em style="color:#27ae60;">{{ item.correction }}</em>{% endif %}
+                </li>
+            {% endfor %}
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">⚡ Forge 4: Rapid Fire</div>
+        <div class="content-box grid-container">
+            {% for item in data.rapid_fire %}
+            <div>
+                Q: {{ item.question }}<br>
+                A: <strong style="color:#27ae60;">{{ item.answer }}</strong>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">🎯 Forge 12: Clinical Scenarios</div>
+        <div class="content-box">
+            {% for item in data.scenarios %}
+            <div class="scenario-box">
+                <em style="color:#555;">"{{ item.scenario }}"</em>
+                <div class="question">❓ {{ item.question }}</div>
+                <div style="margin-top:5px; color:#27ae60;">✅ Ans: <strong>{{ item.answer }}</strong></div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+</body>
+</html>

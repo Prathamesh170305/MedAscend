@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ data.topic_name }} - Exam Intelligence</title>
+    <style>
+        /* --- EMBED LOCAL VARIABLE FONT --- */
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: normal;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Handwriting';
+            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        /* --- PAGE SETTINGS --- */
+        @page {
+            size: A4;
+            margin: 1cm;
+            @bottom-center {
+                content: "Page " counter(page);
+                font-family: 'Handwriting', cursive;
+                font-size: 12pt;
+                color: #888;
+            }
+        }
+
+        /* --- GLOBAL STYLES --- */
+        body {
+            font-family: 'Handwriting', cursive, sans-serif;
+            font-size: 15pt; /* Compact but legible for cheat sheet */
+            line-height: 1.2;
+            color: #222;
+        }
+
+        /* --- HEADER --- */
+        .header {
+            border: 3px solid #2c3e50;
+            background-color: #fdfefe;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Sketchy box */
+        }
+        h1 {
+            margin: 0;
+            font-size: 28pt;
+            text-transform: uppercase;
+            color: #c0392b; /* Urgent red marker */
+            letter-spacing: 1px;
+        }
+        .sub-head {
+            font-size: 14pt;
+            color: #f39c12;
+            margin-top: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* --- INTEL BOXES --- */
+        .intel-box {
+            border: 2px solid #2c3e50;
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+            background-color: #fff;
+            border-radius: 5px;
+        }
+        .intel-title {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 5px 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 16pt;
+            border-bottom: 2px solid #2c3e50;
+        }
+        .intel-content {
+            padding: 10px;
+        }
+
+        /* --- YIELD ANALYSIS --- */
+        .yield-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            background: #e74c3c;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+            font-size: 14pt;
+            transform: rotate(-2deg); /* Sticker look */
+        }
+        
+        /* --- PYQs --- */
+        .pyq-item {
+            border-bottom: 1px dashed #7f8c8d;
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+        }
+        .pyq-meta {
+            font-size: 12pt;
+            color: #d35400;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+        .pyq-question {
+            font-weight: bold;
+            margin-bottom: 3px;
+            color: #2c3e50;
+        }
+        .pyq-answer {
+            color: #27ae60; /* Green marker */
+            font-weight: bold;
+            font-size: 16pt;
+        }
+        .pyq-trap {
+            background: #fdedec;
+            border-left: 4px solid #c0392b;
+            padding: 5px;
+            font-size: 13pt;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* --- TABLES (Hand-drawn look) --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14pt;
+        }
+        th {
+            background: #95a5a6;
+            color: white;
+            padding: 5px;
+            text-align: left;
+            border: 1px solid #2c3e50;
+        }
+        td {
+            border: 1px solid #bdc3c7;
+            padding: 5px;
+        }
+        .keyword-row:nth-child(even) { background: #f2f3f4; }
+
+        /* --- NUMBER HOTLIST --- */
+        .hotlist-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dotted #333;
+            padding: 4px 0;
+        }
+        .hotlist-val {
+            font-weight: bold;
+            color: #d35400; /* Orange highlighter */
+            font-size: 16pt;
+        }
+
+        /* --- VIGNETTES --- */
+        .vignette-box {
+            background: #eafaf1; /* Light green paper */
+            border: 2px solid #27ae60;
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: 14pt;
+            border-radius: 0px 15px 0px 15px; /* Folded corner look */
+        }
+        .vignette-step {
+            margin-left: 10px;
+            border-left: 3px solid #27ae60;
+            padding-left: 8px;
+            margin-top: 4px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>📊 {{ data.topic_name }}</h1>
+        <div class="sub-head">Exam Intelligence v8.0 | Unfair Advantage</div>
+    </div>
+
+    <div class="intel-box">
+        <div class="intel-title">📊 INTEL 1: Topic Yield Analysis</div>
+        <div class="intel-content">
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size: 14pt;">
+                <span>Rating: <span class="yield-badge">{{ data.yield_analysis.rating }}</span></span>
+                <span>Expected Qs: <strong>{{ data.yield_analysis.expected_qs }}</strong></span>
+                <span>Trend: <strong>{{ data.yield_analysis.trend }}</strong></span>
+            </div>
+            <table>
+                <tr>
+                    <th style="width: 50%;">Subtopic</th>
+                    <th>Yield %</th>
+                    <th>Priority</th>
+                </tr>
+                {% for sub in data.yield_analysis.subtopics %}
+                <tr>
+                    <td>{{ sub.name }}</td>
+                    <td>{{ sub.percent }}</td>
+                    <td>{{ sub.priority }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+
+    <div class="intel-box">
+        <div class="intel-title">🔄 INTEL 3: Verified Repeat PYQs</div>
+        <div class="intel-content">
+            {% for pyq in data.pyqs %}
+            <div class="pyq-item">
+                <div class="pyq-meta">📅 {{ pyq.exam }}</div>
+                <div class="pyq-question">Q: {{ pyq.question }}</div>
+                <div style="margin-left: 15px; font-size: 13pt; color: #555;">
+                    <div>A) {{ pyq.options.A }}</div>
+                    <div>B) {{ pyq.options.B }}</div>
+                    <div>C) {{ pyq.options.C }}</div>
+                    <div>D) {{ pyq.options.D }}</div>
+                </div>
+                <div style="margin-top:5px;">✅ Ans: <span class="pyq-answer">{{ pyq.correct_option }}</span></div>
+                {% if pyq.trap_alert %}
+                <div class="pyq-trap">⚠️ TRAP: {{ pyq.trap_alert }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="intel-box">
+        <div class="intel-title">🎯 INTEL 4: Keyword Triggers</div>
+        <div class="intel-content">
+            <table>
+                <tr>
+                    <th style="width: 40%;">👁️ See Keyword</th>
+                    <th>✅ Answer Is</th>
+                </tr>
+                {% for kw in data.keywords %}
+                <tr class="keyword-row">
+                    <td>{{ kw.trigger }}</td>
+                    <td><strong>{{ kw.target }}</strong></td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+
+    <div class="intel-box">
+        <div class="intel-title">🔢 INTEL 8: Number Hotlist (Indian Data)</div>
+        <div class="intel-content">
+            {% for num in data.numbers %}
+            <div class="hotlist-item">
+                <span>{{ num.label }}</span>
+                <span class="hotlist-val">{{ num.value }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="intel-box">
+        <div class="intel-title">🏥 INTEL 9: Clinical Vignette Patterns</div>
+        <div class="intel-content">
+            {% for pat in data.vignettes %}
+            <div class="vignette-box">
+                <strong style="color: #27ae60; font-size: 16pt;">{{ pat.name }}</strong>
+                <div style="font-style:italic; margin:4px 0; color: #555;">"{{ pat.typical_text }}"</div>
+                <div class="vignette-step">1. Spot: <strong>{{ pat.keywords }}</strong></div>
+                <div class="vignette-step">2. Diagnose: <strong>{{ pat.diagnosis }}</strong></div>
+                <div class="vignette-step">3. Confirm: {{ pat.confirmation }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+</body>
+</html>
