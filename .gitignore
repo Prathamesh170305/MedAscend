@@ -7,7 +7,7 @@ env/
 .venv/
 *.egg-info/
 .pytest_cache/
-.gitignore
+
 
 # --- ENVIRONMENT VARIABLES (CRITICAL SECURITY) ---
 # Ignores .env files in ALL subfolders automatically
