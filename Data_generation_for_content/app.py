@@ -61,6 +61,31 @@ def extract_text_from_pdf(pdf_path, start_page, end_page):
     except Exception as e:
         raise Exception(f"Error reading PDF: {e}")
 
+def extract_text_from_upload(uploaded_file):
+    """
+    Extracts text from a directly uploaded Streamlit file object.
+    """
+    try:
+        # Save temp file to read with PyMuPDF
+        temp_path = os.path.join(SOURCE_PDF_DIR, "temp_marrow_upload.pdf")
+        with open(temp_path, "wb") as f:
+            f.write(uploaded_file.getbuffer())
+            
+        doc = fitz.open(temp_path)
+        text = ""
+        for page in doc:
+            text += page.get_text("text") + "\n\n"
+        
+        # Clean up temp file
+        doc.close()
+        if os.path.exists(temp_path):
+            os.remove(temp_path)
+            
+        return text
+    except Exception as e:
+        st.error(f"Error reading Marrow PDF: {e}")
+        return "MARROW NOTES NOT PROVIDED"
+
 def create_topic_folder(topic_name):
     """Creates the output directory structure automatically."""
     safe_name = topic_name.strip().replace(" ", "_")
@@ -78,9 +103,10 @@ def main():
 
     # Sidebar for Inputs
     with st.sidebar:
-        st.header("1. Select Source")
+        st.header("1. Source Material")
         
-        # 1. Select Textbook
+        # A. PRIMARY TEXTBOOK (The Source of Truth)
+        st.subheader("A. Textbook (Primary Source)")
         pdf_files = get_pdf_list()
         if not pdf_files:
             st.error(f"❌ No PDFs found in `{SOURCE_PDF_DIR}`")
@@ -89,13 +115,18 @@ def main():
             
         selected_pdf = st.selectbox("📚 Choose Textbook", pdf_files)
         
-        # 2. Page Range
+        # Page Range for Textbook
         st.info("💡 **Anti-Hallucination Protocol:** Specify exact page range.")
         col1, col2 = st.columns(2)
         with col1:
             start_page = st.number_input("Start Page", min_value=1, value=1)
         with col2:
             end_page = st.number_input("End Page", min_value=1, value=5)
+
+        # B. MARROW NOTES (The Style Reference)
+        st.subheader("B. Marrow Notes (Style Ref)")
+        st.info("Upload coaching notes here for formatting inspiration only. Facts come from the textbook.")
+        marrow_file = st.file_uploader("Upload Marrow PDF (Optional)", type="pdf", key="marrow")
 
         st.markdown("---")
         st.header("2. Topic Details")
@@ -111,7 +142,7 @@ def main():
         # Step 0: Extraction
         with st.status("🏗️ Initializing Content Engine...", expanded=True) as status:
             
-            # --- 0. EXTRACT TEXT ---
+            # --- 0. EXTRACT TEXT (TEXTBOOK) ---
             st.write(f"🔍 Reading **{selected_pdf}** (Pages {start_page}-{end_page})...")
             try:
                 raw_text = extract_text_from_pdf(pdf_path, start_page, end_page)
@@ -119,7 +150,14 @@ def main():
                     status.update(label="⚠️ Extraction Failed!", state="error")
                     st.error("Text extracted is too short (<100 chars). Is this PDF scanned (image-only)? Try OCR.")
                     return
-                st.write(f"✅ Extracted {len(raw_text)} characters.")
+                st.write(f"✅ Extracted {len(raw_text)} characters from Textbook.")
+                
+                # --- EXTRACT TEXT (MARROW) ---
+                raw_marrow = "MARROW NOTES NOT PROVIDED"
+                if marrow_file:
+                    st.write("🎨 Extracting Marrow style reference...")
+                    raw_marrow = extract_text_from_upload(marrow_file)
+                    st.write(f"✅ Extracted {len(raw_marrow)} characters from Marrow notes.")
                 
                 # Create Folder
                 topic_path, diagrams_path = create_topic_folder(topic_name)
@@ -141,7 +179,8 @@ def main():
 
                 # 1. DEEP LEARN MODE
                 st.write("🧠 **[1/5] Running Deep Learn Mode** (Source of Truth)...")
-                dl_data = s1_deep_learn.run(topic_name, raw_text, topic_path, diagrams_path)
+                # UPDATED: Passing both raw_text (textbook) and raw_marrow
+                dl_data = s1_deep_learn.run(topic_name, raw_text, raw_marrow, topic_path, diagrams_path)
                 
                 if dl_data:
                     st.write("✅ Deep Learn Generated.")

@@ -1,0 +1,16 @@
+graph TD
+    A[Information/Complaint] --> B[Registrar submits to President]
+    B --> C[Sub-committee/Executive Committee]
+    C --> D{Prima facie case?}
+    D -->|No| E[Complainant informed]
+    D -->|Yes| F[Notice to practitioner]
+    F --> G[Hearing with both parties]
+    G --> H[Vote: Charge proved?]
+    H -->|No| I[Case dismissed]
+    H -->|Yes| J[Vote: Remove or Warn?]
+    J --> K[Name removed/Warning]
+    style A fill:#ff6b6b,color:#fff
+    style K fill:#4ecdc4,color:#fff
+    style D fill:#ffd93d
+    style H fill:#ffd93d
+    style J fill:#ffd93d

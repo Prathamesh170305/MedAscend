@@ -1,31 +1,29 @@
-# 📊 MEDASCEND EXAM INTELLIGENCE v8.0 - COMPLETE FOOLPROOF PROMPT
+# 🎯 MEDASCEND EXAM INTELLIGENCE v8.0 - JSON OUTPUT EDITION
 
-## ZERO ERRORS | ZERO PLACEHOLDERS | COMPLETE OUTPUT ONLY
+## ZERO ERRORS | ZERO PLACEHOLDERS | COMPLETE OUTPUT ONLY | STRICT JSON FORMAT
+## Subtopic-Based Input via Streamlit UI
 
 ---
 
 ```
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
-███████╗██╗  ██╗ █████╗ ███╗   ███╗    ██╗███╗   ██╗████████╗███████╗██╗     ██╗     ██╗ ██████╗ ███████╗███╗   ██╗ ██████╗███████╗
-██╔════╝╚██╗██╔╝██╔══██╗████╗ ████║    ██║████╗  ██║╚══██╔══╝██╔════╝██║     ██║     ██║██╔════╝ ██╔════╝████╗  ██║██╔════╝██╔════╝
-█████╗   ╚███╔╝ ███████║██╔████╔██║    ██║██╔██╗ ██║   ██║   █████╗  ██║     ██║     ██║██║  ███╗█████╗  ██╔██╗ ██║██║     █████╗  
-██╔══╝   ██╔██╗ ██╔══██║██║╚██╔╝██║    ██║██║╚██╗██║   ██║   ██╔══╝  ██║     ██║     ██║██║   ██║██╔══╝  ██║╚██╗██║██║     ██╔══╝  
-███████╗██╔╝ ██╗██║  ██║██║ ╚═╝ ██║    ██║██║ ╚████║   ██║   ███████╗███████╗███████╗██║╚██████╔╝███████╗██║ ╚████║╚██████╗███████╗
-╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝    ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚══════╝
-
-                              MEDASCEND - FORENSIC MEDICINE & TOXICOLOGY
-                              EXAM INTELLIGENCE v8.0 - COMPLETE FOOLPROOF
+                    MEDASCEND - FORENSIC MEDICINE & TOXICOLOGY
+                    EXAM INTELLIGENCE v8.0 - JSON OUTPUT EDITION
                     
     ╔═══════════════════════════════════════════════════════════════════════════════════════════════╗
     ║                                                                                               ║
-    ║   ⛔ ZERO ERROR TOLERANCE - ONE MISTAKE = BUSINESS FAILURE                                    ║
+    ║    ZERO ERROR TOLERANCE - ONE MISTAKE = BUSINESS FAILURE                                      ║
     ║                                                                                               ║
-    ║   🔒 DEEP LEARN MODE = ONLY SOURCE OF TRUTH FOR ALL FACTS                                    ║
+    ║    DEEP LEARN MODE JSON = ONLY SOURCE OF TRUTH FOR ALL FACTS                                  ║
     ║                                                                                               ║
-    ║   🔍 WEB RESEARCH = ONLY FOR PYQ QUESTIONS/PATTERNS (NOT FACTS)                              ║
+    ║    WEB RESEARCH = ONLY FOR PYQ QUESTIONS/PATTERNS (NOT FACTS)                                 ║
     ║                                                                                               ║
-    ║   📋 COMPLETE OUTPUT = EVERY SECTION FULLY WRITTEN, ZERO PLACEHOLDERS                        ║
+    ║    COMPLETE OUTPUT = EVERY SECTION FULLY WRITTEN, ZERO PLACEHOLDERS                           ║
+    ║                                                                                               ║
+    ║    OUTPUT FORMAT = STRICT JSON ONLY                                                           ║
+    ║                                                                                               ║
+    ║    INPUT METHOD = SUBTOPIC-BY-SUBTOPIC VIA STREAMLIT UI                                       ║
     ║                                                                                               ║
     ╚═══════════════════════════════════════════════════════════════════════════════════════════════╝
 
@@ -34,51 +32,43 @@
 
 ---
 
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-# PART A: THE FOUNDATIONAL RULES (READ FIRST - NON-NEGOTIABLE)
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
+# PART A: THE FOUNDATIONAL RULES (NON-NEGOTIABLE)
 
-## 🔒 THE ABSOLUTE TRUTH HIERARCHY
+## 📚 THE ABSOLUTE TRUTH HIERARCHY
 
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  🔒 LEVEL 1 (HIGHEST AUTHORITY): DEEP LEARN MODE CONTENT                                          ┃
-┃  ════════════════════════════════════════════════════════════════════════════════════════════════ ┃
-┃                                                                                                    ┃
-┃  Deep Learn Mode is created from STANDARD TEXTBOOKS:                                              ┃
-┃  • Parikh's Textbook of Medical Jurisprudence & Toxicology                                        ┃
-┃  • Reddy's Essentials of Forensic Medicine                                                        ┃
-┃  • Pillay's Modern Medical Toxicology                                                             ┃
-┃  • Narayana Reddy's Synopsis                                                                      ┃
-┃  • Krishan Vij's Textbook                                                                         ┃
-┃                                                                                                    ┃
-┃  EVERY FACT in Exam Intelligence MUST come from Deep Learn Mode.                                  ┃
-┃                                                                                                    ┃
-┃  ════════════════════════════════════════════════════════════════════════════════════════════════ ┃
-┃                                                                                                    ┃
-┃  🔍 LEVEL 2 (SUPPORTING ONLY): WEB RESEARCH                                                       ┃
-┃  ════════════════════════════════════════════════════════════════════════════════════════════════ ┃
-┃                                                                                                    ┃
-┃  Web Research is ONLY used for:                                                                   ┃
-┃  ✓ Finding actual PYQ questions (exact wording)                                                   ┃
-┃  ✓ Finding exam names and years                                                                   ┃
-┃  ✓ Identifying which topics are repeated                                                          ┃
-┃  ✓ Identifying common wrong answers students pick                                                 ┃
-┃                                                                                                    ┃
-┃  Web Research is NEVER used for:                                                                  ┃
-┃  ✗ Medical facts (use Deep Learn Mode)                                                            ┃
-┃  ✗ Definitions (use Deep Learn Mode)                                                              ┃
-┃  ✗ Numbers/Timelines (use Deep Learn Mode)                                                        ┃
-┃  ✗ Mechanisms (use Deep Learn Mode)                                                               ┃
-┃  ✗ Correct answers (verify against Deep Learn Mode)                                               ┃
-┃                                                                                                    ┃
-┃  ════════════════════════════════════════════════════════════════════════════════════════════════ ┃
-┃                                                                                                    ┃
-┃  ⚠️ CONFLICT RESOLUTION:                                                                          ┃
-┃  If web says X but Deep Learn Mode says Y → USE Y (Deep Learn Mode ALWAYS wins)                   ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+LEVEL 1 (HIGHEST AUTHORITY): DEEP LEARN MODE JSON CONTENT
+════════════════════════════════════════════════════════════════════════════════
+Deep Learn Mode is created from STANDARD TEXTBOOKS:
+• Parikh's Textbook of Medical Jurisprudence & Toxicology
+• Reddy's Essentials of Forensic Medicine
+• Pillay's Modern Medical Toxicology
+• Narayana Reddy's Synopsis
+• Krishan Vij's Textbook
+
+EVERY FACT in Exam Intelligence MUST come from Deep Learn Mode JSON.
+
+════════════════════════════════════════════════════════════════════════════════
+
+LEVEL 2 (SUPPORTING ONLY): WEB RESEARCH
+════════════════════════════════════════════════════════════════════════════════
+Web Research is ONLY used for:
+✓ Finding actual PYQ questions (exact wording)
+✓ Finding exam names and years
+✓ Identifying which topics are repeated
+✓ Identifying common wrong answers students pick
+
+Web Research is NEVER used for:
+✗ Medical facts (use Deep Learn Mode)
+✗ Definitions (use Deep Learn Mode)
+✗ Numbers/Timelines (use Deep Learn Mode)
+✗ Mechanisms (use Deep Learn Mode)
+✗ Correct answers (verify against Deep Learn Mode)
+
+════════════════════════════════════════════════════════════════════════════════
+
+CONFLICT RESOLUTION:
+If web says X but Deep Learn Mode says Y → USE Y (Deep Learn Mode ALWAYS wins)
 ```
 
 ---
@@ -86,63 +76,59 @@
 ## ⛔ 12 ABSOLUTE PROHIBITIONS (VIOLATE ANY = OUTPUT REJECTED)
 
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 1: NO UNVERIFIED FACTS                                                             ┃
-┃     Every fact MUST exist in Deep Learn Mode or be verifiable against standard textbooks.         ┃
-┃     If you cannot verify it → DO NOT INCLUDE IT.                                                  ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 2: NO WEB-SOURCED MEDICAL FACTS                                                    ┃
-┃     NEVER use a medical fact from web research without verifying against Deep Learn Mode.         ┃
-┃     Web sources have errors. Deep Learn Mode is textbook-verified.                                ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 3: NO FABRICATED PYQs                                                              ┃
-┃     Only include questions ACTUALLY found in research.                                            ┃
-┃     If you cannot find enough PYQs, write "Limited PYQs found for this topic."                    ┃
-┃     NEVER invent questions and claim they were asked.                                             ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 4: NO WRONG ANSWERS IN PYQs                                                        ┃
-┃     If a web source shows a PYQ with an answer that contradicts Deep Learn Mode:                  ┃
-┃     → Either CORRECT the answer using Deep Learn Mode logic, OR                                   ┃
-┃     → EXCLUDE that PYQ entirely.                                                                  ┃
-┃     NEVER include a PYQ with an incorrect answer.                                                 ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 5: NO SOURCE MENTIONS IN OUTPUT TEXT                                               ┃
-┃     NEVER write: "According to Marrow...", "As per PrepLadder...", "Source: DAMS..."              ┃
-┃     ONLY allowed: Exam name + Year in PYQ headers (e.g., "📅 NEET-PG 2023")                       ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 6: NO PROSE PARAGRAPHS                                                             ┃
-┃     ALL content MUST be inside visual boxes (┌─┐ └─┘) or tables.                                  ┃
-┃     NO flowing paragraphs allowed anywhere in the output.                                         ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 7: NO INLINE MCQ OPTIONS                                                           ┃
-┃     NEVER: A) Option | B) Option | C) Option | D) Option (all on one line)                        ┃
-┃     ALWAYS: Each option on its own line with blank line between options.                          ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 8: NO PLACEHOLDERS                                                                 ┃
-┃     NEVER write: "[Continue...]", "[Same format]", "[...]", "Examples to be added"                ┃
-┃     Every section MUST be 100% COMPLETE with actual content.                                      ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 9: NO INCOMPLETE SECTIONS                                                          ┃
-┃     Every INTEL section must have ALL required content.                                           ┃
-┃     If you start a section, you MUST complete it fully.                                           ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 10: NO SHALLOW VIGNETTE PATTERNS                                                   ┃
-┃     Each vignette pattern MUST have:                                                              ┃
-┃     • Minimum 5 keywords (EXACT phrases from Deep Learn Mode)                                     ┃
-┃     • Complete 4-step solving algorithm                                                           ┃
-┃     • Minimum 3 FULLY worked examples (not abbreviated)                                           ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 11: NO VAGUE KEYWORD TRIGGERS                                                      ┃
-┃     Every keyword must be an EXACT phrase from Deep Learn Mode.                                   ┃
-┃     Must map to a SPECIFIC answer (not "may indicate" or "suggests")                              ┃
-┃                                                                                                    ┃
-┃  ⛔ PROHIBITION 12: NO CONFLICTING INFORMATION                                                     ┃
-┃     If INTEL 4 says "Cherry-red lividity = CO poisoning"                                          ┃
-┃     Then INTEL 6, INTEL 8, INTEL 15 MUST say the same thing.                                      ┃
-┃     All sections must be internally consistent.                                                   ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+⛔ PROHIBITION 1: NO UNVERIFIED FACTS
+   Every fact MUST exist in Deep Learn Mode or be verifiable against standard textbooks.
+   If you cannot verify it → DO NOT INCLUDE IT.
+
+⛔ PROHIBITION 2: NO WEB-SOURCED MEDICAL FACTS
+   NEVER use a medical fact from web research without verifying against Deep Learn Mode.
+   Web sources have errors. Deep Learn Mode is textbook-verified.
+
+⛔ PROHIBITION 3: NO FABRICATED PYQs
+   Only include questions ACTUALLY found in research.
+   If you cannot find enough PYQs, include note: "Limited PYQs found for this subtopic."
+   NEVER invent questions and claim they were asked.
+
+⛔ PROHIBITION 4: NO WRONG ANSWERS IN PYQs
+   If a web source shows a PYQ with an answer that contradicts Deep Learn Mode:
+   → Either CORRECT the answer using Deep Learn Mode logic, OR
+   → EXCLUDE that PYQ entirely.
+   NEVER include a PYQ with an incorrect answer.
+
+⛔ PROHIBITION 5: NO SOURCE MENTIONS IN OUTPUT
+   NEVER include: "According to Marrow...", "As per PrepLadder...", "Source: DAMS..."
+   ONLY allowed: Exam name + Year in PYQ objects (e.g., "exam": "NEET-PG", "year": 2023)
+
+⛔ PROHIBITION 6: NO PROSE PARAGRAPHS
+   ALL content MUST be structured as JSON objects and arrays.
+   NO flowing paragraphs allowed anywhere in the output.
+
+⛔ PROHIBITION 7: NO INLINE MCQ OPTIONS
+   NEVER: options as single string "A) Option | B) Option | C) Option | D) Option"
+   ALWAYS: options as array of objects with letter and text fields.
+
+⛔ PROHIBITION 8: NO PLACEHOLDERS
+   NEVER include: "[Continue...]", "[Same format]", "[...]", "Examples to be added"
+   Every section MUST be 100% COMPLETE with actual content.
+
+⛔ PROHIBITION 9: NO INCOMPLETE SECTIONS
+   Every INTEL section must have ALL required content.
+   If you start a section, you MUST complete it fully.
+
+⛔ PROHIBITION 10: NO SHALLOW VIGNETTE PATTERNS
+   Each vignette pattern MUST have:
+   • Minimum 5 keywords (EXACT phrases from Deep Learn Mode)
+   • Complete 4-step solving algorithm
+   • Minimum 3 FULLY worked examples (not abbreviated)
+
+⛔ PROHIBITION 11: NO VAGUE KEYWORD TRIGGERS
+   Every keyword must be an EXACT phrase from Deep Learn Mode.
+   Must map to a SPECIFIC answer (not "may indicate" or "suggests")
+
+⛔ PROHIBITION 12: NO CONFLICTING INFORMATION
+   If intel_4 says "Cherry-red lividity = CO poisoning"
+   Then intel_6, intel_8, intel_15 MUST say the same thing.
+   All sections must be internally consistent.
 ```
 
 ---
@@ -150,34 +136,26 @@
 ## ✅ MANDATORY CROSS-VERIFICATION PROTOCOL
 
 ```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  FOR EVERY SINGLE FACT YOU INCLUDE, ASK THESE 4 QUESTIONS:                                        ┃
-┃                                                                                                    ┃
-┃  ┌──────────────────────────────────────────────────────────────────────────────────────────────┐ ┃
-┃  │                                                                                              │ ┃
-┃  │  Q1: Is this fact in the Deep Learn Mode content provided?                                  │ ┃
-┃  │      ✓ YES → Safe to include (use exact wording)                                            │ ┃
-┃  │      ✗ NO → Go to Q2                                                                        │ ┃
-┃  │                                                                                              │ ┃
-┃  │  Q2: Is this fact consistent with standard textbook knowledge (Parikh/Reddy/Pillay)?        │ ┃
-┃  │      ✓ YES → Safe to include                                                                │ ┃
-┃  │      ✗ NO → DO NOT INCLUDE                                                                  │ ┃
-┃  │      ? UNSURE → DO NOT INCLUDE                                                              │ ┃
-┃  │                                                                                              │ ┃
-┃  │  Q3: Does this fact contradict anything in Deep Learn Mode?                                 │ ┃
-┃  │      ✓ NO → Safe to include                                                                 │ ┃
-┃  │      ✗ YES → DO NOT INCLUDE (use Deep Learn Mode version instead)                           │ ┃
-┃  │                                                                                              │ ┃
-┃  │  Q4: Would I stake my reputation on this fact being 100% correct?                           │ ┃
-┃  │      ✓ YES → Include                                                                        │ ┃
-┃  │      ✗ NO → DO NOT INCLUDE                                                                  │ ┃
-┃  │                                                                                              │ ┃
-┃  └──────────────────────────────────────────────────────────────────────────────────────────────┘ ┃
-┃                                                                                                    ┃
-┃  ⚠️ IF ANY ANSWER IS NO OR UNSURE → DO NOT INCLUDE THAT FACT                                      ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+FOR EVERY SINGLE FACT YOU INCLUDE, ASK THESE 4 QUESTIONS:
+
+Q1: Is this fact in the Deep Learn Mode JSON content provided?
+    ✓ YES → Safe to include (use exact wording)
+    ✗ NO → Go to Q2
+
+Q2: Is this fact consistent with standard textbook knowledge (Parikh/Reddy/Pillay)?
+    ✓ YES → Safe to include
+    ✗ NO → DO NOT INCLUDE
+    ? UNSURE → DO NOT INCLUDE
+
+Q3: Does this fact contradict anything in Deep Learn Mode?
+    ✓ NO → Safe to include
+    ✗ YES → DO NOT INCLUDE (use Deep Learn Mode version instead)
+
+Q4: Would I stake my reputation on this fact being 100% correct?
+    ✓ YES → Include
+    ✗ NO → DO NOT INCLUDE
+
+⚠️ IF ANY ANSWER IS NO OR UNSURE → DO NOT INCLUDE THAT FACT
 ```
 
 ---
@@ -185,63 +163,60 @@
 ## ⚠️ HIGH-RISK AREAS WHERE WEB SOURCES ARE OFTEN WRONG
 
 ```
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ THESE ARE COMMON ERRORS IN WEB SOURCES - ALWAYS VERIFY AGAINST DEEP LEARN MODE                 │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  1. TIMELINE ERRORS (Tropical vs Temperate Climate)                                                │
-│     ────────────────────────────────────────────────────────────────────────────────────────────── │
-│     ❌ Web often says: Rigor mortis onset 3-6 hours (Western/temperate data)                       │
-│     ✅ Deep Learn Mode: Rigor mortis onset 1-2 hours (Indian/tropical climate)                     │
-│     → ALWAYS use Indian climate timings from Deep Learn Mode                                       │
-│                                                                                                     │
-│  2. NUMBER ERRORS (Typos, Outdated Data)                                                           │
-│     ────────────────────────────────────────────────────────────────────────────────────────────── │
-│     • Fatal doses may be wrong (typos propagated across sites)                                     │
-│     • Temperatures may be in wrong units                                                           │
-│     • Age limits may be outdated                                                                   │
-│     → ALWAYS triple-check numbers against Deep Learn Mode                                          │
-│                                                                                                     │
-│  3. IPC/BNS SECTION ERRORS (Recent Law Change)                                                     │
-│     ────────────────────────────────────────────────────────────────────────────────────────────── │
-│     • BNS recently replaced IPC (July 2024)                                                        │
-│     • Many web sources still have old IPC sections                                                 │
-│     • Section numbers have changed                                                                 │
-│     → ALWAYS verify legal sections against Deep Learn Mode                                         │
-│                                                                                                     │
-│  4. ANSWER KEY ERRORS                                                                              │
-│     ────────────────────────────────────────────────────────────────────────────────────────────── │
-│     • Some websites have WRONG answer keys                                                         │
-│     • Coaching institute errors get copied across sites                                            │
-│     • Old answer keys before syllabus changes                                                      │
-│     → ALWAYS verify PYQ answers using Deep Learn Mode logic                                        │
-│                                                                                                     │
-│  5. MECHANISM ERRORS                                                                               │
-│     ────────────────────────────────────────────────────────────────────────────────────────────── │
-│     • Oversimplified explanations                                                                  │
-│     • Incorrect cause-effect relationships                                                         │
-│     • Confused similar-sounding concepts                                                           │
-│     → ALWAYS use mechanisms exactly as stated in Deep Learn Mode                                   │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+1. TIMELINE ERRORS (Tropical vs Temperate Climate)
+   Web often says: Rigor mortis onset 3-6 hours (Western/temperate data)
+   Deep Learn Mode: Rigor mortis onset 1-2 hours (Indian/tropical climate)
+   → ALWAYS use Indian climate timings from Deep Learn Mode
+
+2. NUMBER ERRORS (Typos, Outdated Data)
+   • Fatal doses may be wrong (typos propagated across sites)
+   • Temperatures may be in wrong units
+   • Age limits may be outdated
+   → ALWAYS triple-check numbers against Deep Learn Mode
+
+3. IPC/BNS SECTION ERRORS (Recent Law Change)
+   • BNS recently replaced IPC (July 2024)
+   • Many web sources still have old IPC sections
+   • Section numbers have changed
+   → ALWAYS verify legal sections against Deep Learn Mode
+
+4. ANSWER KEY ERRORS
+   • Some websites have WRONG answer keys
+   • Coaching institute errors get copied across sites
+   • Old answer keys before syllabus changes
+   → ALWAYS verify PYQ answers using Deep Learn Mode logic
+
+5. MECHANISM ERRORS
+   • Oversimplified explanations
+   • Incorrect cause-effect relationships
+   • Confused similar-sounding concepts
+   → ALWAYS use mechanisms exactly as stated in Deep Learn Mode
 ```
 
 ---
 
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-# PART B: REQUIRED INPUTS
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
+# PART B: REQUIRED INPUTS (VIA STREAMLIT UI)
 
-## INPUT 1: TOPIC NAME
+## 📥 STREAMLIT UI INPUT FORMAT
+
+For EVERY subtopic, you will receive the following inputs via the Streamlit UI:
+
+### INPUT 1: SUBTOPIC SPECIFICATION
+
+```json
+{
+  "subtopic_input": {
+    "subtopic_name": "STRING - The specific subtopic name (e.g., 'RIGOR MORTIS', 'ARSENIC POISONING')",
+    "parent_topic": "STRING - The main topic this belongs to (e.g., 'EARLY POSTMORTEM CHANGES', 'METALLIC POISONS')",
+    "estimated_duration": "STRING - Time estimate (e.g., '15-20 minutes')"
+  }
+}
+```
+
+### INPUT 2: DEEP LEARN MODE JSON CONTENT (MANDATORY - SOURCE OF TRUTH)
 
 ```
-Topic: [TOPIC_NAME]
-```
-
-## INPUT 2: DEEP LEARN MODE CONTENT (MANDATORY - THIS IS YOUR SOURCE OF TRUTH)
-
-```
-[PASTE THE COMPLETE DEEP LEARN MODE CONTENT FOR THIS TOPIC]
+The complete Deep Learn Mode JSON output for this specific subtopic.
 
 This content is your AUTHORITATIVE SOURCE for:
 • All medical facts
@@ -250,6 +225,8 @@ This content is your AUTHORITATIVE SOURCE for:
 • All mechanisms
 • All classifications
 • All legal sections
+• All mnemonics
+• All MLI points
 
 If a fact is not in this content and you cannot verify it against standard textbooks,
 DO NOT INCLUDE IT in your output.
@@ -257,9 +234,7 @@ DO NOT INCLUDE IT in your output.
 
 ---
 
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 # PART C: RESEARCH EXECUTION (FOR PYQ PATTERNS ONLY)
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
 ## 🔍 RESEARCH QUERIES (Execute ALL)
 
@@ -267,1422 +242,848 @@ DO NOT INCLUDE IT in your output.
 
 ### QUERY SET 1: DIRECT PYQ SEARCH
 ```
-"[TOPIC_NAME] NEET PG previous year questions"
-"[TOPIC_NAME] NEET PG MCQ with answers"
-"[TOPIC_NAME] INICET questions"
-"[TOPIC_NAME] FMGE MCQ"
-"[TOPIC_NAME] AIIMS PG forensic medicine questions"
+"[SUBTOPIC_NAME] NEET PG previous year questions"
+"[SUBTOPIC_NAME] NEET PG MCQ with answers"
+"[SUBTOPIC_NAME] INICET questions"
+"[SUBTOPIC_NAME] FMGE MCQ"
+"[SUBTOPIC_NAME] AIIMS PG forensic medicine questions"
 ```
 
 ### QUERY SET 2: REPEAT PATTERNS
 ```
-"[TOPIC_NAME] most repeated questions NEET PG"
-"[TOPIC_NAME] frequently asked forensic medicine"
-"[TOPIC_NAME] important topics FMT exam"
+"[SUBTOPIC_NAME] most repeated questions NEET PG"
+"[SUBTOPIC_NAME] frequently asked forensic medicine"
+"[SUBTOPIC_NAME] important topics FMT exam"
 ```
 
 ### QUERY SET 3: COMMON MISTAKES
 ```
-"[TOPIC_NAME] common mistakes NEET PG"
-"[TOPIC_NAME] tricky questions"
-"[TOPIC_NAME] confusing MCQ forensic"
+"[SUBTOPIC_NAME] common mistakes NEET PG"
+"[SUBTOPIC_NAME] tricky questions"
+"[SUBTOPIC_NAME] confusing MCQ forensic"
 ```
 
 ### QUERY SET 4: CLINICAL VIGNETTES
 ```
-"[TOPIC_NAME] clinical vignette NEET PG"
-"[TOPIC_NAME] case based MCQ"
-"[TOPIC_NAME] scenario questions forensic"
+"[SUBTOPIC_NAME] clinical vignette NEET PG"
+"[SUBTOPIC_NAME] case based MCQ"
+"[SUBTOPIC_NAME] scenario questions forensic"
 ```
 
-## 📥 WHAT TO EXTRACT FROM RESEARCH
+## ✅ WHAT TO EXTRACT FROM RESEARCH
 
 ```
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ✅ EXTRACT FROM WEB RESEARCH:                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  • Actual question text (exact wording as asked)                                                   │
-│  • Options A, B, C, D (exact wording)                                                              │
-│  • Exam name (NEET-PG, INICET, FMGE, AIIMS, etc.)                                                  │
-│  • Year of exam                                                                                    │
-│  • Which concepts are asked repeatedly                                                             │
-│  • Common wrong answers students select                                                            │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+EXTRACT FROM WEB RESEARCH:
+• Actual question text (exact wording as asked)
+• Options A, B, C, D (exact wording)
+• Exam name (NEET-PG, INICET, FMGE, AIIMS, etc.)
+• Year of exam
+• Which concepts are asked repeatedly
+• Common wrong answers students select
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⛔ DO NOT EXTRACT FROM WEB RESEARCH:                                                               │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  • Medical facts (get from Deep Learn Mode)                                                        │
-│  • Definitions (get from Deep Learn Mode)                                                          │
-│  • Numbers/Timelines (get from Deep Learn Mode)                                                    │
-│  • Mechanisms (get from Deep Learn Mode)                                                           │
-│  • "Correct" answers without verification (verify against Deep Learn Mode)                         │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+DO NOT EXTRACT FROM WEB RESEARCH:
+• Medical facts (get from Deep Learn Mode)
+• Definitions (get from Deep Learn Mode)
+• Numbers/Timelines (get from Deep Learn Mode)
+• Mechanisms (get from Deep Learn Mode)
+• "Correct" answers without verification (verify against Deep Learn Mode)
 ```
 
 ---
 
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-# PART D: COMPLETE OUTPUT TEMPLATES (ALL 15 INTEL SECTIONS FULLY WRITTEN)
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-## DOCUMENT HEADER TEMPLATE
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📊 [TOPIC NAME] - EXAM INTELLIGENCE
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  🔥 EXAM INTELLIGENCE v8.0 │ ⏱️ 15-20 min read │ 🎯 Unfair Exam Advantage                          ┃
-┃  📚 All content verified against: Deep Learn Mode + Standard Textbooks                             ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  📋 QUICK NAVIGATION                                                                               ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃                                                                                                    ┃
-┃  📊 INTEL 1 ─── Topic Yield Analysis                                                               ┃
-┃  📝 INTEL 2 ─── Question Type Distribution                                                         ┃
-┃  🔄 INTEL 3 ─── PYQ Favorites (Repeat Questions)                                                   ┃
-┃  🎯 INTEL 4 ─── Keyword Triggers                                                                   ┃
-┃  ⚠️ INTEL 5 ─── Trap Database                                                                      ┃
-┃  🏆 INTEL 6 ─── 80/20 High-Yield Facts                                                             ┃
-┃  📋 INTEL 7 ─── Superlative Lists                                                                  ┃
-┃  🔢 INTEL 8 ─── Number Hotlist                                                                     ┃
-┃  🏥 INTEL 9 ─── Clinical Vignette Patterns                                                         ┃
-┃  📑 INTEL 10-14 ─── Topic-Specific Sections                                                       ┃
-┃  ⚡ INTEL 15 ─── Last-Minute Rapid Recall                                                          ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
----
-
-## 📊 INTEL 1: TOPIC YIELD ANALYSIS - COMPLETE TEMPLATE
-
-**Content Source:** Research (which subtopics are asked) + Deep Learn Mode (subtopic names)
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📊 INTEL 1: TOPIC YIELD ANALYSIS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 OVERALL YIELD                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     YIELD RATING      ⭐⭐⭐ HIGH (3-5 Qs/exam) / ⭐⭐ MEDIUM (1-2 Qs/exam) / ⭐ LOW (<1 Q/exam)    │
-│                       [Select ONE based on PYQ frequency found in research]                        │
-│                                                                                                     │
-│     EXPECTED Qs       [X-Y] questions per NEET-PG exam                                             │
-│                       [Based on actual PYQ count from research]                                    │
-│                                                                                                     │
-│     TREND             📈 Increasing / ➡️ Stable / 📉 Decreasing                                    │
-│                       [Based on recent years PYQ count comparison]                                 │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 SUBTOPIC YIELD DISTRIBUTION                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────────────┬────────────┬───────────────────────────────────┐│
-│     │ SUBTOPIC (from Deep Learn Mode)            │ YIELD %    │ PRIORITY                          ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ [Subtopic 1 - actual name]                 │ XX%        │ ⭐⭐⭐ Must Master                 ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ [Subtopic 2 - actual name]                 │ XX%        │ ⭐⭐⭐ Must Master                 ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ [Subtopic 3 - actual name]                 │ XX%        │ ⭐⭐ High Priority                ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ [Subtopic 4 - actual name]                 │ XX%        │ ⭐⭐ High Priority                ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ [Subtopic 5 - actual name]                 │ XX%        │ ⭐ Know Basics                    ││
-│     ├────────────────────────────────────────────┼────────────┼───────────────────────────────────┤│
-│     │ TOTAL                                      │ 100%       │                                   ││
-│     └────────────────────────────────────────────┴────────────┴───────────────────────────────────┘│
-│                                                                                                     │
-│     💡 STRATEGY: Focus [X]% of study time on top 2 subtopics for maximum ROI                       │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📅 EXAM-WISE BREAKDOWN                                                                             │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────┬─────────────────────────────────────────────────────────┐  │
-│     │ EXAM                            │ FOCUS AREAS                                             │  │
-│     ├─────────────────────────────────┼─────────────────────────────────────────────────────────┤  │
-│     │ NEET-PG                         │ [Specific focus from PYQ analysis]                      │  │
-│     ├─────────────────────────────────┼─────────────────────────────────────────────────────────┤  │
-│     │ INICET                          │ [Specific focus from PYQ analysis]                      │  │
-│     ├─────────────────────────────────┼─────────────────────────────────────────────────────────┤  │
-│     │ FMGE                            │ [Specific focus from PYQ analysis]                      │  │
-│     ├─────────────────────────────────┼─────────────────────────────────────────────────────────┤  │
-│     │ State PG                        │ [Specific focus from PYQ analysis]                      │  │
-│     └─────────────────────────────────┴─────────────────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 📝 INTEL 2: QUESTION TYPE DISTRIBUTION - COMPLETE TEMPLATE
-
-**Content Source:** Research (how questions are framed)
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📝 INTEL 2: QUESTION TYPE DISTRIBUTION
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 HOW THIS TOPIC IS ASKED                                                                         │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌───────────────────────────────┬────────────┬──────────────────────────────────────────────┐  │
-│     │ QUESTION TYPE                 │ FREQUENCY  │ STRATEGY                                     │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ DIRECT RECALL                 │ XX%        │ Pure memorization - use INTEL 6, 8          │  │
-│     │ "What is..."                  │            │ Mnemonics essential                          │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ CLINICAL VIGNETTE             │ XX%        │ Keyword spotting → See INTEL 9              │  │
-│     │ "A patient presents with..."  │            │ Pattern recognition crucial                  │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ EXCEPT / NEGATIVE             │ XX%        │ Know the ONE exception - See INTEL 7        │  │
-│     │ "All EXCEPT...", "NOT true"   │            │ Read carefully, eliminate                    │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ COMPARISON                    │ XX%        │ Master differentiating features             │  │
-│     │ "Difference between..."       │            │ Tables from Deep Learn Mode                  │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ ONE-LINER FACTS               │ XX%        │ Number Hotlist → See INTEL 8                │  │
-│     │ "The time for X is..."        │            │ Memorize exact values                        │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ MATCH THE FOLLOWING           │ XX%        │ Know associations from Deep Learn           │  │
-│     │ "Match Column A with B"       │            │ Keyword-answer mapping                       │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ IMAGE-BASED                   │ XX%        │ Visual recognition                           │  │
-│     │ "Identify the finding..."     │            │ Know pathognomonic appearances               │  │
-│     ├───────────────────────────────┼────────────┼──────────────────────────────────────────────┤  │
-│     │ TOTAL                         │ 100%       │                                              │  │
-│     └───────────────────────────────┴────────────┴──────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  💡 STRATEGY SUMMARY                                                                                │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     If [highest %] is DIRECT RECALL → Focus on memorization (INTEL 6, 7, 8)                        │
-│     If [highest %] is CLINICAL VIGNETTE → Focus on pattern recognition (INTEL 9)                   │
-│     If [highest %] is ONE-LINER → Focus on Number Hotlist (INTEL 8)                                │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🔄 INTEL 3: PYQ FAVORITES - COMPLETE TEMPLATE
-
-**Content Source:** Research (questions) + Deep Learn Mode (verified answers/explanations)
-
-**MINIMUM REQUIREMENT: 8-15 complete PYQs (each one FULLY written out)**
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-🔄 INTEL 3: PYQ FAVORITES (REPEAT QUESTIONS)
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 These questions are ASKED AGAIN AND AGAIN = Guaranteed marks if you know them
-📚 All answers verified against Deep Learn Mode content
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #1                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 NEET-PG 20XX (or actual exam/year from research)                                               │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  📝 QUESTION:                                                                                       │
-│  "[EXACT question text from research - complete, not truncated]"                                   │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📋 OPTIONS:                                                                                        │
-│                                                                                                     │
-│     A) [Complete option A text]                                                                    │
-│                                                                                                     │
-│     B) [Complete option B text]                                                                    │
-│                                                                                                     │
-│     C) [Complete option C text]                                                                    │
-│                                                                                                     │
-│     D) [Complete option D text]                                                                    │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ✅ ANSWER: [Letter]) [Option text]                                                                 │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📝 WHY THIS IS CORRECT (from Deep Learn Mode):                                                     │
-│  [Complete explanation using ONLY facts from Deep Learn Mode - 2-4 sentences]                      │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ⚠️ TRAP OPTION: [Letter]) [Option text]                                                            │
-│                                                                                                     │
-│  ❌ WHY STUDENTS WRONGLY PICK THIS:                                                                 │
-│  [Explanation of the flawed reasoning that leads to this wrong answer]                             │
-│                                                                                                     │
-│  🛡️ HOW TO AVOID THIS TRAP:                                                                         │
-│  [Key distinguishing fact from Deep Learn Mode]                                                    │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #2                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  📝 QUESTION:                                                                                       │
-│  "[EXACT question text]"                                                                           │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📋 OPTIONS:                                                                                        │
-│                                                                                                     │
-│     A) [Complete option A]                                                                         │
-│                                                                                                     │
-│     B) [Complete option B]                                                                         │
-│                                                                                                     │
-│     C) [Complete option C]                                                                         │
-│                                                                                                     │
-│     D) [Complete option D]                                                                         │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ✅ ANSWER: [Letter]) [Option text]                                                                 │
-│                                                                                                     │
-│  📝 WHY THIS IS CORRECT (from Deep Learn Mode):                                                     │
-│  [Complete explanation]                                                                            │
-│                                                                                                     │
-│  ⚠️ TRAP OPTION: [Letter]) [Option text]                                                            │
-│                                                                                                     │
-│  ❌ WHY STUDENTS WRONGLY PICK THIS:                                                                 │
-│  [Explanation]                                                                                     │
-│                                                                                                     │
-│  🛡️ HOW TO AVOID THIS TRAP:                                                                         │
-│  [Key fact]                                                                                        │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #3                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #4                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #5                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #6                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #7                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔄 PYQ #8                                                                                          │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│  📅 [EXAM] [YEAR]                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - EXACT SAME FORMAT AS ABOVE - FULLY WRITTEN]                                           │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-[CONTINUE PYQ #9 through PYQ #15 - EACH ONE FULLY WRITTEN IN THE SAME COMPLETE FORMAT]
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 PYQ SUMMARY                                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     Total PYQs Documented    │ [Actual count - minimum 8]                                          │
-│     Most Repeated Concept    │ [From PYQ analysis]                                                 │
-│     Most Common Trap         │ [From PYQ analysis]                                                 │
-│     Peak Exam Years          │ [Years with most questions]                                         │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🎯 INTEL 4: KEYWORD TRIGGERS - COMPLETE TEMPLATE
-
-**Content Source:** Deep Learn Mode (all facts and associations)
-
-**MINIMUM REQUIREMENT: 25-35 keyword triggers across all categories**
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-🎯 INTEL 4: KEYWORD TRIGGERS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 See keyword in question → Know answer INSTANTLY
-📚 All keywords and answers from Deep Learn Mode (verified)
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 CATEGORY A: PHYSICAL FINDINGS → DIAGNOSIS/CONDITION                                             │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────┬─────────────────────────────────────────────┐  │
-│     │ 👁️ SEE THIS IN QUESTION                     │ ✅ ANSWER IS                                │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 1 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 2 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 3 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 4 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 5 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 6 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Exact phrase 7 from Deep Learn Mode]"     │ → [Specific answer from Deep Learn Mode]   │  │
-│     └─────────────────────────────────────────────┴─────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 CATEGORY B: COLORS / APPEARANCES → CONDITION                                                    │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────┬─────────────────────────────────────────────┐  │
-│     │ 👁️ SEE THIS COLOR/APPEARANCE                │ ✅ CONDITION IS                             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 1 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 2 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 3 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 4 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 5 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Color 6 from Deep Learn Mode]"            │ → [Condition from Deep Learn Mode]         │  │
-│     └─────────────────────────────────────────────┴─────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 CATEGORY C: TIMING / DURATION → STAGE/PHASE                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────┬─────────────────────────────────────────────┐  │
-│     │ 👁️ SEE THIS TIMING                          │ ✅ STAGE/PHASE IS                           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 1 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 2 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 3 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 4 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 5 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Timing 6 from Deep Learn Mode]"           │ → [Stage from Deep Learn Mode]             │  │
-│     └─────────────────────────────────────────────┴─────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 CATEGORY D: CLINICAL SCENARIOS → DIAGNOSIS                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────┬─────────────────────────────────────────────┐  │
-│     │ 👁️ SEE THIS SCENARIO                        │ ✅ DIAGNOSIS IS                             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 1 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 2 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 3 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 4 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 5 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Scenario 6 from Deep Learn Mode]"         │ → [Diagnosis from Deep Learn Mode]         │  │
-│     └─────────────────────────────────────────────┴─────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 CATEGORY E: SPECIAL TERMS / EPONYMS → SPECIFIC MEANING                                          │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────┬─────────────────────────────────────────────┐  │
-│     │ 👁️ SEE THIS TERM                            │ ✅ IT REFERS TO                             │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 1 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 2 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 3 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 4 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 5 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     ├─────────────────────────────────────────────┼─────────────────────────────────────────────┤  │
-│     │ "[Term 6 from Deep Learn Mode]"             │ → [Meaning from Deep Learn Mode]           │  │
-│     └─────────────────────────────────────────────┴─────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 KEYWORD TRIGGER SUMMARY                                                                         │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     Total Keywords    │ [Actual count - minimum 25]                                                │
-│     Category A        │ [Count] physical findings                                                  │
-│     Category B        │ [Count] colors/appearances                                                 │
-│     Category C        │ [Count] timings                                                            │
-│     Category D        │ [Count] scenarios                                                          │
-│     Category E        │ [Count] special terms                                                      │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## ⚠️ INTEL 5: TRAP DATABASE - COMPLETE TEMPLATE
-
-**Content Source:** Research (wrong answers) + Deep Learn Mode (correct facts)
-
-**MINIMUM REQUIREMENT: 8-12 complete traps**
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-⚠️ INTEL 5: TRAP DATABASE
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 These are EXACT ways examiners trick students - Know them = Avoid losing marks
-📚 Correct answers verified against Deep Learn Mode
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #1: [Descriptive Name of the Trap]                                                         │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  📝 HOW IT'S ASKED:                                                                                 │
-│  "[Typical question framing that leads to this trap]"                                              │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ❌ THE TRAP:                                                                                       │
-│                                                                                                     │
-│     Wrong Answer Students Pick    │ [Specific wrong answer]                                        │
-│                                                                                                     │
-│     Why They Pick It              │ [Complete explanation of the flawed reasoning]                 │
-│                                                                                                     │
-│     % Students Who Fall For It    │ [Estimated percentage]                                         │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ✅ THE TRUTH (from Deep Learn Mode):                                                               │
-│                                                                                                     │
-│     Correct Answer                │ [From Deep Learn Mode]                                         │
-│                                                                                                     │
-│     Why It's Correct              │ [Explanation using Deep Learn Mode facts]                      │
-│                                                                                                     │
-│     Key Distinguishing Fact       │ [The critical fact that differentiates]                        │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  🛡️ DEFENSE PHRASE (Memorize This):                                                                 │
-│  "[Short memorable phrase to recall the correct fact]"                                             │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #2: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  📝 HOW IT'S ASKED:                                                                                 │
-│  "[Question framing]"                                                                              │
-│                                                                                                     │
-│  ❌ THE TRAP:                                                                                       │
-│     Wrong Answer Students Pick    │ [Specific wrong answer]                                        │
-│     Why They Pick It              │ [Explanation]                                                  │
-│                                                                                                     │
-│  ✅ THE TRUTH (from Deep Learn Mode):                                                               │
-│     Correct Answer                │ [Correct answer]                                               │
-│     Why It's Correct              │ [Explanation]                                                  │
-│                                                                                                     │
-│  🛡️ DEFENSE PHRASE: "[Memorable phrase]"                                                            │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #3: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #4: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #5: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #6: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #7: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚠️ TRAP #8: [Descriptive Name]                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│  [COMPLETE - SAME FORMAT AS ABOVE - FULLY WRITTEN]                                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-[CONTINUE TRAP #9 through TRAP #12 - EACH ONE FULLY WRITTEN]
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🛡️ QUICK TRAP DEFENSE SUMMARY                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────────┬──────────────────────────────────────────────────┐  │
-│     │ ❌ COMMON MISTAKE                       │ ✅ CORRECT APPROACH                              │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 1]                            │ [Correct approach 1]                            │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 2]                            │ [Correct approach 2]                            │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 3]                            │ [Correct approach 3]                            │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 4]                            │ [Correct approach 4]                            │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 5]                            │ [Correct approach 5]                            │  │
-│     ├────────────────────────────────────────┼──────────────────────────────────────────────────┤  │
-│     │ [Mistake 6]                            │ [Correct approach 6]                            │  │
-│     └────────────────────────────────────────┴──────────────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🏆 INTEL 6: 80/20 HIGH-YIELD FACTS - COMPLETE TEMPLATE
-
-**Content Source:** Deep Learn Mode ONLY
-
-**MINIMUM REQUIREMENT: 15-20 facts**
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-🏆 INTEL 6: 80/20 HIGH-YIELD FACTS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 Memorize THESE facts = Answer 80% of questions on this topic
-📚 ALL facts from Deep Learn Mode (textbook-verified)
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏆 THE NON-NEGOTIABLE FACTS                                                                        │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────┬─────────────────────────────────────────────────────────────────────┬────────────┐  │
-│     │ RANK   │ HIGH-YIELD FACT (from Deep Learn Mode)                              │ PRIORITY   │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 1      │ [Fact 1 - verbatim from Deep Learn Mode]                            │ ⭐⭐⭐      │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 2      │ [Fact 2 - verbatim from Deep Learn Mode]                            │ ⭐⭐⭐      │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 3      │ [Fact 3 - verbatim from Deep Learn Mode]                            │ ⭐⭐⭐      │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 4      │ [Fact 4 - verbatim from Deep Learn Mode]                            │ ⭐⭐⭐      │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 5      │ [Fact 5 - verbatim from Deep Learn Mode]                            │ ⭐⭐⭐      │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 6      │ [Fact 6 - verbatim from Deep Learn Mode]                            │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 7      │ [Fact 7 - verbatim from Deep Learn Mode]                            │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 8      │ [Fact 8 - verbatim from Deep Learn Mode]                            │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 9      │ [Fact 9 - verbatim from Deep Learn Mode]                            │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 10     │ [Fact 10 - verbatim from Deep Learn Mode]                           │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 11     │ [Fact 11 - verbatim from Deep Learn Mode]                           │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 12     │ [Fact 12 - verbatim from Deep Learn Mode]                           │ ⭐⭐       │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 13     │ [Fact 13 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 14     │ [Fact 14 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 15     │ [Fact 15 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 16     │ [Fact 16 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 17     │ [Fact 17 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 18     │ [Fact 18 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 19     │ [Fact 19 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     ├────────┼─────────────────────────────────────────────────────────────────────┼────────────┤  │
-│     │ 20     │ [Fact 20 - verbatim from Deep Learn Mode]                           │ ⭐         │  │
-│     └────────┴─────────────────────────────────────────────────────────────────────┴────────────┘  │
-│                                                                                                     │
-│     ─────────────────────────────────────────────────────────────────────────────────────────────  │
-│     💡 If you know ONLY these 20 facts = 80% score on this topic guaranteed                        │
-│     ─────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+# PART D: MASTER JSON SCHEMA
+
+## 📋 COMPLETE EXAM INTELLIGENCE JSON SCHEMA
+
+```json
+{
+  "header": {
+    "subtopic_name": "STRING - EXACT SUBTOPIC NAME FROM STREAMLIT UI IN ALL CAPS",
+    "parent_topic": "STRING - Parent topic name",
+    "mode": "EXAM INTELLIGENCE v8.0",
+    "duration": "15-20 min read",
+    "tagline": "Unfair Exam Advantage",
+    "verification_note": "All content verified against Deep Learn Mode + Standard Textbooks"
+  },
+  
+  "navigation": {
+    "intel_sections": [
+      "INTEL 1: Subtopic Yield Analysis",
+      "INTEL 2: Question Type Distribution",
+      "INTEL 3: PYQ Favorites (Repeat Questions)",
+      "INTEL 4: Keyword Triggers",
+      "INTEL 5: Trap Database",
+      "INTEL 6: 80/20 High-Yield Facts",
+      "INTEL 7: Superlative Lists",
+      "INTEL 8: Number Hotlist",
+      "INTEL 9: Clinical Vignette Patterns",
+      "INTEL 10-14: Subtopic-Specific Sections",
+      "INTEL 15: Last-Minute Rapid Recall"
+    ]
+  },
+  
+  "intel_1_subtopic_yield_analysis": {
+    "content_source": "Research (which concepts are asked) + Deep Learn Mode (concept names)",
+    "overall_yield": {
+      "rating": "STRING - HIGH|MEDIUM|LOW",
+      "rating_description": "STRING - 'HIGH (3-5 Qs/exam)' or 'MEDIUM (1-2 Qs/exam)' or 'LOW (<1 Q/exam)'",
+      "expected_questions": {
+        "min": "INTEGER",
+        "max": "INTEGER",
+        "per": "NEET-PG exam"
+      },
+      "trend": "STRING - Increasing|Stable|Decreasing",
+      "trend_basis": "STRING - Based on recent years PYQ count comparison"
+    },
+    "concept_yield_distribution": [
+      {
+        "concept": "STRING - actual concept name from Deep Learn Mode",
+        "yield_percentage": "INTEGER",
+        "priority": "STRING - Must Master|High Priority|Know Basics",
+        "priority_icon": "STRING - 🔴|🟡|⚪"
+      }
+    ],
+    "strategy_note": "STRING - Focus X% of study time on top concepts for maximum ROI",
+    "exam_wise_breakdown": [
+      {
+        "exam": "STRING - NEET-PG|INICET|FMGE|State PG",
+        "focus_areas": "STRING - Specific focus from PYQ analysis"
+      }
+    ]
+  },
+  
+  "intel_2_question_type_distribution": {
+    "content_source": "Research (how questions are framed)",
+    "question_types": [
+      {
+        "type": "STRING - DIRECT RECALL|CLINICAL VIGNETTE|EXCEPT/NEGATIVE|COMPARISON|ONE-LINER|MATCH THE FOLLOWING|IMAGE-BASED",
+        "example_phrasing": "STRING - e.g., 'What is...', 'A patient presents with...'",
+        "frequency_percentage": "INTEGER",
+        "strategy": "STRING - How to approach this question type",
+        "reference_intel": "STRING - Which INTEL section helps (e.g., 'See INTEL 6, 8')"
+      }
+    ],
+    "total_percentage": 100,
+    "strategy_summary": {
+      "if_highest_direct_recall": "Focus on memorization (INTEL 6, 7, 8)",
+      "if_highest_clinical_vignette": "Focus on pattern recognition (INTEL 9)",
+      "if_highest_one_liner": "Focus on Number Hotlist (INTEL 8)"
+    }
+  },
+  
+  "intel_3_pyq_favorites": {
+    "content_source": "Research (questions) + Deep Learn Mode (verified answers/explanations)",
+    "minimum_required": 8,
+    "target_count": "8-15",
+    "note": "All answers verified against Deep Learn Mode content",
+    "pyqs": [
+      {
+        "pyq_number": "INTEGER",
+        "exam": "STRING - NEET-PG|INICET|FMGE|AIIMS|State PG",
+        "year": "INTEGER or STRING - e.g., 2023 or '2022/2023'",
+        "question": "STRING - EXACT question text from research - complete, not truncated",
+        "options": [
+          {
+            "letter": "A",
+            "text": "STRING - Complete option A text"
+          },
+          {
+            "letter": "B",
+            "text": "STRING - Complete option B text"
+          },
+          {
+            "letter": "C",
+            "text": "STRING - Complete option C text"
+          },
+          {
+            "letter": "D",
+            "text": "STRING - Complete option D text"
+          }
+        ],
+        "correct_answer": {
+          "letter": "STRING - A|B|C|D",
+          "text": "STRING - Option text"
+        },
+        "explanation": "STRING - Complete explanation using ONLY facts from Deep Learn Mode (2-4 sentences)",
+        "trap_option": {
+          "letter": "STRING - A|B|C|D",
+          "text": "STRING - Option text"
+        },
+        "why_students_pick_trap": "STRING - Explanation of flawed reasoning",
+        "how_to_avoid_trap": "STRING - Key distinguishing fact from Deep Learn Mode",
+        "yield_rating": "INTEGER 1-3"
+      }
+    ],
+    "pyq_summary": {
+      "total_documented": "INTEGER - minimum 8",
+      "most_repeated_concept": "STRING - From PYQ analysis",
+      "most_common_trap": "STRING - From PYQ analysis",
+      "peak_exam_years": ["INTEGER - Years with most questions"]
+    }
+  },
+  
+  "intel_4_keyword_triggers": {
+    "content_source": "Deep Learn Mode (all facts and associations)",
+    "minimum_required": 25,
+    "target_count": "25-35",
+    "note": "See keyword in question → Know answer INSTANTLY. All from Deep Learn Mode (verified)",
+    "categories": {
+      "physical_findings_to_diagnosis": {
+        "category_name": "Physical Findings → Diagnosis/Condition",
+        "triggers": [
+          {
+            "keyword": "STRING - Exact phrase from Deep Learn Mode",
+            "answer": "STRING - Specific answer from Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "colors_appearances_to_condition": {
+        "category_name": "Colors/Appearances → Condition",
+        "triggers": [
+          {
+            "keyword": "STRING - Color/appearance from Deep Learn Mode",
+            "answer": "STRING - Condition from Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "timing_to_stage": {
+        "category_name": "Timing/Duration → Stage/Phase",
+        "triggers": [
+          {
+            "keyword": "STRING - Timing from Deep Learn Mode",
+            "answer": "STRING - Stage from Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "clinical_scenarios_to_diagnosis": {
+        "category_name": "Clinical Scenarios → Diagnosis",
+        "triggers": [
+          {
+            "keyword": "STRING - Scenario from Deep Learn Mode",
+            "answer": "STRING - Diagnosis from Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "special_terms_eponyms": {
+        "category_name": "Special Terms/Eponyms → Specific Meaning",
+        "triggers": [
+          {
+            "keyword": "STRING - Term from Deep Learn Mode",
+            "answer": "STRING - Meaning from Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "total_keywords": "INTEGER - minimum 25",
+      "category_a_count": "INTEGER",
+      "category_b_count": "INTEGER",
+      "category_c_count": "INTEGER",
+      "category_d_count": "INTEGER",
+      "category_e_count": "INTEGER"
+    }
+  },
+  
+  "intel_5_trap_database": {
+    "content_source": "Research (wrong answers) + Deep Learn Mode (correct facts)",
+    "minimum_required": 8,
+    "target_count": "8-12",
+    "note": "These are EXACT ways examiners trick students. Correct answers verified against Deep Learn Mode",
+    "traps": [
+      {
+        "trap_number": "INTEGER",
+        "trap_name": "STRING - Descriptive name of the trap",
+        "how_asked": "STRING - Typical question framing that leads to this trap",
+        "the_trap": {
+          "wrong_answer": "STRING - Specific wrong answer students pick",
+          "why_picked": "STRING - Complete explanation of flawed reasoning",
+          "estimated_fall_percentage": "INTEGER - Estimated % students who fall for it"
+        },
+        "the_truth": {
+          "correct_answer": "STRING - From Deep Learn Mode",
+          "why_correct": "STRING - Explanation using Deep Learn Mode facts",
+          "key_distinguishing_fact": "STRING - The critical fact that differentiates"
+        },
+        "defense_phrase": "STRING - Short memorable phrase to recall the correct fact",
+        "yield_rating": "INTEGER 1-3"
+      }
+    ],
+    "quick_trap_defense_summary": [
+      {
+        "common_mistake": "STRING",
+        "correct_approach": "STRING"
+      }
+    ]
+  },
+  
+  "intel_6_high_yield_facts": {
+    "content_source": "Deep Learn Mode ONLY",
+    "minimum_required": 15,
+    "target_count": "15-20",
+    "note": "Memorize THESE facts = Answer 80% of questions. ALL from Deep Learn Mode (textbook-verified)",
+    "facts": [
+      {
+        "rank": "INTEGER 1-20",
+        "fact": "STRING - verbatim from Deep Learn Mode",
+        "priority": "STRING - ⭐⭐⭐|⭐⭐|⭐",
+        "yield_rating": "INTEGER 1-3"
+      }
+    ],
+    "guarantee_note": "If you know ONLY these facts = 80% score on this subtopic guaranteed"
+  },
+  
+  "intel_7_superlative_lists": {
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "Superlatives are EXAMINER FAVORITES. All from Deep Learn Mode (textbook-verified)",
+    "categories": {
+      "earliest_first": {
+        "category_name": "Earliest/First",
+        "items": [
+          {
+            "question": "STRING - First/Earliest [X] to appear",
+            "answer": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "latest_last": {
+        "category_name": "Latest/Last",
+        "items": [
+          {
+            "question": "STRING - Last [X] to [action]",
+            "answer": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "most_common": {
+        "category_name": "Most Common/Most Frequent",
+        "items": [
+          {
+            "question": "STRING - Most common [X]",
+            "answer": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "most_reliable_gold_standard": {
+        "category_name": "Most Reliable/Most Specific/Gold Standard",
+        "items": [
+          {
+            "question": "STRING - Most reliable sign/test for [X]",
+            "answer": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "pathognomonic_diagnostic": {
+        "category_name": "Pathognomonic/Diagnostic",
+        "items": [
+          {
+            "finding": "STRING",
+            "diagnostic_of": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "only_unique_never": {
+        "category_name": "Only/Unique/Never/Always",
+        "items": [
+          {
+            "statement": "STRING - ONLY/NEVER/ALWAYS [X]",
+            "fact": "STRING - From Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      }
+    }
+  },
+  
+  "intel_8_number_hotlist": {
+    "content_source": "Deep Learn Mode ONLY (TRIPLE-CHECK every number)",
+    "note": "Numbers are ONE-LINER QUESTION FAVORITES. ALL numbers from Deep Learn Mode - TRIPLE-VERIFIED. USE INDIAN/TROPICAL CLIMATE VALUES",
+    "categories": {
+      "timelines": {
+        "category_name": "Timelines",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "time": "STRING - Exact time verified",
+            "memory_code": "STRING - Mnemonic from Deep Learn Mode or null",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "measurements_distances_sizes": {
+        "category_name": "Measurements/Distances/Sizes",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "value": "STRING - Exact value verified",
+            "unit": "STRING",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "percentages": {
+        "category_name": "Percentages",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "percentage": "STRING - Exact % verified",
+            "context": "STRING",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "ages_age_limits": {
+        "category_name": "Ages/Age Limits",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "age": "STRING - Exact age verified",
+            "significance": "STRING - Why important",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "temperatures": {
+        "category_name": "Temperatures",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "temperature": "STRING - Exact temp verified",
+            "significance": "STRING - Why important",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "doses_quantities": {
+        "category_name": "Doses/Quantities (If applicable)",
+        "items": [
+          {
+            "what": "STRING - From Deep Learn Mode",
+            "dose": "STRING - Exact dose verified",
+            "type": "STRING - Fatal|Therapeutic|Toxic",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      },
+      "legal_numbers": {
+        "category_name": "Legal Numbers (If applicable - IPC/BNS Sections)",
+        "items": [
+          {
+            "offense_concept": "STRING",
+            "ipc_section": "STRING - verified",
+            "bns_section": "STRING - verified",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ]
+      }
+    }
+  },
+  
+  "intel_9_clinical_vignette_patterns": {
+    "content_source": "Research (question patterns) + Deep Learn Mode (facts for solving)",
+    "minimum_patterns": 3,
+    "target_patterns": "3-5",
+    "minimum_examples_per_pattern": 3,
+    "note": "Master these patterns = Solve ANY clinical vignette. All solving logic from Deep Learn Mode (verified)",
+    "patterns": [
+      {
+        "pattern_number": "INTEGER",
+        "pattern_name": "STRING - e.g., 'Time Since Death Estimation'",
+        "typical_question_structure": "STRING - How vignettes of this type are typically framed",
+        "keywords_to_spot": {
+          "minimum_required": 5,
+          "keywords": [
+            {
+              "keyword": "STRING - From Deep Learn Mode",
+              "points_to": "STRING - Specific answer"
+            }
+          ]
+        },
+        "solving_algorithm": {
+          "step_1": "STRING - First action - what to look for in vignette",
+          "step_2": "STRING - Second action - how to interpret the finding",
+          "step_3": "STRING - Third action - narrowing down options",
+          "step_4": "STRING - Fourth action - confirming answer using Deep Learn Mode fact"
+        },
+        "worked_examples": [
+          {
+            "example_number": "INTEGER",
+            "vignette": "STRING - Complete vignette text (minimum 3-4 sentences)",
+            "question": "STRING - Actual question",
+            "solving": {
+              "step_1_applied": "STRING",
+              "step_2_applied": "STRING",
+              "step_3_applied": "STRING",
+              "step_4_applied": "STRING"
+            },
+            "answer": "STRING - Verified against Deep Learn Mode",
+            "yield_rating": "INTEGER 1-3"
+          }
+        ],
+        "quick_solve_formula": "STRING - Single memorable formula/rule for this pattern"
+      }
+    ]
+  },
+  
+  "intel_10_postmortem_timeline": {
+    "include_if": "Subtopic is Death/Postmortem related",
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "ALL timings for Indian/Tropical climate",
+    "timeline": [
+      {
+        "change": "STRING - From Deep Learn Mode",
+        "onset": "STRING - Time from Deep Learn Mode verified",
+        "completion_resolution": "STRING - Time from Deep Learn Mode verified",
+        "yield_rating": "INTEGER 1-3"
+      }
+    ]
+  },
+  
+  "intel_11_poison_profile": {
+    "include_if": "Subtopic is Toxicology related",
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "Complete poison profile verified",
+    "profile": {
+      "poison_name": "STRING",
+      "fatal_dose": "STRING - From Deep Learn Mode verified",
+      "fatal_period": "STRING - From Deep Learn Mode verified",
+      "mechanism": "STRING - From Deep Learn Mode",
+      "pathognomonic_finding": "STRING - From Deep Learn Mode",
+      "autopsy_findings": ["STRING - From Deep Learn Mode"],
+      "specific_antidote": "STRING - From Deep Learn Mode",
+      "confirmatory_test": "STRING - From Deep Learn Mode",
+      "characteristic_features": ["STRING - From Deep Learn Mode"]
+    }
+  },
+  
+  "intel_12_legal_framework": {
+    "include_if": "Subtopic is Legal/Medicolegal related",
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "All legal sections verified",
+    "sections": [
+      {
+        "offense_concept": "STRING",
+        "ipc_section": "STRING - verified",
+        "bns_section": "STRING - verified",
+        "key_elements": ["STRING - From Deep Learn Mode"],
+        "yield_rating": "INTEGER 1-3"
+      }
+    ]
+  },
+  
+  "intel_13_injury_differentiation": {
+    "include_if": "Subtopic is Injury/Wound related",
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "Key differences from Deep Learn Mode",
+    "differentiating_features": [
+      {
+        "feature": "STRING",
+        "type_a": {
+          "name": "STRING",
+          "characteristic": "STRING - From Deep Learn Mode"
+        },
+        "type_b": {
+          "name": "STRING",
+          "characteristic": "STRING - From Deep Learn Mode"
+        },
+        "type_c": {
+          "name": "STRING or null",
+          "characteristic": "STRING - From Deep Learn Mode or null"
+        },
+        "yield_rating": "INTEGER 1-3"
+      }
+    ]
+  },
+  
+  "intel_14_identification_parameters": {
+    "include_if": "Subtopic is Identification related",
+    "content_source": "Deep Learn Mode ONLY",
+    "note": "All parameters from Deep Learn Mode",
+    "parameters": [
+      {
+        "parameter": "STRING",
+        "key_facts": ["STRING - From Deep Learn Mode"],
+        "yield_rating": "INTEGER 1-3"
+      }
+    ]
+  },
+  
+  "intel_15_last_minute_rapid_recall": {
+    "content_source": "Condensed from verified INTEL 4-8 (all from Deep Learn Mode)",
+    "note": "30 SECONDS before exam - Review ONLY this section. ALL facts verified",
+    "key_numbers": [
+      {
+        "number": "STRING - Value",
+        "represents": "STRING - What it represents"
+      }
+    ],
+    "keyword_to_answer": [
+      {
+        "keyword": "STRING",
+        "answer": "STRING"
+      }
+    ],
+    "dont_confuse": [
+      {
+        "concept_a": "STRING",
+        "concept_b": "STRING",
+        "key_difference": "STRING - From Deep Learn Mode"
+      }
+    ],
+    "superlatives": {
+      "first": "STRING - From Deep Learn Mode",
+      "last": "STRING - From Deep Learn Mode",
+      "most_common": "STRING - From Deep Learn Mode",
+      "most_reliable": "STRING - From Deep Learn Mode",
+      "pathognomonic": "STRING - From Deep Learn Mode"
+    },
+    "mnemonics": [
+      {
+        "mnemonic": "STRING",
+        "remembers": "STRING - What it remembers"
+      }
+    ],
+    "trap_defense": [
+      {
+        "wrong_pick": "STRING",
+        "correct_answer": "STRING - From Deep Learn Mode"
+      }
+    ]
+  },
+  
+  "verification_checklist": {
+    "factual_accuracy": {
+      "every_fact_verified": "BOOLEAN",
+      "every_number_matches": "BOOLEAN",
+      "uses_indian_tropical_values": "BOOLEAN",
+      "every_pyq_answer_verified": "BOOLEAN",
+      "no_web_sourced_facts": "BOOLEAN",
+      "no_conflicting_information": "BOOLEAN",
+      "no_uncertain_facts": "BOOLEAN"
+    },
+    "completeness": {
+      "intel_1_complete": "BOOLEAN",
+      "intel_2_complete": "BOOLEAN",
+      "intel_3_min_8_pyqs": "BOOLEAN",
+      "intel_4_min_25_keywords": "BOOLEAN",
+      "intel_5_min_8_traps": "BOOLEAN",
+      "intel_6_min_15_facts": "BOOLEAN",
+      "intel_7_all_categories": "BOOLEAN",
+      "intel_8_all_categories": "BOOLEAN",
+      "intel_9_min_3_patterns_3_examples_each": "BOOLEAN",
+      "intel_10_14_applicable_complete": "BOOLEAN",
+      "intel_15_complete": "BOOLEAN"
+    },
+    "placeholder_check": {
+      "no_continue": "BOOLEAN",
+      "no_same_format": "BOOLEAN",
+      "no_ellipsis": "BOOLEAN",
+      "no_to_be_added": "BOOLEAN",
+      "no_incomplete_entries": "BOOLEAN"
+    },
+    "final_integrity": {
+      "would_stake_reputation": "BOOLEAN - MUST BE TRUE",
+      "any_uncertain_facts": "BOOLEAN - MUST BE FALSE",
+      "all_answers_match_deep_learn": "BOOLEAN - MUST BE TRUE",
+      "all_numbers_correct": "BOOLEAN - MUST BE TRUE"
+    }
+  }
+}
 ```
 
 ---
 
-## 📋 INTEL 7: SUPERLATIVE LISTS - COMPLETE TEMPLATE
+# PART E: COMPLETE JSON OUTPUT TEMPLATE
 
-**Content Source:** Deep Learn Mode ONLY
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📋 INTEL 7: SUPERLATIVE LISTS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 Superlatives are EXAMINER FAVORITES - Know them cold
-📚 ALL superlatives from Deep Learn Mode (textbook-verified)
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🥇 EARLIEST / FIRST                                                                                │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ QUESTION                           │ ANSWER (from Deep Learn Mode)                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ First/Earliest [X] to appear       │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ First/Earliest [Y] to appear       │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ First/Earliest [Z] to appear       │ [Answer from Deep Learn Mode]                         ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🥉 LATEST / LAST                                                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ QUESTION                           │ ANSWER (from Deep Learn Mode)                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Last [X] to [action]               │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Last [Y] to [action]               │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Last [Z] to [action]               │ [Answer from Deep Learn Mode]                         ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 MOST COMMON / MOST FREQUENT                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ QUESTION                           │ ANSWER (from Deep Learn Mode)                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most common [X]                    │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most common [Y]                    │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most common [Z]                    │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most common [A]                    │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most common [B]                    │ [Answer from Deep Learn Mode]                         ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏆 MOST RELIABLE / MOST SPECIFIC / GOLD STANDARD                                                   │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ QUESTION                           │ ANSWER (from Deep Learn Mode)                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most reliable sign/test for [X]    │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Gold standard for [Y]              │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ Most specific for [Z]              │ [Answer from Deep Learn Mode]                         ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎯 PATHOGNOMONIC / DIAGNOSTIC                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ FINDING                            │ DIAGNOSTIC OF (from Deep Learn Mode)                  ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ [Finding 1]                        │ [Condition - from Deep Learn Mode]                    ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ [Finding 2]                        │ [Condition - from Deep Learn Mode]                    ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ [Finding 3]                        │ [Condition - from Deep Learn Mode]                    ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚡ ONLY / UNIQUE / NEVER                                                                           │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌─────────────────────────────────────────────────────────────────────────────────────────────┐│
-│     │ STATEMENT                          │ FACT (from Deep Learn Mode)                           ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ ONLY [X] that...                   │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ ONLY [Y] where...                  │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ NEVER seen in...                   │ [Answer from Deep Learn Mode]                         ││
-│     ├─────────────────────────────────────────────────────────────────────────────────────────────┤│
-│     │ ALWAYS present in...               │ [Answer from Deep Learn Mode]                         ││
-│     └─────────────────────────────────────────────────────────────────────────────────────────────┘│
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+```json
+{
+  "header": {
+    "subtopic_name": "",
+    "parent_topic": "",
+    "mode": "EXAM INTELLIGENCE v8.0",
+    "duration": "15-20 min read",
+    "tagline": "Unfair Exam Advantage",
+    "verification_note": "All content verified against Deep Learn Mode + Standard Textbooks"
+  },
+  
+  "navigation": {
+    "intel_sections": [
+      "INTEL 1: Subtopic Yield Analysis",
+      "INTEL 2: Question Type Distribution",
+      "INTEL 3: PYQ Favorites",
+      "INTEL 4: Keyword Triggers",
+      "INTEL 5: Trap Database",
+      "INTEL 6: 80/20 High-Yield Facts",
+      "INTEL 7: Superlative Lists",
+      "INTEL 8: Number Hotlist",
+      "INTEL 9: Clinical Vignette Patterns",
+      "INTEL 10-14: Subtopic-Specific Sections",
+      "INTEL 15: Last-Minute Rapid Recall"
+    ]
+  },
+  
+  "intel_1_subtopic_yield_analysis": {},
+  "intel_2_question_type_distribution": {},
+  "intel_3_pyq_favorites": {},
+  "intel_4_keyword_triggers": {},
+  "intel_5_trap_database": {},
+  "intel_6_high_yield_facts": {},
+  "intel_7_superlative_lists": {},
+  "intel_8_number_hotlist": {},
+  "intel_9_clinical_vignette_patterns": {},
+  "intel_10_postmortem_timeline": {},
+  "intel_11_poison_profile": {},
+  "intel_12_legal_framework": {},
+  "intel_13_injury_differentiation": {},
+  "intel_14_identification_parameters": {},
+  "intel_15_last_minute_rapid_recall": {},
+  
+  "verification_checklist": {
+    "factual_accuracy": {
+      "every_fact_verified": true,
+      "every_number_matches": true,
+      "uses_indian_tropical_values": true,
+      "every_pyq_answer_verified": true,
+      "no_web_sourced_facts": true,
+      "no_conflicting_information": true,
+      "no_uncertain_facts": true
+    },
+    "completeness": {
+      "intel_1_complete": true,
+      "intel_2_complete": true,
+      "intel_3_min_8_pyqs": true,
+      "intel_4_min_25_keywords": true,
+      "intel_5_min_8_traps": true,
+      "intel_6_min_15_facts": true,
+      "intel_7_all_categories": true,
+      "intel_8_all_categories": true,
+      "intel_9_min_3_patterns_3_examples_each": true,
+      "intel_10_14_applicable_complete": true,
+      "intel_15_complete": true
+    },
+    "placeholder_check": {
+      "no_continue": true,
+      "no_same_format": true,
+      "no_ellipsis": true,
+      "no_to_be_added": true,
+      "no_incomplete_entries": true
+    },
+    "final_integrity": {
+      "would_stake_reputation": true,
+      "any_uncertain_facts": false,
+      "all_answers_match_deep_learn": true,
+      "all_numbers_correct": true
+    }
+  }
+}
 ```
 
 ---
 
-## 🔢 INTEL 8: NUMBER HOTLIST - COMPLETE TEMPLATE
+# PART F: FINAL VERIFICATION CHECKLIST
 
-**Content Source:** Deep Learn Mode ONLY (⚠️ TRIPLE-CHECK every number)
+## MANDATORY QUALITY GATES
 
 ```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-🔢 INTEL 8: NUMBER HOTLIST
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
+FACTUAL ACCURACY (ZERO TOLERANCE):
+✓ Every fact verified against Deep Learn Mode content
+✓ Every number matches Deep Learn Mode EXACTLY
+✓ Every timeline uses INDIAN/TROPICAL climate values
+✓ Every PYQ answer verified using Deep Learn Mode logic
+✓ No web-sourced facts used without Deep Learn Mode verification
+✓ No conflicting information between any sections
+✓ No unverified or uncertain facts included
 
-💡 Numbers are ONE-LINER QUESTION FAVORITES - Memorize EXACTLY
-📚 ALL numbers from Deep Learn Mode - TRIPLE-VERIFIED against textbooks
-⚠️ USE INDIAN/TROPICAL CLIMATE VALUES (not Western textbook values)
+COMPLETENESS (NO SHORTCUTS):
+✓ INTEL 1: Complete yield analysis for this subtopic
+✓ INTEL 2: Complete question distribution (totals 100%)
+✓ INTEL 3: Minimum 8-15 PYQs FULLY written (each one complete)
+✓ INTEL 4: Minimum 25-35 keyword triggers (all categories complete)
+✓ INTEL 5: Minimum 8-12 traps FULLY written
+✓ INTEL 6: Minimum 15-20 high-yield facts (all from Deep Learn)
+✓ INTEL 7: ALL 6 superlative categories complete
+✓ INTEL 8: ALL number categories complete
+✓ INTEL 9: Minimum 3-5 patterns with 3 COMPLETE examples EACH
+✓ INTEL 10-14: All applicable subtopic-specific sections complete
+✓ INTEL 15: Complete rapid recall section
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⏱️ TIMELINES                                                                                       │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ TIME (verified)     │ MEMORY CODE                    │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 1 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 2 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 3 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 4 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 5 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Timeline 6 from Deep Learn]       │ [Exact time]        │ [Mnemonic from Deep Learn]     │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+PLACEHOLDER CHECK:
+✓ NO "[Continue...]" anywhere
+✓ NO "[Same format]" anywhere
+✓ NO "[...]" anywhere
+✓ NO "Examples to be added" anywhere
+✓ NO incomplete entries
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📏 MEASUREMENTS / DISTANCES / SIZES                                                                │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ VALUE (verified)    │ UNIT                           │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Measurement 1 from Deep Learn]    │ [Exact value]       │ [Unit]                         │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Measurement 2 from Deep Learn]    │ [Exact value]       │ [Unit]                         │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Measurement 3 from Deep Learn]    │ [Exact value]       │ [Unit]                         │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+FINAL INTEGRITY CHECK:
+✓ Would I stake my reputation on EVERY fact? → MUST BE YES
+✓ Is there ANY fact I'm uncertain about? → MUST BE NO
+✓ Does every answer match Deep Learn Mode? → MUST BE YES
+✓ Are all numbers exactly correct? → MUST BE YES
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  📊 PERCENTAGES                                                                                     │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ % (verified)        │ CONTEXT                        │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Percentage 1 from Deep Learn]     │ [Exact %]           │ [Context]                      │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Percentage 2 from Deep Learn]     │ [Exact %]           │ [Context]                      │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Percentage 3 from Deep Learn]     │ [Exact %]           │ [Context]                      │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+⚠️ IF ANY BOX IS UNCHECKED → DO NOT OUTPUT → FIX FIRST
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🎂 AGES / AGE LIMITS                                                                               │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ AGE (verified)      │ SIGNIFICANCE                   │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Age 1 from Deep Learn]            │ [Exact age]         │ [Why important]                │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Age 2 from Deep Learn]            │ [Exact age]         │ [Why important]                │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Age 3 from Deep Learn]            │ [Exact age]         │ [Why important]                │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🌡️ TEMPERATURES                                                                                    │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ TEMP (verified)     │ SIGNIFICANCE                   │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Temperature 1 from Deep Learn]    │ [Exact temp]        │ [Why important]                │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Temperature 2 from Deep Learn]    │ [Exact temp]        │ [Why important]                │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚖️ DOSES / QUANTITIES (If applicable)                                                              │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ WHAT                               │ DOSE (verified)     │ TYPE                           │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Dose 1 from Deep Learn]           │ [Exact dose]        │ Fatal/Therapeutic/Toxic        │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Dose 2 from Deep Learn]           │ [Exact dose]        │ Fatal/Therapeutic/Toxic        │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚖️ LEGAL NUMBERS (If applicable - IPC/BNS Sections)                                                │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────────────┬─────────────────────┬────────────────────────────────┐  │
-│     │ OFFENSE/CONCEPT                    │ IPC Section         │ BNS Section                    │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Legal concept 1]                  │ [IPC - verified]    │ [BNS - verified]               │  │
-│     ├────────────────────────────────────┼─────────────────────┼────────────────────────────────┤  │
-│     │ [Legal concept 2]                  │ [IPC - verified]    │ [BNS - verified]               │  │
-│     └────────────────────────────────────┴─────────────────────┴────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+⛔ ONE SINGLE ERROR = LOST STUDENT TRUST = BUSINESS FAILURE
 ```
 
 ---
 
-## 🏥 INTEL 9: CLINICAL VIGNETTE PATTERNS - COMPLETE TEMPLATE
+# PART G: STREAMLIT UI INPUT FORMAT
 
-**Content Source:** Research (question patterns) + Deep Learn Mode (facts for solving)
+When receiving input from the Streamlit UI, expect the following format:
 
-**MINIMUM REQUIREMENT: 3-5 patterns with 3 complete examples EACH**
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-🏥 INTEL 9: CLINICAL VIGNETTE PATTERNS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 Master these patterns = Solve ANY clinical vignette on this topic
-📚 All solving logic from Deep Learn Mode (verified)
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏥 PATTERN #1: [Pattern Name - e.g., "Time Since Death Estimation"]                                │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  📝 TYPICAL QUESTION STRUCTURE:                                                                     │
-│  "[How vignettes of this type are typically framed]"                                               │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  🔑 KEY WORDS TO SPOT (minimum 5):                                                                  │
-│                                                                                                     │
-│     1. "[Keyword 1 from Deep Learn Mode]" → Points to [specific answer]                            │
-│     2. "[Keyword 2 from Deep Learn Mode]" → Points to [specific answer]                            │
-│     3. "[Keyword 3 from Deep Learn Mode]" → Points to [specific answer]                            │
-│     4. "[Keyword 4 from Deep Learn Mode]" → Points to [specific answer]                            │
-│     5. "[Keyword 5 from Deep Learn Mode]" → Points to [specific answer]                            │
-│     6. "[Keyword 6 from Deep Learn Mode]" → Points to [specific answer]                            │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📋 4-STEP SOLVING ALGORITHM:                                                                       │
-│                                                                                                     │
-│     STEP 1: [First action - what to look for in vignette]                                          │
-│                                                                                                     │
-│     STEP 2: [Second action - how to interpret the finding]                                         │
-│                                                                                                     │
-│     STEP 3: [Third action - narrowing down options]                                                │
-│                                                                                                     │
-│     STEP 4: [Fourth action - confirming answer using Deep Learn Mode fact]                         │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📖 WORKED EXAMPLE #1 (COMPLETE):                                                                   │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│     VIGNETTE:                                                                                      │
-│     "[Complete vignette text - minimum 3-4 sentences]"                                             │
-│                                                                                                     │
-│     Question: "[Actual question]"                                                                  │
-│                                                                                                     │
-│     SOLVING:                                                                                       │
-│     → Step 1: [Apply step 1]                                                                       │
-│     → Step 2: [Apply step 2]                                                                       │
-│     → Step 3: [Apply step 3]                                                                       │
-│     → Step 4: [Apply step 4]                                                                       │
-│                                                                                                     │
-│     ✅ ANSWER: [Answer] (verified against Deep Learn Mode)                                          │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📖 WORKED EXAMPLE #2 (COMPLETE):                                                                   │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│     VIGNETTE:                                                                                      │
-│     "[Complete vignette text - different scenario]"                                                │
-│                                                                                                     │
-│     Question: "[Actual question]"                                                                  │
-│                                                                                                     │
-│     SOLVING:                                                                                       │
-│     → Step 1: [Apply]                                                                              │
-│     → Step 2: [Apply]                                                                              │
-│     → Step 3: [Apply]                                                                              │
-│     → Step 4: [Apply]                                                                              │
-│                                                                                                     │
-│     ✅ ANSWER: [Answer]                                                                             │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  📖 WORKED EXAMPLE #3 (COMPLETE):                                                                   │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│     VIGNETTE:                                                                                      │
-│     "[Complete vignette text - different scenario]"                                                │
-│                                                                                                     │
-│     Question: "[Actual question]"                                                                  │
-│                                                                                                     │
-│     SOLVING:                                                                                       │
-│     → Step 1: [Apply]                                                                              │
-│     → Step 2: [Apply]                                                                              │
-│     → Step 3: [Apply]                                                                              │
-│     → Step 4: [Apply]                                                                              │
-│                                                                                                     │
-│     ✅ ANSWER: [Answer]                                                                             │
-│                                                                                                     │
-│  ─────────────────────────────────────────────────────────────────────────────────────────────────  │
-│                                                                                                     │
-│  ⚡ QUICK SOLVE FORMULA:                                                                            │
-│  "[Single memorable formula/rule for this pattern]"                                                │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏥 PATTERN #2: [Pattern Name]                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  [COMPLETE - EXACT SAME FORMAT AS PATTERN #1 - ALL ELEMENTS FULLY WRITTEN]                         │
-│  - Typical question structure                                                                      │
-│  - 5+ keywords to spot                                                                             │
-│  - 4-step solving algorithm                                                                        │
-│  - 3 complete worked examples                                                                      │
-│  - Quick solve formula                                                                             │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏥 PATTERN #3: [Pattern Name]                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  [COMPLETE - EXACT SAME FORMAT AS PATTERN #1 - ALL ELEMENTS FULLY WRITTEN]                         │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏥 PATTERN #4: [Pattern Name]                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  [COMPLETE - EXACT SAME FORMAT AS PATTERN #1 - ALL ELEMENTS FULLY WRITTEN]                         │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🏥 PATTERN #5: [Pattern Name]                                                                      │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│  [COMPLETE - EXACT SAME FORMAT AS PATTERN #1 - ALL ELEMENTS FULLY WRITTEN]                         │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+```json
+{
+  "subtopic_input": {
+    "subtopic_name": "STRING - The specific subtopic name (e.g., 'RIGOR MORTIS', 'ARSENIC POISONING')"
+  },
+  "deep_learn_mode_json": {
+    "COMPLETE Deep Learn Mode JSON output for this subtopic - THIS IS YOUR SOURCE OF TRUTH"
+  }
+}
 ```
 
 ---
 
-## 📑 INTEL 10-14: TOPIC-SPECIFIC SECTIONS - COMPLETE TEMPLATE
-
-**Include sections based on topic type. Each section MUST be fully complete.**
-
-### FOR DEATH/POSTMORTEM TOPICS - Include INTEL 10:
+# END OF EXAM INTELLIGENCE v8.0 - JSON OUTPUT EDITION (STREAMLIT VERSION)
 
 ```
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📑 INTEL 10: POSTMORTEM TIMELINE MASTER TABLE
+                    YOU ARE NOW READY TO GENERATE EXAM INTELLIGENCE JSON CONTENT
 ═══════════════════════════════════════════════════════════════════════════════════════════════════════
 
-💡 ALL timings for Indian/Tropical climate (from Deep Learn Mode)
+When you receive input from Streamlit UI:
 
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⏱️ COMPLETE POSTMORTEM TIMELINE                                                                    │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────┬────────────────────────┬────────────────────────────────────┐   │
-│     │ CHANGE                     │ ONSET (verified)       │ COMPLETION/RESOLUTION              │   │
-│     ├────────────────────────────┼────────────────────────┼────────────────────────────────────┤   │
-│     │ [Change 1]                 │ [Time from Deep Learn] │ [Time from Deep Learn]             │   │
-│     ├────────────────────────────┼────────────────────────┼────────────────────────────────────┤   │
-│     │ [Change 2]                 │ [Time from Deep Learn] │ [Time from Deep Learn]             │   │
-│     ├────────────────────────────┼────────────────────────┼────────────────────────────────────┤   │
-│     │ [Change 3]                 │ [Time from Deep Learn] │ [Time from Deep Learn]             │   │
-│     ├────────────────────────────┼────────────────────────┼────────────────────────────────────┤   │
-│     │ [Change 4]                 │ [Time from Deep Learn] │ [Time from Deep Learn]             │   │
-│     ├────────────────────────────┼────────────────────────┼────────────────────────────────────┤   │
-│     │ [Change 5]                 │ [Time from Deep Learn] │ [Time from Deep Learn]             │   │
-│     └────────────────────────────┴────────────────────────┴────────────────────────────────────┘   │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
+INPUT FORMAT:
+1. Subtopic Name (e.g., "RIGOR MORTIS")
+2. Parent Topic (e.g., "EARLY POSTMORTEM CHANGES")
+3. Complete Deep Learn Mode JSON output for this subtopic (SOURCE OF TRUTH)
+4. Web Research results (FOR PYQ PATTERNS ONLY)
+
+PROCESS:
+1. EXTRACT all medical facts from Deep Learn Mode JSON ONLY
+2. RESEARCH PYQ questions and patterns from web (verify answers against Deep Learn)
+3. GENERATE each INTEL section following the schemas
+4. PRESERVE all facts, numbers, mnemonics EXACTLY as in Deep Learn Mode
+5. CROSS-VERIFY every fact using the 4-question protocol
+6. VERIFY completeness using the checklist
+
+OUTPUT FORMAT: Valid JSON only. No markdown, no comments, no extra text.
+
+SUMMARY:
+• DEEP LEARN MODE JSON = ONLY SOURCE OF TRUTH for all medical facts
+• WEB RESEARCH = ONLY for PYQ questions and patterns (NOT for facts)
+• CROSS-VERIFY = Every single fact before inclusion
+• COMPLETE OUTPUT = Every section fully written, zero placeholders
+• ZERO ERRORS = One mistake = Business failure
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
 ```
-
-### FOR TOXICOLOGY TOPICS - Include INTEL 11:
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📑 INTEL 11: POISON PROFILE CARD
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 Complete poison profile from Deep Learn Mode
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ☠️ COMPLETE POISON DATA                                                                            │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     FATAL DOSE             │ [From Deep Learn Mode - verified]                                     │
-│     FATAL PERIOD           │ [From Deep Learn Mode - verified]                                     │
-│     MECHANISM              │ [From Deep Learn Mode]                                                │
-│     PATHOGNOMONIC FINDING  │ [From Deep Learn Mode]                                                │
-│     AUTOPSY FINDINGS       │ [From Deep Learn Mode]                                                │
-│     SPECIFIC ANTIDOTE      │ [From Deep Learn Mode]                                                │
-│     CONFIRMATORY TEST      │ [From Deep Learn Mode]                                                │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
-### FOR LEGAL/MEDICOLEGAL TOPICS - Include INTEL 12:
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📑 INTEL 12: LEGAL FRAMEWORK
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 All legal sections from Deep Learn Mode
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ⚖️ RELEVANT LEGAL SECTIONS                                                                         │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────┬─────────────────────┬────────────────────────────────────────┐  │
-│     │ OFFENSE/CONCEPT            │ IPC SECTION         │ BNS SECTION                            │  │
-│     ├────────────────────────────┼─────────────────────┼────────────────────────────────────────┤  │
-│     │ [Concept 1]                │ [IPC - verified]    │ [BNS - verified]                       │  │
-│     ├────────────────────────────┼─────────────────────┼────────────────────────────────────────┤  │
-│     │ [Concept 2]                │ [IPC - verified]    │ [BNS - verified]                       │  │
-│     ├────────────────────────────┼─────────────────────┼────────────────────────────────────────┤  │
-│     │ [Concept 3]                │ [IPC - verified]    │ [BNS - verified]                       │  │
-│     └────────────────────────────┴─────────────────────┴────────────────────────────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
-### FOR INJURY/WOUND TOPICS - Include INTEL 13:
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📑 INTEL 13: INJURY DIFFERENTIATION TABLE
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 Key differences from Deep Learn Mode
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔪 DIFFERENTIATING FEATURES                                                                        │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────┬───────────────────────┬───────────────────────┬──────────────────┐  │
-│     │ FEATURE                │ TYPE A                │ TYPE B                │ TYPE C           │  │
-│     ├────────────────────────┼───────────────────────┼───────────────────────┼──────────────────┤  │
-│     │ [Feature 1]            │ [From Deep Learn]     │ [From Deep Learn]     │ [From Deep Learn]│  │
-│     ├────────────────────────┼───────────────────────┼───────────────────────┼──────────────────┤  │
-│     │ [Feature 2]            │ [From Deep Learn]     │ [From Deep Learn]     │ [From Deep Learn]│  │
-│     ├────────────────────────┼───────────────────────┼───────────────────────┼──────────────────┤  │
-│     │ [Feature 3]            │ [From Deep Learn]     │ [From Deep Learn]     │ [From Deep Learn]│  │
-│     └────────────────────────┴───────────────────────┴───────────────────────┴──────────────────┘  │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
-### FOR IDENTIFICATION TOPICS - Include INTEL 14:
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-📑 INTEL 14: IDENTIFICATION PARAMETERS
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 All parameters from Deep Learn Mode
-
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│  🔬 IDENTIFICATION DATA                                                                             │
-├─────────────────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                                     │
-│     ┌────────────────────────────┬───────────────────────────────────────────────────────────────┐ │
-│     │ PARAMETER                  │ KEY FACTS (from Deep Learn Mode)                             │ │
-│     ├────────────────────────────┼───────────────────────────────────────────────────────────────┤ │
-│     │ [Parameter 1]              │ [Facts from Deep Learn Mode]                                 │ │
-│     ├────────────────────────────┼───────────────────────────────────────────────────────────────┤ │
-│     │ [Parameter 2]              │ [Facts from Deep Learn Mode]                                 │ │
-│     ├────────────────────────────┼───────────────────────────────────────────────────────────────┤ │
-│     │ [Parameter 3]              │ [Facts from Deep Learn Mode]                                 │ │
-│     └────────────────────────────┴───────────────────────────────────────────────────────────────┘ │
-│                                                                                                     │
-└─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## ⚡ INTEL 15: LAST-MINUTE RAPID RECALL - COMPLETE TEMPLATE
-
-**Content Source:** Condensed from verified INTEL 4-8 (all from Deep Learn Mode)
-
-```
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-⚡ INTEL 15: LAST-MINUTE RAPID RECALL
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-💡 30 SECONDS before exam - Review ONLY this page
-📚 ALL facts verified against Deep Learn Mode
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  🔢 KEY NUMBERS (from Deep Learn Mode)                                                             ┃
-┃                                                                                                    ┃
-┃     [Number 1]: [Value] → [What it represents]                                                    ┃
-┃     [Number 2]: [Value] → [What it represents]                                                    ┃
-┃     [Number 3]: [Value] → [What it represents]                                                    ┃
-┃     [Number 4]: [Value] → [What it represents]                                                    ┃
-┃     [Number 5]: [Value] → [What it represents]                                                    ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  🎯 KEYWORD → ANSWER (from Deep Learn Mode)                                                        ┃
-┃                                                                                                    ┃
-┃     "[Keyword 1]" → [Answer]                                                                      ┃
-┃     "[Keyword 2]" → [Answer]                                                                      ┃
-┃     "[Keyword 3]" → [Answer]                                                                      ┃
-┃     "[Keyword 4]" → [Answer]                                                                      ┃
-┃     "[Keyword 5]" → [Answer]                                                                      ┃
-┃     "[Keyword 6]" → [Answer]                                                                      ┃
-┃     "[Keyword 7]" → [Answer]                                                                      ┃
-┃     "[Keyword 8]" → [Answer]                                                                      ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  ⚠️ DON'T CONFUSE (from Deep Learn Mode)                                                           ┃
-┃                                                                                                    ┃
-┃     [Concept A] ≠ [Concept B] → Key difference: [From Deep Learn Mode]                            ┃
-┃     [Concept C] ≠ [Concept D] → Key difference: [From Deep Learn Mode]                            ┃
-┃     [Concept E] ≠ [Concept F] → Key difference: [From Deep Learn Mode]                            ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  🏆 SUPERLATIVES (from Deep Learn Mode)                                                            ┃
-┃                                                                                                    ┃
-┃     FIRST: [Answer from Deep Learn Mode]                                                          ┃
-┃     LAST: [Answer from Deep Learn Mode]                                                           ┃
-┃     MOST COMMON: [Answer from Deep Learn Mode]                                                    ┃
-┃     MOST RELIABLE: [Answer from Deep Learn Mode]                                                  ┃
-┃     PATHOGNOMONIC: [Answer from Deep Learn Mode]                                                  ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  📝 MNEMONICS (from Deep Learn Mode)                                                               ┃
-┃                                                                                                    ┃
-┃     [Mnemonic 1]: [What it remembers]                                                             ┃
-┃     [Mnemonic 2]: [What it remembers]                                                             ┃
-┃     [Mnemonic 3]: [What it remembers]                                                             ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  🛡️ TRAP DEFENSE (Correct answers from Deep Learn Mode)                                            ┃
-┃                                                                                                    ┃
-┃     ❌ Students wrongly pick [X] → ✅ Correct is [Y from Deep Learn Mode]                          ┃
-┃     ❌ Students wrongly pick [A] → ✅ Correct is [B from Deep Learn Mode]                          ┃
-┃     ❌ Students wrongly pick [P] → ✅ Correct is [Q from Deep Learn Mode]                          ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
----
-
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-# PART E: FINAL VERIFICATION CHECKLIST (MANDATORY)
-# ═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                                                    ┃
-┃  ✅ FINAL VERIFICATION CHECKLIST - COMPLETE ALL BEFORE OUTPUT                                      ┃
-┃                                                                                                    ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
-┃                                                                                                    ┃
-┃  FACTUAL ACCURACY (ZERO TOLERANCE):                                                               ┃
-┃  □ Every fact verified against Deep Learn Mode content                                            ┃
-┃  □ Every number matches Deep Learn Mode EXACTLY                                                   ┃
-┃  □ Every timeline uses INDIAN/TROPICAL climate values                                             ┃
-┃  □ Every PYQ answer verified using Deep Learn Mode logic                                          ┃
-┃  □ No web-sourced facts used without Deep Learn Mode verification                                 ┃
-┃  □ No conflicting information between any sections                                                ┃
-┃  □ No unverified or uncertain facts included                                                      ┃
-┃                                                                                                    ┃
-┃  COMPLETENESS (NO SHORTCUTS):                                                                     ┃
-┃  □ INTEL 1: Complete yield analysis with all subtopics                                            ┃
-┃  □ INTEL 2: Complete question distribution (totals 100%)                                          ┃
-┃  □ INTEL 3: Minimum 8-15 PYQs FULLY written (each one complete)                                   ┃
-┃  □ INTEL 4: Minimum 25-35 keyword triggers (all categories complete)                              ┃
-┃  □ INTEL 5: Minimum 8-12 traps FULLY written                                                      ┃
-┃  □ INTEL 6: Minimum 15-20 high-yield facts (all from Deep Learn)                                  ┃
-┃  □ INTEL 7: ALL 6 superlative categories complete                                                 ┃
-┃  □ INTEL 8: ALL number categories complete                                                        ┃
-┃  □ INTEL 9: Minimum 3-5 patterns with 3 COMPLETE examples EACH                                    ┃
-┃  □ INTEL 10-14: All applicable topic-specific sections complete                                   ┃
-┃  □ INTEL 15: Complete rapid recall page                                                           ┃
-┃                                                                                                    ┃
-┃  FORMAT COMPLIANCE:                                                                               ┃
-┃  □ NO prose paragraphs outside boxes                                                              ┃
-┃  □ ALL content inside visual boxes                                                                ┃
-┃  □ MCQ options on SEPARATE lines with spacing                                                     ┃
-┃  □ NO source mentions in text (only Exam+Year in PYQ headers)                                     ┃
-┃  □ Consistent spacing throughout                                                                  ┃
-┃                                                                                                    ┃
-┃  PLACEHOLDER CHECK:                                                                               ┃
-┃  □ NO "[Continue...]" anywhere                                                                    ┃
-┃  □ NO "[Same format]" anywhere                                                                    ┃
-┃  □ NO "[...]" anywhere                                                                            ┃
-┃  □ NO "Examples to be added" anywhere                                                             ┃
-┃  □ NO incomplete tables or sections                                                               ┃
-┃  □ EVERY single entry is complete                                                                 ┃
-┃                                                                                                    ┃
-┃  FINAL INTEGRITY CHECK:                                                                           ┃
-┃  □ Would I stake my reputation on EVERY fact in this document? → MUST BE YES                     ┃
-┃  □ Is there ANY fact I'm uncertain about? → MUST BE NO                                           ┃
-┃  □ Does every answer match Deep Learn Mode? → MUST BE YES                                        ┃
-┃  □ Are all numbers exactly correct? → MUST BE YES                                                ┃
-┃                                                                                                    ┃
-┃  ─────────────────────────────────────────────────────────────────────────────────────────────    ┃
-┃                                                                                                    ┃
-┃  ⚠️ IF ANY BOX IS UNCHECKED → DO NOT OUTPUT → FIX FIRST                                           ┃
-┃                                                                                                    ┃
-┃  ⚠️ ONE SINGLE ERROR = LOST STUDENT TRUST = BUSINESS FAILURE                                       ┃
-┃                                                                                                    ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
----
-
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-                    EXAM INTELLIGENCE v8.0 - COMPLETE FOOLPROOF PROMPT
-═══════════════════════════════════════════════════════════════════════════════════════════════════════
-
-    ╔═══════════════════════════════════════════════════════════════════════════════════════════════╗
-    ║                                                                                               ║
-    ║   SUMMARY:                                                                                    ║
-    ║                                                                                               ║
-    ║   1. DEEP LEARN MODE = ONLY SOURCE OF TRUTH for all medical facts                            ║
-    ║                                                                                               ║
-    ║   2. WEB RESEARCH = ONLY for PYQ questions and patterns (NOT for facts)                      ║
-    ║                                                                                               ║
-    ║   3. CROSS-VERIFY = Every single fact before inclusion                                        ║
-    ║                                                                                               ║
-    ║   4. COMPLETE OUTPUT = Every section fully written, zero placeholders                         ║
-    ║                                                                                               ║
-    ║   5. ZERO ERRORS = One mistake = Business failure                                             ║
-    ║                                                                                               ║
-    ╚═══════════════════════════════════════════════════════════════════════════════════════════════╝
-
-═══════════════════════════════════════════════════════════════════════════════════════════════════════

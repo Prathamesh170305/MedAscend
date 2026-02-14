@@ -21,6 +21,8 @@ Data_Extraction/chroma_db_storage/
 # Ignore temporary notebook databases (ephemeral data)
 Notebook_System/temp_notebook_data/
 */temp_notebook_data/
+Data_generation_for_content/config.py
+
 
 # --- IDE & OS SETTINGS ---
 .vscode/

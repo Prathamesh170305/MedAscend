@@ -2,225 +2,2143 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{{ data.topic_name }} - Memory Forge</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ data.header.topic_name if data.header else 'Memory Forge' }} - MedAscend</title>
     <style>
-        /* --- EMBED LOCAL VARIABLE FONT --- */
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: normal;
-            font-style: normal;
-        }
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: bold;
-            font-style: normal;
-        }
-
-        /* --- PAGE SETTINGS --- */
+        /* ═══════════════════════════════════════════════════════════════
+           MEDASCEND MEMORY FORGE v7.0 - ACTIVE RECALL TEMPLATE
+           15-20 min | 100% Coverage | Make Forgetting IMPOSSIBLE
+           ═══════════════════════════════════════════════════════════════ */
+        
         @page {
             size: A4;
-            margin: 1.5cm;
-            @bottom-center {
-                content: "Worksheet | Page " counter(page);
-                font-family: 'Handwriting', cursive;
-                font-size: 12pt;
-                color: #888;
-            }
+            margin: 1.2cm 1cm;
         }
-
-        /* --- GLOBAL STYLES --- */
-        body {
-            font-family: 'Handwriting', cursive, sans-serif;
-            font-size: 16pt; /* Large size for readability */
-            line-height: 1.5; /* Extra spacing for writing answers */
-            color: #2c3e50;
-        }
-
-        /* --- HEADER --- */
-        .header {
-            text-align: center;
-            border-bottom: 4px solid #2c3e50;
-            padding-bottom: 10px;
-            margin-bottom: 25px;
-        }
-        h1 {
+        
+        * {
+            box-sizing: border-box;
             margin: 0;
-            color: #d35400; /* Burnt Orange */
-            text-transform: uppercase;
-            font-size: 32pt;
-            font-weight: bold;
-        }
-        .sub-head {
-            color: #7f8c8d;
-            font-style: italic;
-            font-size: 16pt;
-            margin-top: 5px;
-        }
-
-        /* --- SECTION BOXES --- */
-        .section-box {
-            border: 2px solid #2c3e50; /* Look like pen ink */
-            margin-bottom: 25px;
-            page-break-inside: avoid;
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Hand-drawn effect */
-            padding: 5px;
+            padding: 0;
         }
         
-        .section-title { 
-            background-color: #2c3e50; 
-            color: #fff; 
-            padding: 8px 15px; 
-            font-weight: bold; 
-            text-transform: uppercase; 
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            font-size: 9pt;
+            line-height: 1.4;
+            color: #1a1a2e;
+            background: #ffffff;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           HEADER
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .main-header {
+            background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 50%, #4c1d95 100%);
+            color: white;
+            padding: 18px 24px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 20px rgba(124, 58, 237, 0.35);
+        }
+        
+        .main-header h1 {
             font-size: 18pt;
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-            margin: -10px -10px 10px -5px; /* Offset title slightly */
-            display: inline-block;
-            transform: rotate(-1deg);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
         
-        .content-box { padding: 10px 15px; }
-
-        /* --- ITEMS & BLANKS --- */
-        ul { list-style: none; padding: 0; }
-        
-        li { 
-            margin-bottom: 12px; 
-            border-bottom: 1px dashed #bdc3c7; /* Notebook line */
-            padding-bottom: 5px;
-        }
-        
-        /* The blank line for writing */
-        .blank-line { 
-            display: inline-block; 
-            min-width: 120px; 
-            border-bottom: 2px dotted #2c3e50; 
-            margin: 0 5px;
-        }
-        
-        /* Hidden answer key (for printing worksheets) */
-        .answer { 
-            color: #27ae60; 
-            font-weight: bold; 
-            font-family: 'Handwriting'; 
-            /* To make answers visible for PDF generation, remove display:none 
-               Or keep it hidden if you want students to fill it out. 
-               Currently set to VISIBLE for the generated PDF so they can check. */
-            font-size: 14pt;
-        } 
-
-        /* --- RAPID FIRE GRID --- */
-        .grid-container { 
-            display: grid; 
-            grid-template-columns: 1fr 1fr; 
-            gap: 20px; 
-        }
-        
-        /* --- SCENARIOS --- */
-        .scenario-box { 
-            background: #fdf2e9; /* Light orange paper */
-            border-left: 4px solid #d35400; 
-            padding: 10px; 
-            margin-bottom: 15px; 
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
-        }
-        .question { 
-            font-weight: bold; 
-            margin-top: 8px; 
-            color: #c0392b;
-        }
-
-        /* --- FOOTER SCORE --- */
-        .score-box { 
-            text-align: right; 
-            font-weight: bold; 
-            margin-top: 10px; 
-            color: #c0392b; 
+        .main-header h1::before {
+            content: '🧠';
             font-size: 20pt;
-            transform: rotate(-2deg);
+        }
+        
+        .main-header .meta {
+            display: flex;
+            gap: 20px;
+            font-size: 9pt;
+            opacity: 0.95;
+        }
+        
+        .main-header .meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255,255,255,0.15);
+            padding: 4px 12px;
+            border-radius: 15px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           SESSION OVERVIEW
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .session-overview {
+            background: linear-gradient(135deg, #f8f4ff 0%, #f0e7ff 100%);
+            border: 2px solid #c4b5fd;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+        
+        .session-overview h2 {
+            font-size: 11pt;
+            color: #5b21b6;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .session-overview h2::before {
+            content: '📋';
+        }
+        
+        .forge-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .forge-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 8pt;
+            border-left: 3px solid #7c3aed;
+        }
+        
+        .forge-item .name {
+            font-weight: 600;
+            color: #4c1d95;
+        }
+        
+        .forge-item .count {
+            background: #7c3aed;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-weight: 700;
+        }
+        
+        .total-points {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 2px dashed #c4b5fd;
+            text-align: center;
+            font-size: 11pt;
+            font-weight: 700;
+            color: #5b21b6;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE COMMON STYLES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge {
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            page-break-inside: avoid;
+        }
+        
+        .forge-header {
+            padding: 12px 18px;
+            color: white;
+            font-weight: 700;
+            font-size: 11pt;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .forge-header .title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .forge-header .score {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 9pt;
+        }
+        
+        .forge-instructions {
+            background: rgba(0,0,0,0.03);
+            padding: 10px 18px;
+            font-size: 8pt;
+            color: #64748b;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            font-style: italic;
+        }
+        
+        .forge-content {
+            padding: 15px 18px;
+            background: white;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 1: DEFINITION DRILL (Blue)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-definitions .forge-header {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        
+        .definition-item {
+            display: grid;
+            grid-template-columns: 150px 30px 1fr auto;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 9pt;
+            gap: 8px;
+        }
+        
+        .definition-item:last-child {
+            border-bottom: none;
+        }
+        
+        .definition-item .term {
+            font-weight: 700;
+            color: #1e40af;
+            text-transform: uppercase;
+        }
+        
+        .definition-item .arrow {
+            color: #94a3b8;
+            text-align: center;
+        }
+        
+        .definition-item .answer-area {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        
+        .definition-item .blank {
+            border-bottom: 2px dotted #cbd5e1;
+            min-height: 18px;
+            color: #94a3b8;
+        }
+        
+        .definition-item .answer {
+            color: #16a34a;
+            font-weight: 500;
+            font-size: 8pt;
+        }
+        
+        .definition-item .answer::before {
+            content: '→ ';
+            color: #94a3b8;
+        }
+        
+        .definition-item .synonyms {
+            font-size: 7pt;
+            color: #6b7280;
+            font-style: italic;
+        }
+        
+        .definition-item .yield {
+            color: #fbbf24;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 2: NUMBER MASTERY (Green)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-numbers .forge-header {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+        }
+        
+        .number-category {
+            margin-bottom: 15px;
+        }
+        
+        .number-category:last-child {
+            margin-bottom: 0;
+        }
+        
+        .number-category-title {
+            font-weight: 700;
+            color: #166534;
+            font-size: 9pt;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #bbf7d0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .number-category-title::before {
+            content: '🔢';
+        }
+        
+        .number-item {
+            display: grid;
+            grid-template-columns: 1fr 80px 30px 100px auto;
+            align-items: center;
+            padding: 6px 10px;
+            background: #f0fdf4;
+            border-radius: 5px;
+            margin-bottom: 4px;
+            font-size: 8pt;
+            gap: 8px;
+        }
+        
+        .number-item .param {
+            color: #374151;
+        }
+        
+        .number-item .blank {
+            text-align: center;
+            border-bottom: 2px dotted #86efac;
+            min-height: 16px;
+        }
+        
+        .number-item .unit {
+            color: #6b7280;
+            font-style: italic;
+        }
+        
+        .number-item .answer {
+            color: #15803d;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        .number-patterns {
+            margin-top: 15px;
+            padding: 12px;
+            background: #dcfce7;
+            border-radius: 8px;
+            border: 2px dashed #86efac;
+        }
+        
+        .number-patterns-title {
+            font-weight: 700;
+            color: #166534;
+            margin-bottom: 8px;
+            font-size: 9pt;
+        }
+        
+        .pattern-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px;
+            background: white;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+        
+        .pattern-item .name {
+            font-weight: 600;
+            color: #166534;
+        }
+        
+        .pattern-item .pattern-blank {
+            font-family: monospace;
+            font-size: 10pt;
+            letter-spacing: 2px;
+            border-bottom: 2px dotted #86efac;
+            padding: 0 10px;
+        }
+        
+        .pattern-item .pattern-answer {
+            font-family: monospace;
+            font-weight: 800;
+            font-size: 11pt;
+            color: #15803d;
+            letter-spacing: 2px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 3: MNEMONIC EXPANSION (Orange)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-mnemonics .forge-header {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        .mnemonic-block {
+            border: 2px solid #fcd34d;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .mnemonic-block:last-child {
+            margin-bottom: 0;
+        }
+        
+        .mnemonic-header {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .mnemonic-header .mnemonic-word {
+            font-size: 14pt;
+            font-weight: 800;
+            color: #92400e;
+            letter-spacing: 3px;
+        }
+        
+        .mnemonic-header .mnemonic-for {
+            font-size: 8pt;
+            color: #b45309;
+            font-style: italic;
+        }
+        
+        .mnemonic-letters {
+            padding: 12px 15px;
+            background: white;
+        }
+        
+        .letter-row {
+            display: grid;
+            grid-template-columns: 40px 30px 1fr;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px dotted #fcd34d;
+            gap: 10px;
+        }
+        
+        .letter-row:last-child {
+            border-bottom: none;
+        }
+        
+        .letter-row .letter {
+            font-size: 14pt;
+            font-weight: 800;
+            color: #d97706;
+            text-align: center;
+        }
+        
+        .letter-row .equals {
+            color: #9ca3af;
+            text-align: center;
+        }
+        
+        .letter-row .expansion {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .letter-row .blank {
+            border-bottom: 2px dotted #fcd34d;
+            min-height: 16px;
+        }
+        
+        .letter-row .answer {
+            color: #b45309;
+            font-weight: 600;
+            font-size: 9pt;
+        }
+        
+        .mnemonic-use-when {
+            padding: 8px 15px;
+            background: #fef3c7;
+            font-size: 8pt;
+            color: #92400e;
+        }
+        
+        .mnemonic-use-when::before {
+            content: '💡 USE WHEN: ';
+            font-weight: 700;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 4: TABLE COMPLETION (Purple)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-tables .forge-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+        }
+        
+        .comparison-block {
+            margin-bottom: 20px;
+            border: 2px solid #c4b5fd;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .comparison-title {
+            background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 10pt;
+            color: #5b21b6;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 8pt;
+        }
+        
+        .comparison-table thead th {
+            padding: 10px;
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        .comparison-table thead th:first-child {
+            background: #f1f5f9;
+            color: #475569;
+            width: 25%;
+        }
+        
+        .comparison-table thead th:nth-child(2) {
+            background: #fee2e2;
+            color: #dc2626;
+            width: 37.5%;
+        }
+        
+        .comparison-table thead th:nth-child(3) {
+            background: #dcfce7;
+            color: #16a34a;
+            width: 37.5%;
+        }
+        
+        .comparison-table tbody td {
+            padding: 8px 10px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+        
+        .comparison-table tbody td:first-child {
+            background: #f8fafc;
+            font-weight: 600;
+            color: #374151;
+        }
+        
+        .comparison-table tbody tr.key-diff td {
+            background: #fef9c3;
+        }
+        
+        .comparison-table tbody tr.key-diff td:first-child {
+            background: #fef08a;
+        }
+        
+        .comparison-table .cell-content {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .comparison-table .blank {
+            border-bottom: 2px dotted #c4b5fd;
+            min-height: 16px;
+        }
+        
+        .comparison-table .answer {
+            font-weight: 600;
+        }
+        
+        .comparison-table td:nth-child(2) .answer {
+            color: #dc2626;
+        }
+        
+        .comparison-table td:nth-child(3) .answer {
+            color: #16a34a;
+        }
+        
+        .key-differentiator {
+            padding: 10px 15px;
+            background: #fef3c7;
+            border-top: 2px dashed #fbbf24;
+        }
+        
+        .key-differentiator::before {
+            content: '🎯 KEY: ';
+            font-weight: 700;
+            color: #92400e;
+        }
+        
+        .key-differentiator .blank {
+            display: block;
+            border-bottom: 2px dotted #fbbf24;
+            margin: 5px 0;
+            min-height: 18px;
+        }
+        
+        .key-differentiator .answer {
+            color: #b45309;
+            font-weight: 600;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 5: TIMELINE CONSTRUCTION (Cyan)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-timelines .forge-header {
+            background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+        }
+        
+        .timeline-block {
+            margin-bottom: 20px;
+            border: 2px solid #67e8f9;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .timeline-title {
+            background: linear-gradient(135deg, #ecfeff 0%, #cffafe 100%);
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 10pt;
+            color: #0e7490;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .timeline-pattern {
+            padding: 10px 15px;
+            background: #f0fdfa;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 9pt;
+        }
+        
+        .timeline-pattern .label {
+            font-weight: 600;
+            color: #0e7490;
+        }
+        
+        .timeline-pattern .pattern-blank {
+            font-family: monospace;
+            font-size: 12pt;
+            letter-spacing: 3px;
+            border-bottom: 2px dotted #67e8f9;
+            padding: 0 15px;
+        }
+        
+        .timeline-pattern .pattern-answer {
+            font-family: monospace;
+            font-size: 12pt;
+            font-weight: 800;
+            color: #0891b2;
+            letter-spacing: 3px;
+        }
+        
+        .timeline-stages {
+            padding: 15px;
+            background: white;
+        }
+        
+        .timeline-visual {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .timeline-visual::before {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 10px;
+            bottom: 10px;
+            width: 3px;
+            background: linear-gradient(180deg, #06b6d4, #0891b2);
+            border-radius: 2px;
+        }
+        
+        .stage-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 10px 0;
+            position: relative;
+        }
+        
+        .stage-item::before {
+            content: '';
+            position: absolute;
+            left: -16px;
+            top: 14px;
+            width: 12px;
+            height: 12px;
+            background: #06b6d4;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 2px #06b6d4;
+        }
+        
+        .stage-item .stage-name {
+            font-weight: 700;
+            color: #0e7490;
+            min-width: 100px;
+            text-transform: uppercase;
+            font-size: 8pt;
+        }
+        
+        .stage-item .stage-desc {
+            flex: 1;
+            color: #64748b;
+            font-size: 8pt;
+        }
+        
+        .stage-item .time-area {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            min-width: 150px;
+        }
+        
+        .stage-item .time-blank {
+            width: 60px;
+            text-align: center;
+            border-bottom: 2px dotted #67e8f9;
+        }
+        
+        .stage-item .time-unit {
+            color: #6b7280;
+            font-size: 8pt;
+        }
+        
+        .stage-item .time-answer {
+            color: #0891b2;
+            font-weight: 700;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 6: TRAP DETECTION (Red)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-traps .forge-header {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        }
+        
+        .trap-item {
+            border: 1px solid #fecaca;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        
+        .trap-statement {
+            padding: 12px 15px;
+            background: #fef2f2;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .trap-statement .number {
+            background: #dc2626;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 8pt;
+            flex-shrink: 0;
+        }
+        
+        .trap-statement .text {
+            flex: 1;
+            font-size: 9pt;
+            color: #374151;
+        }
+        
+        .trap-statement .your-answer {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        
+        .trap-statement .checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #dc2626;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12pt;
+            cursor: pointer;
+        }
+        
+        .trap-answer {
+            padding: 10px 15px;
+            background: white;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            border-top: 1px dashed #fecaca;
+        }
+        
+        .trap-answer .result {
+            font-weight: 800;
+            font-size: 10pt;
+            min-width: 60px;
+        }
+        
+        .trap-answer .result.true {
+            color: #16a34a;
+        }
+        
+        .trap-answer .result.false {
+            color: #dc2626;
+        }
+        
+        .trap-answer .explanation {
+            color: #64748b;
+            font-size: 8pt;
+        }
+        
+        .trap-scoring-guide {
+            margin-top: 15px;
+            padding: 12px;
+            background: #fef2f2;
+            border-radius: 8px;
+            font-size: 8pt;
+        }
+        
+        .trap-scoring-guide .title {
+            font-weight: 700;
+            color: #dc2626;
+            margin-bottom: 8px;
+        }
+        
+        .trap-scoring-guide .level {
+            padding: 4px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 7: MLI RECALL (Pink)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-mli .forge-header {
+            background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+        }
+        
+        .mli-block {
+            border: 2px solid #fbcfe8;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .mli-finding {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 10pt;
+            color: #be185d;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .mli-points {
+            padding: 12px 15px;
+            background: white;
+        }
+        
+        .mli-point-item {
+            display: grid;
+            grid-template-columns: 100px 30px 1fr;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px dotted #fbcfe8;
+            gap: 10px;
+        }
+        
+        .mli-point-item:last-child {
+            border-bottom: none;
+        }
+        
+        .mli-point-item .category {
+            font-weight: 600;
+            color: #be185d;
+            font-size: 9pt;
+        }
+        
+        .mli-point-item .arrow {
+            color: #f9a8d4;
+            text-align: center;
+        }
+        
+        .mli-point-item .content {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .mli-point-item .blank {
+            border-bottom: 2px dotted #fbcfe8;
+            min-height: 16px;
+        }
+        
+        .mli-point-item .answer {
+            color: #9d174d;
+            font-weight: 500;
+            font-size: 8pt;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 8: REVERSE QUESTIONING (Indigo)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-reverse .forge-header {
+            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+        }
+        
+        .reverse-item {
+            display: grid;
+            grid-template-columns: 1fr 40px 1fr auto;
+            align-items: center;
+            padding: 10px 15px;
+            background: #eef2ff;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            gap: 10px;
+        }
+        
+        .reverse-item .finding {
+            font-weight: 700;
+            color: #4338ca;
+        }
+        
+        .reverse-item .arrow {
+            text-align: center;
+            color: #a5b4fc;
+            font-size: 14pt;
+        }
+        
+        .reverse-item .cause-area {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .reverse-item .blank {
+            border-bottom: 2px dotted #a5b4fc;
+            min-height: 18px;
+        }
+        
+        .reverse-item .answer {
+            color: #4f46e5;
+            font-weight: 700;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 9: LAW SECTIONS (Gray/Slate)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-law .forge-header {
+            background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+        }
+        
+        .law-section {
+            margin-bottom: 15px;
+        }
+        
+        .law-section-title {
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #cbd5e1;
+        }
+        
+        .law-item {
+            display: grid;
+            grid-template-columns: 1fr 50px 120px auto;
+            align-items: center;
+            padding: 8px 12px;
+            background: #f8fafc;
+            border-radius: 6px;
+            margin-bottom: 5px;
+            gap: 10px;
+            font-size: 8pt;
+        }
+        
+        .law-item .definition {
+            color: #374151;
+        }
+        
+        .law-item .arrow {
+            text-align: center;
+            color: #94a3b8;
+        }
+        
+        .law-item .section-area {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .law-item .blank {
+            border-bottom: 2px dotted #94a3b8;
+            text-align: center;
+        }
+        
+        .law-item .answer {
+            color: #1e40af;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 10: CLASSIFICATION (Teal)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-classification .forge-header {
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+        }
+        
+        .classification-block {
+            border: 2px solid #5eead4;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .classification-title {
+            background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+            padding: 10px 15px;
+            font-weight: 700;
+            color: #0f766e;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .classification-title .count {
+            background: #14b8a6;
+            color: white;
+            padding: 3px 12px;
+            border-radius: 12px;
+            font-size: 8pt;
+        }
+        
+        .classification-types {
+            padding: 12px 15px;
+            background: white;
+        }
+        
+        .type-item {
+            display: grid;
+            grid-template-columns: 30px 1fr;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px dotted #5eead4;
+            gap: 10px;
+        }
+        
+        .type-item:last-child {
+            border-bottom: none;
+        }
+        
+        .type-item .number {
+            background: #14b8a6;
+            color: white;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 8pt;
+        }
+        
+        .type-item .content {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .type-item .blank {
+            border-bottom: 2px dotted #5eead4;
+            min-height: 16px;
+        }
+        
+        .type-item .answer {
+            color: #0f766e;
+            font-weight: 600;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 11: POISON-ANTIDOTE (Amber)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-antidotes .forge-header {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        .antidote-section {
+            margin-bottom: 15px;
+        }
+        
+        .antidote-section-title {
+            font-weight: 700;
+            color: #92400e;
+            margin-bottom: 8px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #fcd34d;
+        }
+        
+        .antidote-item {
+            display: grid;
+            grid-template-columns: 150px 40px 1fr auto;
+            align-items: center;
+            padding: 10px 15px;
+            background: #fef3c7;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            gap: 10px;
+        }
+        
+        .antidote-item .poison {
+            font-weight: 700;
+            color: #dc2626;
+        }
+        
+        .antidote-item .arrow {
+            text-align: center;
+            color: #fbbf24;
+            font-size: 14pt;
+        }
+        
+        .antidote-item .antidote-area {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .antidote-item .blank {
+            border-bottom: 2px dotted #fbbf24;
+            min-height: 18px;
+        }
+        
+        .antidote-item .answer {
+            color: #16a34a;
+            font-weight: 700;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FORGE 12: CLINICAL SCENARIOS (Blue-Gray)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .forge-clinical .forge-header {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+        }
+        
+        .scenario-block {
+            border: 2px solid #7dd3fc;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .scenario-number {
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+            padding: 8px 15px;
+            font-weight: 700;
+            color: #0369a1;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .scenario-number::before {
+            content: '🏥';
+        }
+        
+        .scenario-text {
+            padding: 12px 15px;
+            background: #f0f9ff;
+            font-size: 9pt;
+            color: #374151;
+            line-height: 1.5;
+            font-style: italic;
+        }
+        
+        .scenario-question {
+            padding: 10px 15px;
+            background: white;
+            border-top: 1px dashed #7dd3fc;
+            font-size: 9pt;
+        }
+        
+        .scenario-question::before {
+            content: '❓ ';
+            color: #0284c7;
+            font-weight: 700;
+        }
+        
+        .scenario-keywords {
+            padding: 10px 15px;
+            background: #fef3c7;
+            font-size: 8pt;
+        }
+        
+        .scenario-keywords .label {
+            font-weight: 700;
+            color: #92400e;
+            margin-bottom: 5px;
+        }
+        
+        .scenario-keywords .keywords-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .scenario-keywords .keyword {
+            background: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            border: 1px dashed #fbbf24;
+        }
+        
+        .scenario-keywords .keyword .blank {
+            border-bottom: 1px dotted #fbbf24;
+            min-width: 60px;
+            display: inline-block;
+        }
+        
+        .scenario-keywords .keyword .answer {
+            color: #b45309;
+            font-weight: 600;
+        }
+        
+        .scenario-answer-area {
+            padding: 12px 15px;
+            background: white;
+            border-top: 1px solid #e0f2fe;
+        }
+        
+        .scenario-answer-area .label {
+            font-weight: 700;
+            color: #0369a1;
+            margin-bottom: 5px;
+        }
+        
+        .scenario-answer-area .blank {
+            border-bottom: 2px dotted #7dd3fc;
+            min-height: 20px;
+            margin-bottom: 8px;
+        }
+        
+        .scenario-answer-area .answer {
+            color: #0891b2;
+            font-weight: 700;
+            font-size: 10pt;
+        }
+        
+        .scenario-explanation {
+            padding: 8px 15px;
+            background: #f0fdf4;
+            font-size: 8pt;
+            color: #166534;
+            border-top: 1px dashed #86efac;
+        }
+        
+        .scenario-explanation::before {
+            content: '💡 ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FINAL SCORE SUMMARY
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .final-score {
+            background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 25px;
+            page-break-before: always;
+        }
+        
+        .final-score h2 {
+            font-size: 14pt;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .final-score h2::before {
+            content: '🏆 ';
+        }
+        
+        .score-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .score-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255,0.15);
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+        
+        .score-item .name {
+            font-weight: 500;
+        }
+        
+        .score-item .score {
+            font-weight: 700;
+        }
+        
+        .total-score {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .total-score .label {
+            font-size: 10pt;
+            margin-bottom: 5px;
+        }
+        
+        .total-score .value {
+            font-size: 24pt;
+            font-weight: 800;
+        }
+        
+        .performance-levels {
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .performance-levels .title {
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+        
+        .level-item {
+            padding: 5px 0;
+            font-size: 8pt;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .level-item .range {
+            min-width: 70px;
+            font-weight: 600;
+        }
+        
+        .next-steps {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+        }
+        
+        .next-steps .title {
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           COVERAGE VERIFICATION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .coverage-verification {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+        
+        .coverage-verification h2 {
+            font-size: 12pt;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .coverage-verification h2::before {
+            content: '✅ ';
+        }
+        
+        .coverage-checks {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .coverage-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255,0.15);
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-size: 8pt;
+        }
+        
+        .coverage-item .percentage {
+            font-weight: 700;
+        }
+        
+        .coverage-status {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+        }
+        
+        .coverage-status .check {
+            font-size: 10pt;
+            padding: 5px 0;
+        }
+        
+        .coverage-status .check::before {
+            content: '✅ ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           UTILITY CLASSES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .yield-stars {
+            color: #fbbf24;
+        }
+        
+        .page-break {
+            page-break-before: always;
+        }
+        
+        .no-break {
+            page-break-inside: avoid;
+        }
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
         }
     </style>
 </head>
 <body>
-
-    <div class="header">
-        <h1>🧠 {{ data.topic_name }}</h1>
-        <div class="sub-head">Memory Forge v6.0 | Active Recall Workout</div>
-    </div>
-
-    <div class="section-box">
-        <div class="section-title">📝 Forge 1: Fill-in-the-Blanks</div>
-        <div class="content-box">
-            <ul>
-            {% for item in data.fill_in_blanks %}
-                <li>
-                    {{ item.question }} 
-                    <span style="float:right; color:#27ae60;">👉 <strong>{{ item.answer }}</strong></span>
-                </li>
-            {% endfor %}
-            </ul>
-            <div class="score-box">Score: ____ / {{ data.fill_in_blanks|length }}</div>
-        </div>
-    </div>
-
-    {% if data.mnemonics %}
-    <div class="section-box">
-        <div class="section-title">🎵 Forge 2: Mnemonic Expansion</div>
-        <div class="content-box">
-            <ul>
-            {% for m in data.mnemonics %}
-                <li>
-                    <strong style="color:#8e44ad; font-size:18pt;">{{ m.code }}</strong> = __________________________ 
-                    <br><span style="color:#888; font-size:12pt;">(Ans: {{ m.expansion }})</span>
-                </li>
-            {% endfor %}
-            </ul>
+    <!-- ═══════════════════════════════════════════════════════════════
+         HEADER
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.header %}
+    <div class="main-header">
+        <h1>{{ data.header.topic_name or 'TOPIC' }} - MEMORY FORGE</h1>
+        <div class="meta">
+            <span>🔥 {{ data.header.mode or 'MEMORY FORGE v7.0' }}</span>
+            <span>⏱️ {{ data.header.duration_minutes or '15-20' }} min</span>
+            <span>🎯 {{ data.header.tagline or 'Make Forgetting IMPOSSIBLE' }}</span>
         </div>
     </div>
     {% endif %}
-
-    <div class="section-box">
-        <div class="section-title">❌ Forge 3: Spot The Error</div>
-        <div class="content-box">
-            <ul>
-            {% for item in data.spot_error %}
-                <li>
-                    "{{ item.statement }}"
-                    <br>
-                    Ans: <strong style="color:#c0392b;">{{ "TRUE" if item.is_correct else "FALSE" }}</strong> 
-                    {% if not item.is_correct %} &mdash; <em style="color:#27ae60;">{{ item.correction }}</em>{% endif %}
-                </li>
-            {% endfor %}
-            </ul>
-        </div>
-    </div>
-
-    <div class="section-box">
-        <div class="section-title">⚡ Forge 4: Rapid Fire</div>
-        <div class="content-box grid-container">
-            {% for item in data.rapid_fire %}
-            <div>
-                Q: {{ item.question }}<br>
-                A: <strong style="color:#27ae60;">{{ item.answer }}</strong>
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         SESSION OVERVIEW
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.session_overview %}
+    <div class="session-overview">
+        <h2>{{ data.session_overview.title or 'SESSION OVERVIEW' }}</h2>
+        {% if data.session_overview.forges and data.session_overview.forges is iterable and data.session_overview.forges is not string %}
+        <div class="forge-list">
+            {% for forge in data.session_overview.forges %}
+            <div class="forge-item">
+                <span class="name">🔥 Forge {{ forge.forge_number }}: {{ forge.forge_name }}</span>
+                <span class="count">{{ forge.item_count }} {{ forge.item_type }}</span>
             </div>
             {% endfor %}
         </div>
+        {% endif %}
+        <div class="total-points">
+            🎯 TOTAL POINTS AVAILABLE: {{ data.session_overview.total_points_available or 0 }}
+        </div>
     </div>
-
-    <div class="section-box">
-        <div class="section-title">🎯 Forge 12: Clinical Scenarios</div>
-        <div class="content-box">
-            {% for item in data.scenarios %}
-            <div class="scenario-box">
-                <em style="color:#555;">"{{ item.scenario }}"</em>
-                <div class="question">❓ {{ item.question }}</div>
-                <div style="margin-top:5px; color:#27ae60;">✅ Ans: <strong>{{ item.answer }}</strong></div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 1: DEFINITION DRILL
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_1_definitions %}
+    <div class="forge forge-definitions no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_1_definitions.title or 'FORGE 1: DEFINITION DRILL' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_1_definitions.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_1_definitions.instructions or 'Cover the answers. Write the definition. Check your recall.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_1_definitions.items and data.forge_1_definitions.items is iterable and data.forge_1_definitions.items is not string %}
+            {% for item in data.forge_1_definitions.items %}
+            <div class="definition-item">
+                <span class="term">{{ item.item_number }}. {{ item.term }}</span>
+                <span class="arrow">=</span>
+                <div class="answer-area">
+                    <div class="blank">{{ item.blank or '_____________________' }}</div>
+                    <div class="answer">{{ item.answer }}{% if item.synonyms and item.synonyms is iterable and item.synonyms is not string and item.synonyms|length > 0 %} <span class="synonyms">(Syn: {{ item.synonyms | join(', ') }})</span>{% endif %}</div>
+                </div>
+                {% if item.yield_rating and item.yield_rating > 0 %}
+                <span class="yield">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 2: NUMBER MASTERY
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_2_numbers %}
+    <div class="forge forge-numbers no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_2_numbers.title or 'FORGE 2: NUMBER MASTERY' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_2_numbers.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_2_numbers.instructions or 'Fill in the EXACT number. No rounding!' }}</div>
+        <div class="forge-content">
+            {% if data.forge_2_numbers.categories and data.forge_2_numbers.categories is iterable and data.forge_2_numbers.categories is not string %}
+            {% for category in data.forge_2_numbers.categories %}
+            <div class="number-category">
+                <div class="number-category-title">{{ category.category_name }}</div>
+                {% if category.items and category.items is iterable and category.items is not string %}
+                {% for item in category.items %}
+                <div class="number-item">
+                    <span class="param">{{ item.parameter }}</span>
+                    <span class="blank">{{ item.blank or '_____' }}</span>
+                    <span class="unit">{{ item.unit }}</span>
+                    <span class="answer">→ {{ item.answer }}</span>
+                    {% if item.yield_rating and item.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            {% if data.forge_2_numbers.number_patterns and data.forge_2_numbers.number_patterns is iterable and data.forge_2_numbers.number_patterns is not string %}
+            <div class="number-patterns">
+                <div class="number-patterns-title">💡 NUMBER PATTERNS</div>
+                {% for pattern in data.forge_2_numbers.number_patterns %}
+                <div class="pattern-item">
+                    <span class="name">{{ pattern.pattern_name }} ({{ pattern.pattern_for }})</span>
+                    <span class="pattern-blank">{{ pattern.blank_pattern or '___-___-___-___-___' }}</span>
+                    <span class="pattern-answer">→ {{ pattern.answer_pattern }}</span>
+                    {% if pattern.yield_rating and pattern.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(pattern.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 3: MNEMONIC EXPANSION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_3_mnemonics %}
+    <div class="forge forge-mnemonics">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_3_mnemonics.title or 'FORGE 3: MNEMONIC EXPANSION' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_3_mnemonics.total_letters or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_3_mnemonics.instructions or 'Cover the answers. Write what each letter stands for.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_3_mnemonics.mnemonics and data.forge_3_mnemonics.mnemonics is iterable and data.forge_3_mnemonics.mnemonics is not string %}
+            {% for mnemonic in data.forge_3_mnemonics.mnemonics %}
+            <div class="mnemonic-block no-break">
+                <div class="mnemonic-header">
+                    <span class="mnemonic-word">"{{ mnemonic.mnemonic }}"</span>
+                    <span class="mnemonic-for">{{ mnemonic.what_it_remembers }} {% if mnemonic.yield_rating and mnemonic.yield_rating > 0 %}{% for i in range(mnemonic.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                </div>
+                <div class="mnemonic-letters">
+                    {% if mnemonic.letters and mnemonic.letters is iterable and mnemonic.letters is not string %}
+                    {% for letter in mnemonic.letters %}
+                    <div class="letter-row">
+                        <span class="letter">{{ letter.letter }}</span>
+                        <span class="equals">=</span>
+                        <div class="expansion">
+                            <div class="blank">{{ letter.blank or '_________________________' }}</div>
+                            <div class="answer">→ {{ letter.answer }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                </div>
+                {% if mnemonic.use_when %}
+                <div class="mnemonic-use-when">{{ mnemonic.use_when }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 4: TABLE COMPLETION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_4_tables %}
+    <div class="forge forge-tables page-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_4_tables.title or 'FORGE 4: TABLE COMPLETION' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_4_tables.total_cells or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_4_tables.instructions or 'Fill in the blank cells. Then check answers.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_4_tables.comparisons and data.forge_4_tables.comparisons is iterable and data.forge_4_tables.comparisons is not string %}
+            {% for comp in data.forge_4_tables.comparisons %}
+            <div class="comparison-block no-break">
+                <div class="comparison-title">
+                    <span>⚔️ {{ comp.title }}</span>
+                    {% if comp.yield_rating and comp.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(comp.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>FEATURE</th>
+                            <th>{{ comp.concept_a }}</th>
+                            <th>{{ comp.concept_b }}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if comp.rows and comp.rows is iterable and comp.rows is not string %}
+                        {% for row in comp.rows %}
+                        <tr class="{% if row.is_key_diff %}key-diff{% endif %}">
+                            <td>{{ row.feature }}{% if row.yield_star %} ⭐{% endif %}</td>
+                            <td>
+                                <div class="cell-content">
+                                    <div class="blank">{{ row.cell_a.blank or '_____' }}</div>
+                                    <div class="answer">→ {{ row.cell_a.answer }}</div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="cell-content">
+                                    <div class="blank">{{ row.cell_b.blank or '_____' }}</div>
+                                    <div class="answer">→ {{ row.cell_b.answer }}</div>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                        {% endif %}
+                    </tbody>
+                </table>
+                {% if comp.key_differentiator %}
+                <div class="key-differentiator">
+                    <div class="blank">{{ comp.key_differentiator.blank or '________________________' }}</div>
+                    <div class="answer">→ {{ comp.key_differentiator.answer }}</div>
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 5: TIMELINE CONSTRUCTION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_5_timelines %}
+    <div class="forge forge-timelines no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_5_timelines.title or 'FORGE 5: TIMELINE CONSTRUCTION' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_5_timelines.total_time_points or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_5_timelines.instructions or 'Fill in the time for each stage. Build the complete timeline.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_5_timelines.timelines and data.forge_5_timelines.timelines is iterable and data.forge_5_timelines.timelines is not string %}
+            {% for timeline in data.forge_5_timelines.timelines %}
+            <div class="timeline-block no-break">
+                <div class="timeline-title">
+                    <span>⏰ {{ timeline.process_name }} TIMELINE</span>
+                </div>
+                {% if timeline.pattern %}
+                <div class="timeline-pattern">
+                    <span class="label">💡 Pattern:</span>
+                    <span class="pattern-blank">"{{ timeline.pattern.blank or '_____' }}"</span>
+                    <span class="pattern-answer">→ "{{ timeline.pattern.answer }}" {% if timeline.pattern.yield_rating and timeline.pattern.yield_rating > 0 %}{% for i in range(timeline.pattern.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                </div>
+                {% endif %}
+                <div class="timeline-stages">
+                    <div class="timeline-visual">
+                        {% if timeline.stages and timeline.stages is iterable and timeline.stages is not string %}
+                        {% for stage in timeline.stages %}
+                        <div class="stage-item">
+                            <span class="stage-name">{{ stage.stage_name }}</span>
+                            <span class="stage-desc">{{ stage.description }}</span>
+                            <div class="time-area">
+                                <span class="time-blank">{{ stage.time_blank or '_____' }}</span>
+                                <span class="time-unit">{{ stage.time_unit }}</span>
+                                <span class="time-answer">→ {{ stage.time_answer }} {% if stage.yield_rating and stage.yield_rating > 0 %}{% for i in range(stage.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                            </div>
+                        </div>
+                        {% endfor %}
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 6: TRAP DETECTION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_6_traps %}
+    <div class="forge forge-traps page-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_6_traps.title or 'FORGE 6: TRAP DETECTION' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_6_traps.total_statements or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_6_traps.instructions or 'Mark TRUE (✅) or FALSE (❌). THINK before answering!' }}</div>
+        <div class="forge-content">
+            {% if data.forge_6_traps.statements and data.forge_6_traps.statements is iterable and data.forge_6_traps.statements is not string %}
+            {% for stmt in data.forge_6_traps.statements %}
+            <div class="trap-item no-break">
+                <div class="trap-statement">
+                    <span class="number">{{ stmt.statement_number }}</span>
+                    <span class="text">"{{ stmt.statement }}"</span>
+                    <div class="your-answer">
+                        <span class="checkbox">✅</span>
+                        <span class="checkbox">❌</span>
+                    </div>
+                </div>
+                <div class="trap-answer">
+                    <span class="result {% if stmt.is_true %}true{% else %}false{% endif %}">{{ stmt.answer }} {% if stmt.yield_rating and stmt.yield_rating > 0 %}{% for i in range(stmt.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                    <span class="explanation">{{ stmt.explanation }}</span>
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            {% if data.forge_6_traps.scoring_guide %}
+            <div class="trap-scoring-guide">
+                <div class="title">📊 SCORING GUIDE</div>
+                <div class="level"><span>⚠️</span> {{ data.forge_6_traps.scoring_guide.poor }}</div>
+                <div class="level"><span>📖</span> {{ data.forge_6_traps.scoring_guide.good }}</div>
+                <div class="level"><span>🌟</span> {{ data.forge_6_traps.scoring_guide.excellent }}</div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 7: MLI RECALL
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_7_mli %}
+    <div class="forge forge-mli no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_7_mli.title or 'FORGE 7: MLI RECALL' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_7_mli.total_mli_points or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_7_mli.instructions or 'For each finding, list what it tells us medico-legally.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_7_mli.findings and data.forge_7_mli.findings is iterable and data.forge_7_mli.findings is not string %}
+            {% for finding in data.forge_7_mli.findings %}
+            <div class="mli-block no-break">
+                <div class="mli-finding">
+                    <span>⚖️ MLI OF {{ finding.finding }}</span>
+                    {% if finding.yield_rating and finding.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(finding.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                <div class="mli-points">
+                    {% if finding.mli_points and finding.mli_points is iterable and finding.mli_points is not string %}
+                    {% for point in finding.mli_points %}
+                    <div class="mli-point-item">
+                        <span class="category">{{ point.category }}</span>
+                        <span class="arrow">→</span>
+                        <div class="content">
+                            <div class="blank">{{ point.blank or '_________________________' }}</div>
+                            <div class="answer">→ {{ point.answer }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 8: REVERSE QUESTIONING (if applicable)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_8_reverse and data.forge_8_reverse.applicable %}
+    <div class="forge forge-reverse no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_8_reverse.title or 'FORGE 8: REVERSE QUESTIONING' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_8_reverse.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_8_reverse.instructions or 'I see this finding → What caused it?' }}</div>
+        <div class="forge-content">
+            {% if data.forge_8_reverse.items and data.forge_8_reverse.items is iterable and data.forge_8_reverse.items is not string %}
+            {% for item in data.forge_8_reverse.items %}
+            <div class="reverse-item">
+                <span class="finding">{{ item.finding }}</span>
+                <span class="arrow">→</span>
+                <div class="cause-area">
+                    <div class="blank">{{ item.blank or '_________' }}</div>
+                    <div class="answer">→ {{ item.answer }}</div>
+                </div>
+                {% if item.yield_rating and item.yield_rating > 0 %}
+                <span class="yield-stars">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 9: LAW SECTIONS (if applicable)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_9_law_sections and data.forge_9_law_sections.applicable %}
+    <div class="forge forge-law no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_9_law_sections.title or 'FORGE 9: IPC/LAW SECTION MATCHING' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_9_law_sections.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_9_law_sections.instructions or 'Match definitions to section numbers and vice versa.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_9_law_sections.definition_to_section and data.forge_9_law_sections.definition_to_section is iterable and data.forge_9_law_sections.definition_to_section is not string %}
+            <div class="law-section">
+                <div class="law-section-title">📚 DEFINITION → SECTION</div>
+                {% for item in data.forge_9_law_sections.definition_to_section %}
+                <div class="law-item">
+                    <span class="definition">{{ item.definition }}</span>
+                    <span class="arrow">→</span>
+                    <div class="section-area">
+                        <div class="blank">{{ item.blank or 'IPC Section _____' }}</div>
+                        <div class="answer">{{ item.answer }}</div>
+                    </div>
+                    {% if item.yield_rating and item.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            
+            {% if data.forge_9_law_sections.section_to_definition and data.forge_9_law_sections.section_to_definition is iterable and data.forge_9_law_sections.section_to_definition is not string %}
+            <div class="law-section">
+                <div class="law-section-title">📚 SECTION → DEFINITION</div>
+                {% for item in data.forge_9_law_sections.section_to_definition %}
+                <div class="law-item">
+                    <span class="definition">{{ item.section }}</span>
+                    <span class="arrow">→</span>
+                    <div class="section-area">
+                        <div class="blank">{{ item.blank or '_____________' }}</div>
+                        <div class="answer">{{ item.answer }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 10: CLASSIFICATION (if applicable)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_10_classification and data.forge_10_classification.applicable %}
+    <div class="forge forge-classification no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_10_classification.title or 'FORGE 10: CLASSIFICATION RECALL' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_10_classification.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_10_classification.instructions or 'List all types/categories from memory.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_10_classification.classifications and data.forge_10_classification.classifications is iterable and data.forge_10_classification.classifications is not string %}
+            {% for classification in data.forge_10_classification.classifications %}
+            <div class="classification-block no-break">
+                <div class="classification-title">
+                    <span>📋 {{ classification.classification_name }}</span>
+                    <span class="count">{{ classification.total_types }} types</span>
+                </div>
+                <div class="classification-types">
+                    {% if classification.types and classification.types is iterable and classification.types is not string %}
+                    {% for type in classification.types %}
+                    <div class="type-item">
+                        <span class="number">{{ type.type_number }}</span>
+                        <div class="content">
+                            <div class="blank">{{ type.blank or '_____________________' }}</div>
+                            <div class="answer">→ {{ type.answer }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 11: ANTIDOTES (if applicable)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_11_antidotes and data.forge_11_antidotes.applicable %}
+    <div class="forge forge-antidotes no-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_11_antidotes.title or 'FORGE 11: POISON-ANTIDOTE MATCHING' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_11_antidotes.total_items or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_11_antidotes.instructions or 'Match each poison to its antidote and fatal dose.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_11_antidotes.poison_antidote and data.forge_11_antidotes.poison_antidote is iterable and data.forge_11_antidotes.poison_antidote is not string %}
+            <div class="antidote-section">
+                <div class="antidote-section-title">💊 POISON → ANTIDOTE</div>
+                {% for item in data.forge_11_antidotes.poison_antidote %}
+                <div class="antidote-item">
+                    <span class="poison">{{ item.poison }}</span>
+                    <span class="arrow">→</span>
+                    <div class="antidote-area">
+                        <div class="blank">{{ item.antidote_blank or '_________' }}</div>
+                        <div class="answer">→ {{ item.antidote_answer }}</div>
+                    </div>
+                    {% if item.yield_rating and item.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            
+            {% if data.forge_11_antidotes.fatal_doses and data.forge_11_antidotes.fatal_doses is iterable and data.forge_11_antidotes.fatal_doses is not string %}
+            <div class="antidote-section">
+                <div class="antidote-section-title">💀 FATAL DOSES</div>
+                {% for item in data.forge_11_antidotes.fatal_doses %}
+                <div class="antidote-item">
+                    <span class="poison">{{ item.poison }}</span>
+                    <span class="arrow">→</span>
+                    <div class="antidote-area">
+                        <div class="blank">{{ item.dose_blank or '_____' }}</div>
+                        <div class="answer">→ {{ item.dose_answer }}</div>
+                    </div>
+                    {% if item.yield_rating and item.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FORGE 12: CLINICAL SCENARIOS
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.forge_12_clinical_scenarios %}
+    <div class="forge forge-clinical page-break">
+        <div class="forge-header">
+            <div class="title">
+                <span>🔥</span>
+                <span>{{ data.forge_12_clinical_scenarios.title or 'FORGE 12: CLINICAL SCENARIO QUICK SOLVE' }}</span>
+            </div>
+            <span class="score">Score: ___/{{ data.forge_12_clinical_scenarios.total_scenarios or 0 }}</span>
+        </div>
+        <div class="forge-instructions">{{ data.forge_12_clinical_scenarios.instructions or 'Read the scenario, spot keywords, give your answer.' }}</div>
+        <div class="forge-content">
+            {% if data.forge_12_clinical_scenarios.scenarios and data.forge_12_clinical_scenarios.scenarios is iterable and data.forge_12_clinical_scenarios.scenarios is not string %}
+            {% for scenario in data.forge_12_clinical_scenarios.scenarios %}
+            <div class="scenario-block no-break">
+                <div class="scenario-number">SCENARIO {{ scenario.scenario_number }} {% if scenario.yield_rating and scenario.yield_rating > 0 %}{% for i in range(scenario.yield_rating) %}⭐{% endfor %}{% endif %}</div>
+                <div class="scenario-text">"{{ scenario.scenario_text }}"</div>
+                <div class="scenario-question">{{ scenario.question }}</div>
+                {% if scenario.keywords %}
+                <div class="scenario-keywords">
+                    <div class="label">🔑 KEYWORDS TO SPOT:</div>
+                    <div class="keywords-list">
+                        {% if scenario.keywords.answers and scenario.keywords.answers is iterable and scenario.keywords.answers is not string %}
+                        {% for i in range(scenario.keywords.answers|length) %}
+                        <span class="keyword">
+                            <span class="blank">_____</span>
+                            <span class="answer">→ {{ scenario.keywords.answers[i] }}</span>
+                        </span>
+                        {% endfor %}
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+                <div class="scenario-answer-area">
+                    <div class="label">YOUR ANSWER:</div>
+                    <div class="blank">{{ scenario.answer_blank or '_____________________' }}</div>
+                    <div class="answer">→ {{ scenario.answer }}</div>
+                </div>
+                {% if scenario.explanation %}
+                <div class="scenario-explanation">{{ scenario.explanation }}</div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FINAL SCORE SUMMARY
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.final_score_summary %}
+    <div class="final-score">
+        <h2>{{ data.final_score_summary.title or 'FINAL SCORE SUMMARY' }}</h2>
+        
+        {% if data.final_score_summary.forges and data.final_score_summary.forges is iterable and data.final_score_summary.forges is not string %}
+        <div class="score-grid">
+            {% for forge in data.final_score_summary.forges %}
+            <div class="score-item">
+                <span class="name">🔥 {{ forge.forge_name }}</span>
+                <span class="score">___/{{ forge.max_score }}</span>
             </div>
             {% endfor %}
         </div>
+        {% endif %}
+        
+        <div class="total-score">
+            <div class="label">🎯 TOTAL SCORE</div>
+            <div class="value">___/{{ data.final_score_summary.total_max_score or 0 }}</div>
+        </div>
+        
+        {% if data.final_score_summary.performance_levels %}
+        <div class="performance-levels">
+            <div class="title">🏆 PERFORMANCE LEVELS</div>
+            <div class="level-item"><span class="range">{{ data.final_score_summary.performance_levels.redo }}</span></div>
+            <div class="level-item"><span class="range">{{ data.final_score_summary.performance_levels.review }}</span></div>
+            <div class="level-item"><span class="range">{{ data.final_score_summary.performance_levels.good }}</span></div>
+            <div class="level-item"><span class="range">{{ data.final_score_summary.performance_levels.excellent }}</span></div>
+            <div class="level-item"><span class="range">{{ data.final_score_summary.performance_levels.perfect }}</span></div>
+        </div>
+        {% endif %}
+        
+        {% if data.final_score_summary.next_steps %}
+        <div class="next-steps">
+            <div class="title">🎯 NEXT STEPS</div>
+            <div>Score &lt;75%? → {{ data.final_score_summary.next_steps.below_75 }}</div>
+            <div>Score 75-84%? → {{ data.final_score_summary.next_steps.between_75_84 }}</div>
+            <div>Score 85%+? → {{ data.final_score_summary.next_steps.above_85 }}</div>
+        </div>
+        {% endif %}
     </div>
-
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         COVERAGE VERIFICATION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.coverage_verification %}
+    <div class="coverage-verification">
+        <h2>{{ data.coverage_verification.title or 'COVERAGE VERIFICATION' }}</h2>
+        
+        {% if data.coverage_verification.checks and data.coverage_verification.checks is iterable and data.coverage_verification.checks is not string %}
+        <div class="coverage-checks">
+            {% for check in data.coverage_verification.checks %}
+            <div class="coverage-item">
+                <span>{{ check.item_type }}</span>
+                <span class="percentage">{{ check.tested }}/{{ check.total }} ({{ check.percentage }})</span>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        
+        {% if data.coverage_verification.overall_status %}
+        <div class="coverage-status">
+            {% if data.coverage_verification.overall_status.memory_forge_complete %}<div class="check">MEMORY FORGE COMPLETE</div>{% endif %}
+            {% if data.coverage_verification.overall_status.coverage_achieved %}<div class="check">{{ data.coverage_verification.overall_status.coverage_achieved }} COVERAGE ACHIEVED</div>{% endif %}
+            {% if data.coverage_verification.overall_status.forgetting_impossible %}<div class="check">FORGETTING NOW IMPOSSIBLE</div>{% endif %}
+        </div>
+        {% endif %}
+    </div>
+    {% endif %}
+    
+    <!-- Footer branding -->
+    <div style="text-align:center;padding:15px;color:#94a3b8;font-size:8pt;margin-top:20px;border-top:1px solid #e2e8f0;">
+        <span style="font-weight:700;color:#7c3aed;">MedAscend</span> Memory Forge v7.0 | 100% Coverage | Make Forgetting IMPOSSIBLE
+    </div>
 </body>
 </html>

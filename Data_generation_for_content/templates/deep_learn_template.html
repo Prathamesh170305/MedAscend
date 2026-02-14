@@ -2,320 +2,1984 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{{ data.topic_name }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ data.header.topic_name if data.header else 'Deep Learn Mode' }} - MedAscend</title>
     <style>
-        /* --- EMBED LOCAL VARIABLE FONT --- */
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: normal;
-            font-style: normal;
-        }
+        /* ═══════════════════════════════════════════════════════════════
+           MEDASCEND DEEP LEARN MODE v10.0 - PROFESSIONAL TEMPLATE
+           ═══════════════════════════════════════════════════════════════ */
         
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: bold;
-            font-style: normal;
-        }
-
-        /* --- PAGE LAYOUT --- */
         @page {
             size: A4;
-            margin: 1.5cm;
-            @bottom-center {
-                content: "Page " counter(page);
-                font-family: 'Handwriting', cursive;
-                font-size: 12pt;
-                color: #888;
-            }
+            margin: 1.5cm 1.2cm;
         }
-
-        body {
-            font-family: 'Handwriting', cursive, sans-serif;
-            font-size: 16pt; /* Increased for readability */
-            line-height: 1.3;
-            color: #2c3e50;
-        }
-
-        /* --- HEADERS --- */
-        .header-section {
-            border-bottom: 4px solid #f39c12; /* Thick marker line */
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-        }
-
-        h1.main-title {
-            color: #d35400;
-            font-size: 36pt; /* Big marker title */
+        
+        * {
+            box-sizing: border-box;
             margin: 0;
-            text-transform: uppercase;
-            font-weight: 700;
+            padding: 0;
         }
-
-        .meta-info {
-            font-size: 14pt;
-            color: #7f8c8d;
-            font-weight: bold;
-            margin-top: 5px;
-            display: flex;
-            gap: 20px;
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, sans-serif;
+            font-size: 10pt;
+            line-height: 1.5;
+            color: #1a1a2e;
+            background: #ffffff;
         }
-
-        h2 {
-            background-color: #2c3e50;
-            color: #fff;
-            padding: 5px 15px;
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Hand-drawn shape */
-            font-size: 22pt;
-            margin-top: 30px;
-            display: inline-block;
+        
+        /* ═══════════════════════════════════════════════════════════════
+           HEADER SECTION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .main-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: white;
+            padding: 25px 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+            position: relative;
+            overflow: hidden;
         }
-
-        h3 {
-            color: #16a085;
-            border-bottom: 2px dashed #1abc9c;
-            display: inline-block;
-            margin-top: 0;
-        }
-
-        /* --- VIGNETTE BOX (Sticky Note Style) --- */
-        .vignette-box {
-            background-color: #e8f6f3;
-            border: 2px solid #1abc9c;
-            border-radius: 10px;
-            padding: 15px;
-            margin: 20px 0;
-            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
-        }
-        .job-tag {
-            background-color: #fff;
-            border: 1px solid #16a085;
-            padding: 8px;
-            border-radius: 5px;
-            margin-top: 10px;
-            font-weight: bold;
-            color: #2c3e50;
-        }
-
-        /* --- TABLES (Hand-drawn grid look) --- */
-        table {
+        
+        .main-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
             width: 100%;
-            border-collapse: collapse;
-            margin: 15px 0;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .main-header h1 {
+            font-size: 22pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .main-header .meta-badges {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .main-header .badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 9pt;
+            font-weight: 600;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           THE PROMISE SECTION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .promise-section {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8f4f8 100%);
+            border: 2px solid #667eea;
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .promise-section::before {
+            content: '🚀';
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            font-size: 24pt;
+            background: white;
+            padding: 0 10px;
+        }
+        
+        .promise-section h2 {
+            color: #667eea;
             font-size: 14pt;
+            margin-bottom: 12px;
+            padding-top: 5px;
         }
-        th {
-            background-color: #34495e;
-            color: white;
-            padding: 8px;
-            text-align: left;
-            border: 2px solid #2c3e50;
+        
+        .promise-section .intro {
+            font-weight: 600;
+            color: #4a4a6a;
+            margin-bottom: 10px;
         }
-        td {
-            border: 1px solid #7f8c8d;
-            padding: 8px;
-            vertical-align: top;
+        
+        .promise-section ul {
+            list-style: none;
+            padding: 0;
         }
-        .bold-term {
-            font-weight: bold;
-            color: #c0392b;
+        
+        .promise-section li {
+            padding: 6px 0 6px 28px;
+            position: relative;
+            color: #333;
+            font-size: 10pt;
         }
-        .memory-col {
-            color: #8e44ad;
-            font-weight: bold;
+        
+        .promise-section li::before {
+            content: '✨';
+            position: absolute;
+            left: 0;
         }
-        tr:nth-child(even) { background-color: #f4f6f7; }
-        .highlight-row { background-color: #fff9c4 !important; } /* Yellow highlighter */
-
-        /* --- FLOWCHARTS & DIAGRAMS --- */
-        .flowchart-container {
-            border: 3px solid #2980b9;
+        
+        /* ═══════════════════════════════════════════════════════════════
+           TABLE OF CONTENTS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .toc-section {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        
+        .toc-section h2 {
+            color: #1a1a2e;
+            font-size: 13pt;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .toc-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            background: #f8f9fa;
             border-radius: 8px;
-            padding: 10px;
-            margin: 20px 0;
-            text-align: center;
-            background-color: #fff;
+            border-left: 4px solid #667eea;
+            transition: all 0.2s ease;
         }
-        .diagram-img {
-            max-width: 95%;
-            height: auto;
-            margin-top: 10px;
+        
+        .toc-item:hover {
+            background: #f0f4ff;
+            transform: translateX(3px);
         }
-        .box-title {
-            background-color: #2980b9;
+        
+        .toc-item .module-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 9pt;
+        }
+        
+        .toc-item .yield-stars {
+            color: #fbbf24;
+            font-size: 10pt;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MODULE SECTIONS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .module {
+            margin-bottom: 30px;
+            page-break-inside: avoid;
+        }
+        
+        .module-header {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
             color: white;
-            display: inline-block;
+            padding: 15px 20px;
+            border-radius: 10px 10px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .module-header .title {
+            font-size: 13pt;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .module-header .module-num {
+            background: #667eea;
             padding: 4px 12px;
             border-radius: 15px;
+            font-size: 9pt;
+        }
+        
+        .module-content {
+            border: 1px solid #e2e8f0;
+            border-top: none;
+            border-radius: 0 0 10px 10px;
+            padding: 20px;
+            background: #ffffff;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           SECTION TYPES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .section {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        /* FLOWCHART & TIMELINE sections CAN break across pages */
+        .section.section-flowchart,
+        .section.section-timeline {
+            page-break-inside: auto;
+        }
+        
+        .section-title {
+            font-size: 11pt;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           CLINICAL SCENARIO BOX
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .clinical-scenario {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 2px solid #f59e0b;
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .clinical-scenario::before {
+            content: '🏥';
+            position: absolute;
+            top: -12px;
+            left: 15px;
+            font-size: 20pt;
+            background: white;
+            padding: 0 8px;
+            border-radius: 50%;
+        }
+        
+        .clinical-scenario .setting {
+            font-style: italic;
+            color: #92400e;
+            margin-bottom: 10px;
+            padding-top: 8px;
+            font-size: 10pt;
+        }
+        
+        .clinical-scenario .observations {
+            color: #78350f;
+            margin-bottom: 12px;
+            font-size: 10pt;
+        }
+        
+        .clinical-scenario .your-job {
+            background: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-weight: 700;
+            color: #b45309;
+            border-left: 4px solid #f59e0b;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           DEFINITION TABLE
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .definition-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        
+        .definition-table thead th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 9pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .definition-table tbody tr {
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .definition-table tbody tr:nth-child(even) {
+            background: #f8fafc;
+        }
+        
+        .definition-table tbody tr:hover {
+            background: #f0f4ff;
+        }
+        
+        .definition-table td {
+            padding: 12px 15px;
+            font-size: 9pt;
+            vertical-align: top;
+        }
+        
+        .definition-table .term-cell {
+            font-weight: 700;
+            color: #667eea;
+            min-width: 120px;
+        }
+        
+        .definition-table .term-cell .emoji {
+            margin-right: 6px;
+        }
+        
+        .definition-table .meaning-cell {
+            color: #334155;
+        }
+        
+        .definition-table .meaning-cell .clarification {
+            color: #64748b;
+            font-style: italic;
+            font-size: 8pt;
+        }
+        
+        .definition-table .tip-cell {
+            color: #059669;
+            font-style: italic;
+            font-size: 9pt;
+            background: #ecfdf5;
+            border-radius: 6px;
+            padding: 8px 12px;
+        }
+        
+        .definition-table .tip-cell::before {
+            content: '💡 ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MECHANISM FLOWCHART
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .flowchart-container {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            border: 2px solid #22c55e;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            text-align: center;
+            page-break-inside: auto;
+        }
+        
+        .flowchart-container .flowchart-title {
+            font-weight: 700;
+            color: #166534;
+            font-size: 11pt;
+            margin-bottom: 15px;
+        }
+        
+        .flowchart-container .flowchart-img {
+            max-width: 100%;
+            max-height: 650px;
+            width: auto;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+            object-fit: contain;
+        }
+        
+        .flowchart-container .flowchart-steps {
+            text-align: left;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            page-break-inside: auto;
+        }
+        
+        .flowchart-step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .flowchart-step:not(:last-child)::after {
+            content: '↓';
+            position: absolute;
+            left: 12px;
+            bottom: -18px;
+            color: #22c55e;
+            font-size: 14pt;
             font-weight: bold;
+        }
+        
+        .flowchart-step .step-num {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 10pt;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        .flowchart-step .step-content {
+            flex: 1;
+        }
+        
+        .flowchart-step .step-title {
+            font-weight: 700;
+            color: #166534;
+            font-size: 10pt;
+        }
+        
+        .flowchart-step .step-desc {
+            color: #4b5563;
+            font-size: 9pt;
+        }
+        
+        .flowchart-mnemonic {
+            background: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-top: 12px;
+            font-weight: 600;
+            color: #166534;
+            border-left: 4px solid #22c55e;
+        }
+        
+        .flowchart-mnemonic::before {
+            content: '💡 MNEMONIC: ';
+            color: #059669;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           TIMELINE
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .timeline-container {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            border: 2px solid #3b82f6;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            page-break-inside: auto;
+        }
+        
+        .timeline-container .timeline-title {
+            font-weight: 700;
+            color: #1e40af;
+            font-size: 11pt;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+        
+        .timeline-container .climate-note {
+            text-align: center;
+            font-size: 8pt;
+            color: #6b7280;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        
+        .timeline-container .timeline-img {
+            max-width: 100%;
+            max-height: 650px;
+            width: auto;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            object-fit: contain;
+        }
+        
+        .timeline-events {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .timeline-events::before {
+            content: '';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%);
+            border-radius: 3px;
+        }
+        
+        .timeline-event {
+            position: relative;
+            margin-bottom: 15px;
+            padding: 10px 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .timeline-event::before {
+            content: '';
+            position: absolute;
+            left: -26px;
+            top: 15px;
+            width: 14px;
+            height: 14px;
+            background: #3b82f6;
+            border: 3px solid white;
+            border-radius: 50%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .timeline-event.yield-star::before {
+            background: #fbbf24;
+        }
+        
+        .timeline-event .time {
+            font-weight: 800;
+            color: #1e40af;
+            font-size: 11pt;
+            margin-bottom: 4px;
+        }
+        
+        .timeline-event .event {
+            color: #334155;
+            font-size: 9pt;
+        }
+        
+        .timeline-event .memory-hook {
+            color: #059669;
+            font-size: 8pt;
+            font-style: italic;
+            margin-top: 4px;
+        }
+        
+        .timeline-event .memory-hook::before {
+            content: '💡 ';
+        }
+        
+        .timeline-mnemonic {
+            background: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            text-align: center;
+        }
+        
+        .timeline-mnemonic .pattern {
+            font-size: 16pt;
+            font-weight: 800;
+            color: #1e40af;
+            letter-spacing: 3px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           COMPARISON TABLE
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .comparison-container {
+            border: 2px solid #8b5cf6;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.15);
+        }
+        
+        .comparison-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: white;
+            padding: 12px 20px;
+            font-weight: 700;
+            font-size: 11pt;
+            text-align: center;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .comparison-table thead th {
+            padding: 12px 15px;
+            font-weight: 700;
+            font-size: 10pt;
+            text-align: center;
+        }
+        
+        .comparison-table thead th:first-child {
+            background: #f8fafc;
+            color: #475569;
+            text-align: left;
+        }
+        
+        .comparison-table thead th:nth-child(2) {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+        
+        .comparison-table thead th:nth-child(3) {
+            background: #f0fdf4;
+            color: #16a34a;
+        }
+        
+        .comparison-table tbody td {
+            padding: 10px 15px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 9pt;
+        }
+        
+        .comparison-table tbody td:first-child {
+            font-weight: 600;
+            color: #475569;
+            background: #f8fafc;
+        }
+        
+        .comparison-table tbody td:nth-child(2) {
+            background: #fef2f2;
+            color: #991b1b;
+        }
+        
+        .comparison-table tbody td:nth-child(3) {
+            background: #f0fdf4;
+            color: #166534;
+        }
+        
+        .comparison-table .key-diff td {
+            font-weight: 700;
+            background: #fef3c7 !important;
+            color: #92400e !important;
+        }
+        
+        .comparison-table .key-diff td:first-child::before {
+            content: '⭐ ';
+        }
+        
+        .comparison-key-memory {
+            background: #fef3c7;
+            padding: 12px 20px;
+            text-align: center;
+            font-weight: 600;
+            color: #92400e;
+            border-top: 2px dashed #f59e0b;
+        }
+        
+        .comparison-key-memory::before {
+            content: '🔑 KEY: ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FACTOR BOX
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .factor-box {
+            border: 2px solid #6366f1;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        
+        .factor-box-header {
+            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+            color: white;
+            padding: 12px 20px;
+            font-weight: 700;
+            font-size: 11pt;
+        }
+        
+        .factor-box-header::before {
+            content: '⚡ ';
+        }
+        
+        .factor-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+        
+        .factor-column {
+            padding: 15px;
+        }
+        
+        .factor-column.faster {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            border-right: 1px solid #e2e8f0;
+        }
+        
+        .factor-column.slower {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        }
+        
+        .factor-column-title {
+            font-weight: 700;
+            font-size: 10pt;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .factor-column.faster .factor-column-title {
+            color: #dc2626;
+        }
+        
+        .factor-column.slower .factor-column-title {
+            color: #16a34a;
+        }
+        
+        .factor-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .factor-list li {
+            padding: 6px 0;
+            font-size: 9pt;
+            color: #334155;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .factor-list li.yield-star::before {
+            content: '⭐';
+            font-size: 8pt;
+        }
+        
+        .factor-mnemonic {
+            font-size: 9pt;
+            font-style: italic;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed currentColor;
+            opacity: 0.8;
+        }
+        
+        .factor-mnemonic::before {
+            content: '💡 ';
+        }
+        
+        .factor-absent {
+            background: linear-gradient(135deg, #fefce8 0%, #fef9c3 100%);
+            padding: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .factor-absent-title {
+            font-weight: 700;
+            color: #ca8a04;
+            font-size: 10pt;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MNEMONIC BOX
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .mnemonic-box {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            border: 2px solid #10b981;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .mnemonic-box .mnemonic-text {
+            font-size: 20pt;
+            font-weight: 800;
+            color: #047857;
+            letter-spacing: 4px;
+            margin-bottom: 8px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .mnemonic-box .what-it-remembers {
+            font-size: 9pt;
+            color: #6b7280;
+            margin-bottom: 15px;
+        }
+        
+        .mnemonic-box .story {
+            font-style: italic;
+            color: #065f46;
+            font-size: 9pt;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: white;
+            border-radius: 8px;
+        }
+        
+        .mnemonic-letters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 8px;
+            text-align: left;
+        }
+        
+        .mnemonic-letter {
+            background: white;
+            padding: 10px 12px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .mnemonic-letter .letter {
+            font-size: 14pt;
+            font-weight: 800;
+            color: #047857;
+            min-width: 25px;
+        }
+        
+        .mnemonic-letter .stands-for {
+            font-size: 9pt;
+            color: #334155;
+        }
+        
+        .mnemonic-letter .special-note {
+            font-size: 8pt;
+            color: #f59e0b;
+            font-style: italic;
+        }
+        
+        .mnemonic-letter.yield-star {
+            border-left: 3px solid #fbbf24;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MLI BOX (Medico-Legal Importance)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .mli-box {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+            border: 2px solid #ec4899;
+            border-radius: 12px;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+        }
+        
+        .mli-box-header {
+            font-weight: 700;
+            color: #be185d;
+            font-size: 11pt;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .mli-box-header::before {
+            content: '⚖️';
+        }
+        
+        .mli-points {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .mli-points li {
+            padding: 8px 12px;
+            background: white;
+            border-radius: 6px;
+            margin-bottom: 6px;
+            font-size: 9pt;
+            color: #831843;
+            border-left: 3px solid #ec4899;
+        }
+        
+        .mli-points li.yield-star {
+            border-left-color: #fbbf24;
+            background: #fefce8;
+        }
+        
+        .mli-points li.yield-star::before {
+            content: '⭐ ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           CONTENT BOX (General Bullets)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .content-box {
+            background: #f8fafc;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+        }
+        
+        .content-box .intro {
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 12px;
+        }
+        
+        .content-bullets {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .content-bullets > li {
+            padding: 8px 0 8px 24px;
+            position: relative;
+            color: #334155;
+            font-size: 9pt;
+        }
+        
+        .content-bullets > li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .content-bullets > li.yield-star::before {
+            content: '⭐';
+        }
+        
+        .content-bullets .memory-tip {
+            color: #059669;
+            font-size: 8pt;
+            font-style: italic;
+            margin-top: 4px;
+            padding-left: 15px;
+        }
+        
+        .content-bullets .memory-tip::before {
+            content: '💡 ';
+        }
+        
+        .content-bullets .sub-bullets {
+            list-style: none;
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        
+        .content-bullets .sub-bullets li {
+            padding: 3px 0;
+            color: #64748b;
+            font-size: 8pt;
+        }
+        
+        .content-bullets .sub-bullets li::before {
+            content: '○ ';
+            color: #94a3b8;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           NUMBERS CHEAT SHEET
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .numbers-cheat-sheet {
+            border: 3px solid #3b82f6;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px rgba(59, 130, 246, 0.2);
+            page-break-before: always;
+        }
+        
+        .numbers-header {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .numbers-header h2 {
+            font-size: 16pt;
             margin-bottom: 5px;
         }
-
-        /* --- COMPARISON TABLES --- */
-        .comparison-container {
-            margin: 20px 0;
-            border: 2px solid #d35400;
-            padding: 5px;
-            border-radius: 5px;
+        
+        .numbers-header h2::before {
+            content: '🔢 ';
         }
-        .comparison-container .box-title {
-            background-color: #d35400;
+        
+        .numbers-header .tip {
+            font-size: 9pt;
+            opacity: 0.9;
         }
-
-        /* --- MLI BOX --- */
-        .mli-box {
-            background-color: #fdf2e9;
-            border-left: 5px solid #d35400;
-            padding: 10px;
-            margin: 15px 0;
+        
+        .numbers-content {
+            padding: 20px;
+            background: white;
         }
-        .mli-box ul { margin: 5px 0 0 20px; padding: 0; }
-
-        /* --- FACT BOX --- */
-        .fact-box {
-            background-color: #fffde7; /* Post-it yellow */
-            border: 1px solid #f1c40f;
-            padding: 10px;
-            margin: 15px 0;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
-            transform: rotate(-1deg); /* Slight tilt for handwritten feel */
+        
+        .numbers-category {
+            margin-bottom: 20px;
         }
-        .fact-box h4 {
-            margin: 0 0 5px 0;
-            color: #f39c12;
-            border-bottom: 1px dashed #f39c12;
-        }
-
-        /* --- TRAP ALERTS --- */
-        .trap-section {
-            margin-top: 30px;
-            border: 3px solid #c0392b;
-            padding: 15px;
-            border-radius: 8px;
-            background-color: #fff5f5;
-        }
-        .trap-section h2 {
-            background-color: #c0392b;
-            margin-top: 0;
-            font-size: 20pt;
-        }
-        .trap-item {
+        
+        .numbers-category-title {
+            font-weight: 700;
+            color: #1e40af;
+            font-size: 11pt;
             margin-bottom: 10px;
-            padding-bottom: 10px;
-            border-bottom: 1px dashed #c0392b;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #dbeafe;
         }
-        .trap-label { color: #c0392b; font-weight: bold; font-size: 18pt; }
-        .truth-label { color: #27ae60; font-weight: bold; font-size: 18pt; }
-
-        /* UTILS */
-        .page-break-inside-avoid { page-break-inside: avoid; }
-
+        
+        .numbers-grid {
+            display: grid;
+            gap: 6px;
+        }
+        
+        .number-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            background: #f8fafc;
+            border-radius: 8px;
+            font-size: 9pt;
+        }
+        
+        .number-item.yield-star {
+            background: #fef3c7;
+            border-left: 3px solid #fbbf24;
+        }
+        
+        .number-item .item-name {
+            color: #475569;
+        }
+        
+        .number-item .item-value {
+            font-weight: 800;
+            color: #1e40af;
+            font-size: 11pt;
+        }
+        
+        /* Arrow style for numbers */
+        .number-item .arrow {
+            flex: 1;
+            border-bottom: 2px dotted #cbd5e1;
+            margin: 0 15px;
+            min-width: 30px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MNEMONICS COLLECTION
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .mnemonics-collection {
+            border: 3px solid #10b981;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px rgba(16, 185, 129, 0.2);
+        }
+        
+        .mnemonics-header {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .mnemonics-header h2 {
+            font-size: 16pt;
+            margin-bottom: 5px;
+        }
+        
+        .mnemonics-header h2::before {
+            content: '🧠 ';
+        }
+        
+        .mnemonics-content {
+            padding: 20px;
+            background: white;
+        }
+        
+        .mnemonics-category {
+            margin-bottom: 20px;
+        }
+        
+        .mnemonics-category-title {
+            font-weight: 700;
+            color: #047857;
+            font-size: 11pt;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #d1fae5;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .mnemonic-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            background: #ecfdf5;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            border-left: 4px solid #10b981;
+        }
+        
+        .mnemonic-item .mnemonic {
+            font-weight: 800;
+            color: #047857;
+            font-size: 12pt;
+            letter-spacing: 1px;
+        }
+        
+        .mnemonic-item .expansion {
+            font-size: 9pt;
+            color: #475569;
+            flex: 1;
+            margin: 0 15px;
+        }
+        
+        .mnemonic-item .for-what {
+            font-size: 8pt;
+            color: #6b7280;
+            background: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+        }
+        
+        .mnemonic-item .yield-stars {
+            color: #fbbf24;
+            margin-left: 10px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           MOST IMPORTANT POINTS (replaces Trap Alerts)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .important-points {
+            border: 3px solid #0ea5e9;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px rgba(14, 165, 233, 0.2);
+        }
+        
+        .important-points-header {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .important-points-header h2 {
+            font-size: 16pt;
+            margin-bottom: 5px;
+        }
+        
+        .important-points-header h2::before {
+            content: '🎯 ';
+        }
+        
+        .important-points-header .count {
+            font-size: 9pt;
+            opacity: 0.9;
+        }
+        
+        .important-points-content {
+            padding: 15px 20px;
+            background: white;
+        }
+        
+        .imp-point {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            font-size: 9.5pt;
+            color: #1e293b;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.6;
+        }
+        
+        .imp-point .point-num {
+            background: #0ea5e9;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 9pt;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        
+        .imp-point .point-text {
+            flex: 1;
+        }
+        
+        /* Priority-based styling */
+        .imp-point.priority-critical {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            border-left: 4px solid #ef4444;
+        }
+        .imp-point.priority-critical .point-num {
+            background: #ef4444;
+        }
+        .imp-point.priority-critical .point-text {
+            font-weight: 700;
+            color: #991b1b;
+        }
+        
+        .imp-point.priority-high {
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+            border-left: 4px solid #f97316;
+        }
+        .imp-point.priority-high .point-num {
+            background: #f97316;
+        }
+        .imp-point.priority-high .point-text {
+            font-weight: 600;
+            color: #9a3412;
+        }
+        
+        .imp-point.priority-important {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            border-left: 4px solid #3b82f6;
+        }
+        .imp-point.priority-important .point-num {
+            background: #3b82f6;
+        }
+        .imp-point.priority-important .point-text {
+            color: #1e40af;
+        }
+        
+        /* Formatting helpers inside points */
+        .imp-point .highlight {
+            background: #fef3c7;
+            padding: 1px 4px;
+            border-radius: 3px;
+            font-weight: 700;
+            color: #92400e;
+        }
+        
+        .imp-point .underline {
+            text-decoration: underline;
+            text-decoration-color: #ef4444;
+            text-underline-offset: 2px;
+        }
+        
+        .imp-point .number-value {
+            font-weight: 800;
+            color: #7c3aed;
+            font-size: 10.5pt;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           COMPLETENESS CHECKLIST
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .completeness-checklist {
+            border: 3px solid #8b5cf6;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px rgba(139, 92, 246, 0.2);
+        }
+        
+        .checklist-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .checklist-header h2 {
+            font-size: 16pt;
+        }
+        
+        .checklist-header h2::before {
+            content: '✅ ';
+        }
+        
+        .checklist-content {
+            padding: 20px;
+            background: white;
+        }
+        
+        .checklist-category {
+            margin-bottom: 15px;
+        }
+        
+        .checklist-category-title {
+            font-weight: 700;
+            color: #6d28d9;
+            font-size: 10pt;
+            margin-bottom: 8px;
+        }
+        
+        .checklist-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 6px;
+        }
+        
+        .checklist-item {
+            padding: 8px 12px;
+            background: #f5f3ff;
+            border-radius: 6px;
+            font-size: 9pt;
+            color: #5b21b6;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .checklist-item::before {
+            content: '✓';
+            color: #22c55e;
+            font-weight: bold;
+        }
+        
+        .coverage-badge {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 11pt;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+            font-size: 8pt;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 30px;
+        }
+        
+        .footer .brand {
+            font-weight: 700;
+            color: #667eea;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           UTILITY CLASSES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .yield-star-badge {
+            display: inline-block;
+            color: #fbbf24;
+        }
+        
+        .page-break {
+            page-break-before: always;
+        }
+        
+        .no-break {
+            page-break-inside: avoid;
+        }
+        
+        /* Print optimizations */
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            
+            .main-header,
+            .promise-section,
+            .flowchart-container,
+            .timeline-container,
+            .mnemonic-box,
+            .numbers-header,
+            .mnemonics-header,
+            .important-points-header,
+            .checklist-header {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
     </style>
 </head>
 <body>
-
-    <div class="header-section">
-        <h1 class="main-title">{{ data.topic_name }}</h1>
-        <div class="meta-info">
-            <span>⏱️ {{ data.duration }}</span>
-            <span>💀 DEEP LEARN MODE v7.1</span>
+    <!-- ═══════════════════════════════════════════════════════════════
+         HEADER SECTION (Clean - no mode/duration/version tags)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.header %}
+    <div class="main-header">
+        <h1>🎓 {{ data.header.topic_name or 'MEDICAL LAWS AND ETHICS' }}</h1>
+        <div class="meta-badges">
+            <span class="badge">🎯 Goal: Learn Once, Remember Forever</span>
         </div>
     </div>
-
-    <div class="vignette-box">
-        <h3>🎬 THE SCENE</h3>
-        <p>{{ data.clinical_vignette.scene }}</p>
-        <div class="job-tag">
-            <strong>👨‍⚕️ YOUR JOB TODAY:</strong> {{ data.clinical_vignette.job_today }}
-        </div>
-    </div>
-
-    <h2>📖 Visual Dictionary</h2>
-    <table class="dictionary-table">
-        <thead>
-            <tr>
-                <th>Term</th>
-                <th>Meaning (Textbook)</th>
-                <th>💡 Memory Tip</th>
-            </tr>
-        </thead>
-        <tbody>
-            {% for item in data.visual_dictionary %}
-            <tr>
-                <td class="bold-term">{{ item.term }}</td>
-                <td>{{ item.meaning }}</td>
-                <td class="memory-col">{{ item.memory_tip }}</td>
-            </tr>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         THE PROMISE SECTION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.the_promise %}
+    <div class="promise-section">
+        <h2>THE PROMISE</h2>
+        <div class="intro">{{ data.the_promise.intro or "After this topic, you'll NEVER forget:" }}</div>
+        {% if data.the_promise.outcomes and data.the_promise.outcomes is iterable and data.the_promise.outcomes is not string %}
+        <ul>
+            {% for outcome in data.the_promise.outcomes %}
+            <li>{{ outcome }}</li>
             {% endfor %}
-        </tbody>
-    </table>
-
-    {% for block in data.content_blocks %}
-        
-        {% if block.type == "mechanism_flowchart" %}
-        <div class="flowchart-container page-break-inside-avoid">
-            <div class="box-title">⚙️ MECHANISM: {{ block.title }}</div>
-            <div class="img-wrapper">
-                <img src="file://{{ block.image_path }}" class="diagram-img">
+        </ul>
+        {% endif %}
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         TABLE OF CONTENTS
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.table_of_contents and data.table_of_contents is iterable and data.table_of_contents is not string %}
+    <div class="toc-section">
+        <h2>📦 TABLE OF CONTENTS</h2>
+        <div class="toc-grid">
+            {% for item in data.table_of_contents %}
+            <div class="toc-item">
+                <span class="module-title">MODULE {{ item.module_number }}: {{ item.title }}</span>
+                <span class="yield-stars">{% if item.yield_rating %}{% for i in range(item.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         MODULES
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.modules and data.modules is iterable and data.modules is not string %}
+    {% for module in data.modules %}
+    <div class="module {% if loop.index > 1 %}page-break{% endif %}">
+        <div class="module-header">
+            <div class="title">
+                <span>{{ module.emoji or '📚' }}</span>
+                <span>MODULE {{ module.module_number }}: {{ module.title }}</span>
+            </div>
+            <span class="module-num">MODULE {{ module.module_number }}</span>
+        </div>
+        <div class="module-content">
+            {% if module.sections and module.sections is iterable and module.sections is not string %}
+            {% for section in module.sections %}
+            <div class="section {% if section.type == 'mechanism_flowchart' %}section-flowchart{% elif section.type == 'timeline' %}section-timeline{% else %}no-break{% endif %}">
+                <div class="section-title">
+                    <span>{{ section.emoji or '📋' }}</span>
+                    <span>[{{ section.section_id }}] {{ section.title }}</span>
+                </div>
+                
+                <!-- CLINICAL SCENARIO -->
+                {% if section.type == 'clinical_scenario' and section.content %}
+                <div class="clinical-scenario">
+                    {% if section.content.setting %}
+                    <div class="setting">{{ section.content.setting }}</div>
+                    {% endif %}
+                    {% if section.content.observations %}
+                    <div class="observations">{{ section.content.observations }}</div>
+                    {% endif %}
+                    {% if section.content.your_job %}
+                    <div class="your-job">{{ section.content.your_job }}</div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- DEFINITION TABLE -->
+                {% if section.type == 'definition_table' and section.content %}
+                {% if section.content.definitions and section.content.definitions is iterable and section.content.definitions is not string %}
+                <table class="definition-table">
+                    <thead>
+                        <tr>
+                            <th>📖 TERM</th>
+                            <th>🎯 MEANING</th>
+                            <th>💡 MEMORY TIP</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for def in section.content.definitions %}
+                        <tr>
+                            <td class="term-cell">
+                                {% if def.emoji %}<span class="emoji">{{ def.emoji }}</span>{% endif %}
+                                {{ def.term }}
+                            </td>
+                            <td class="meaning-cell">
+                                {{ def.meaning }}
+                                {% if def.clarification %}<br><span class="clarification">({{ def.clarification }})</span>{% endif %}
+                            </td>
+                            <td class="tip-cell">{{ def.memory_tip or '' }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                {% endif %}
+                {% endif %}
+                
+                <!-- MECHANISM FLOWCHART -->
+                {% if section.type == 'mechanism_flowchart' and section.content %}
+                <div class="flowchart-container">
+                    <div class="flowchart-title">{{ section.content.title or 'Mechanism' }}</div>
+                    
+                    <!-- Image from diagrams folder -->
+                    {% if section.content.flowchart_id %}
+                    <img src="diagrams/{{ section.content.flowchart_id }}.png" 
+                         alt="{{ section.content.title }}" 
+                         class="flowchart-img"
+                         onerror="this.style.display='none'">
+                    {% endif %}
+                    
+                    <!-- Fallback: Text-based steps -->
+                    {% if section.content.steps and section.content.steps is iterable and section.content.steps is not string %}
+                    <div class="flowchart-steps">
+                        {% if section.content.trigger %}
+                        <div class="flowchart-step">
+                            <div class="step-num">▶</div>
+                            <div class="step-content">
+                                <div class="step-title">TRIGGER</div>
+                                <div class="step-desc">{{ section.content.trigger }}</div>
+                            </div>
+                        </div>
+                        {% endif %}
+                        {% for step in section.content.steps %}
+                        <div class="flowchart-step">
+                            <div class="step-num">{{ step.step_number }}</div>
+                            <div class="step-content">
+                                <div class="step-title">{{ step.title }}</div>
+                                <div class="step-desc">{{ step.description }}</div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                        {% if section.content.outcome %}
+                        <div class="flowchart-step">
+                            <div class="step-num">✓</div>
+                            <div class="step-content">
+                                <div class="step-title">OUTCOME</div>
+                                <div class="step-desc">{{ section.content.outcome }}</div>
+                            </div>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    
+                    {% if section.content.mnemonic %}
+                    <div class="flowchart-mnemonic">{{ section.content.mnemonic }}</div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- TIMELINE -->
+                {% if section.type == 'timeline' and section.content %}
+                <div class="timeline-container">
+                    <div class="timeline-title">{{ section.content.title or 'Timeline' }}</div>
+                    {% if section.content.climate_note %}
+                    <div class="climate-note">{{ section.content.climate_note }}</div>
+                    {% endif %}
+                    
+                    <!-- Image from diagrams folder -->
+                    {% if section.content.timeline_id %}
+                    <img src="diagrams/{{ section.content.timeline_id }}.png" 
+                         alt="{{ section.content.title }}" 
+                         class="timeline-img"
+                         onerror="this.style.display='none'">
+                    {% endif %}
+                    
+                    <!-- Text-based timeline -->
+                    {% if section.content.events and section.content.events is iterable and section.content.events is not string %}
+                    <div class="timeline-events">
+                        {% for event in section.content.events %}
+                        <div class="timeline-event {% if event.yield_star %}yield-star{% endif %}">
+                            <div class="time">{{ event.time }}</div>
+                            <div class="event">{{ event.event }}</div>
+                            {% if event.memory_hook %}
+                            <div class="memory-hook">{{ event.memory_hook }}</div>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                    
+                    {% if section.content.mnemonic %}
+                    <div class="timeline-mnemonic">
+                        <div class="pattern">{{ section.content.mnemonic }}</div>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- COMPARISON TABLE -->
+                {% if section.type == 'comparison_table' and section.content %}
+                <div class="comparison-container">
+                    <div class="comparison-header">⚔️ {{ section.content.title or 'Comparison' }}</div>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>FEATURE</th>
+                                <th>{{ section.content.concept_a or 'Concept A' }}</th>
+                                <th>{{ section.content.concept_b or 'Concept B' }}</th>
+                            </tr>
+                        </thead>
+                        {% if section.content.parameters and section.content.parameters is iterable and section.content.parameters is not string %}
+                        <tbody>
+                            {% for param in section.content.parameters %}
+                            <tr class="{% if param.is_key_diff %}key-diff{% endif %}">
+                                <td>{{ param.parameter }}{% if param.yield_star %} ⭐{% endif %}</td>
+                                <td>{{ param.value_a }}</td>
+                                <td>{{ param.value_b }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                        {% endif %}
+                    </table>
+                    {% if section.content.key_memory %}
+                    <div class="comparison-key-memory">{{ section.content.key_memory }}</div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- FACTOR BOX -->
+                {% if section.type == 'factor_box' and section.content %}
+                <div class="factor-box">
+                    <div class="factor-box-header">FACTORS AFFECTING {{ section.content.phenomenon or '' }}</div>
+                    <div class="factor-grid">
+                        {% if section.content.faster_earlier %}
+                        <div class="factor-column faster">
+                            <div class="factor-column-title">
+                                <span>{{ section.content.faster_earlier.emoji or '🐇' }}</span>
+                                <span>{{ section.content.faster_earlier.title or 'FASTER/EARLIER' }}</span>
+                            </div>
+                            {% if section.content.faster_earlier.factors and section.content.faster_earlier.factors is iterable and section.content.faster_earlier.factors is not string %}
+                            <ul class="factor-list">
+                                {% for f in section.content.faster_earlier.factors %}
+                                <li class="{% if f.yield_star %}yield-star{% endif %}">{{ f.factor if f.factor else f }}</li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                            {% if section.content.faster_earlier.mnemonic %}
+                            <div class="factor-mnemonic">{{ section.content.faster_earlier.mnemonic }}</div>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+                        
+                        {% if section.content.slower_later %}
+                        <div class="factor-column slower">
+                            <div class="factor-column-title">
+                                <span>{{ section.content.slower_later.emoji or '🐢' }}</span>
+                                <span>{{ section.content.slower_later.title or 'SLOWER/LATER' }}</span>
+                            </div>
+                            {% if section.content.slower_later.factors and section.content.slower_later.factors is iterable and section.content.slower_later.factors is not string %}
+                            <ul class="factor-list">
+                                {% for f in section.content.slower_later.factors %}
+                                <li class="{% if f.yield_star %}yield-star{% endif %}">{{ f.factor if f.factor else f }}</li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                            {% if section.content.slower_later.mnemonic %}
+                            <div class="factor-mnemonic">{{ section.content.slower_later.mnemonic }}</div>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+                    </div>
+                    
+                    {% if section.content.absent %}
+                    <div class="factor-absent">
+                        <div class="factor-absent-title">
+                            <span>{{ section.content.absent.emoji or '🚫' }}</span>
+                            <span>{{ section.content.absent.title or 'ABSENT/DOESN\'T OCCUR IN' }}</span>
+                        </div>
+                        {% if section.content.absent.conditions and section.content.absent.conditions is iterable and section.content.absent.conditions is not string %}
+                        <ul class="factor-list">
+                            {% for c in section.content.absent.conditions %}
+                            <li class="{% if c.yield_star %}yield-star{% endif %}">{{ c.condition if c.condition else c }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+                        {% if section.content.absent.mnemonic %}
+                        <div class="factor-mnemonic">{{ section.content.absent.mnemonic }}</div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- MNEMONIC BOX -->
+                {% if section.type == 'mnemonic_box' and section.content %}
+                <div class="mnemonic-box">
+                    <div class="mnemonic-text">📺 {{ section.content.mnemonic or '' }} 📺</div>
+                    {% if section.content.what_it_remembers %}
+                    <div class="what-it-remembers">({{ section.content.what_it_remembers }})</div>
+                    {% endif %}
+                    {% if section.content.story %}
+                    <div class="story">"{{ section.content.story }}"</div>
+                    {% endif %}
+                    {% if section.content.letters and section.content.letters is iterable and section.content.letters is not string %}
+                    <div class="mnemonic-letters">
+                        {% for letter in section.content.letters %}
+                        <div class="mnemonic-letter {% if letter.yield_star %}yield-star{% endif %}">
+                            <span class="letter">{{ letter.letter }}</span>
+                            <span class="stands-for">= {{ letter.stands_for }}{% if letter.special_note %} <span class="special-note">← {{ letter.special_note }}</span>{% endif %}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- MLI BOX -->
+                {% if section.type == 'mli_box' and section.content %}
+                <div class="mli-box">
+                    <div class="mli-box-header">MLI: {{ section.content.finding or '' }}</div>
+                    {% if section.content.mli_points and section.content.mli_points is iterable and section.content.mli_points is not string %}
+                    <ul class="mli-points">
+                        {% for point in section.content.mli_points %}
+                        <li class="{% if point.yield_star %}yield-star{% endif %}">{{ point.point if point.point else point }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- CONTENT (General Bullets) -->
+                {% if section.type == 'content' and section.content %}
+                <div class="content-box">
+                    {% if section.content.intro %}
+                    <div class="intro">{{ section.content.intro }}</div>
+                    {% endif %}
+                    {% if section.content.bullets and section.content.bullets is iterable and section.content.bullets is not string %}
+                    <ul class="content-bullets">
+                        {% for bullet in section.content.bullets %}
+                        <li class="{% if bullet.yield_star %}yield-star{% endif %}">
+                            {{ bullet.text if bullet.text else bullet }}
+                            {% if bullet.memory_tip %}
+                            <div class="memory-tip">{{ bullet.memory_tip }}</div>
+                            {% endif %}
+                            {% if bullet.sub_bullets and bullet.sub_bullets is iterable and bullet.sub_bullets is not string %}
+                            <ul class="sub-bullets">
+                                {% for sub in bullet.sub_bullets %}
+                                <li>{{ sub }}</li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                        </li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+                <!-- NUMBERS BOX (Inline) -->
+                {% if section.type == 'numbers_box' and section.content %}
+                <div class="content-box">
+                    {% if section.content.title %}
+                    <div class="intro">🔢 {{ section.content.title }}</div>
+                    {% endif %}
+                    {% if section.content.items and section.content.items is iterable and section.content.items is not string %}
+                    <div class="numbers-grid">
+                        {% for item in section.content.items %}
+                        <div class="number-item {% if item.yield_star %}yield-star{% endif %}">
+                            <span class="item-name">{{ item.item }}</span>
+                            <span class="arrow"></span>
+                            <span class="item-value">{{ item.value }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         NUMBERS CHEAT SHEET
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.numbers_cheat_sheet %}
+    <div class="numbers-cheat-sheet">
+        <div class="numbers-header">
+            <h2>{{ data.numbers_cheat_sheet.title or 'ALL NUMBERS - ONE PAGE CHEAT SHEET' }}</h2>
+            <div class="tip">💡 {{ data.numbers_cheat_sheet.memory_tip or 'Print this, stick on your wall!' }}</div>
+        </div>
+        <div class="numbers-content">
+            {% if data.numbers_cheat_sheet.categories and data.numbers_cheat_sheet.categories is iterable and data.numbers_cheat_sheet.categories is not string %}
+            {% for category in data.numbers_cheat_sheet.categories %}
+            <div class="numbers-category">
+                <div class="numbers-category-title">{{ category.category_name }}</div>
+                {% if category.items and category.items is iterable and category.items is not string %}
+                <div class="numbers-grid">
+                    {% for item in category.items %}
+                    <div class="number-item {% if item.yield_star %}yield-star{% endif %}">
+                        <span class="item-name">{{ item.item }}</span>
+                        <span class="arrow"></span>
+                        <span class="item-value">{{ item.value }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         MNEMONICS COLLECTION
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.mnemonics_collection %}
+    <div class="mnemonics-collection">
+        <div class="mnemonics-header">
+            <h2>{{ data.mnemonics_collection.title or 'ALL MNEMONICS - QUICK REFERENCE' }}</h2>
+        </div>
+        <div class="mnemonics-content">
+            {% if data.mnemonics_collection.categories and data.mnemonics_collection.categories is iterable and data.mnemonics_collection.categories is not string %}
+            {% for category in data.mnemonics_collection.categories %}
+            <div class="mnemonics-category">
+                <div class="mnemonics-category-title">
+                    <span>{{ category.emoji or '📚' }}</span>
+                    <span>{{ category.category_name }}</span>
+                </div>
+                {% if category.mnemonics and category.mnemonics is iterable and category.mnemonics is not string %}
+                {% for m in category.mnemonics %}
+                <div class="mnemonic-item">
+                    <span class="mnemonic">{{ m.mnemonic }}</span>
+                    <span class="expansion">→ {{ m.expansion }}</span>
+                    {% if m.for_what %}<span class="for-what">{{ m.for_what }}</span>{% endif %}
+                    {% if m.yield_rating %}<span class="yield-stars">{% for i in range(m.yield_rating) %}⭐{% endfor %}</span>{% endif %}
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         MOST IMPORTANT POINTS (replaces Trap Alerts)
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.important_points %}
+    <div class="important-points">
+        <div class="important-points-header">
+            <h2>{{ data.important_points.title or 'MOST IMPORTANT POINTS' }}</h2>
+            <div class="count">{{ data.important_points.total_count or 0 }} key facts to remember</div>
+        </div>
+        <div class="important-points-content">
+            {% if data.important_points.points and data.important_points.points is iterable and data.important_points.points is not string %}
+            {% for point in data.important_points.points %}
+            <div class="imp-point priority-{{ point.priority or 'important' }}">
+                <span class="point-num">{{ loop.index }}</span>
+                <span class="point-text">{{ point.text }}</span>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- BACKWARD COMPATIBILITY: Also support old trap_alerts format -->
+    {% if data.trap_alerts and not data.important_points %}
+    <div class="important-points">
+        <div class="important-points-header">
+            <h2>MOST IMPORTANT POINTS</h2>
+            <div class="count">{{ data.trap_alerts.total_count or 0 }} key facts to remember</div>
+        </div>
+        <div class="important-points-content">
+            {% if data.trap_alerts.traps and data.trap_alerts.traps is iterable and data.trap_alerts.traps is not string %}
+            {% for trap in data.trap_alerts.traps %}
+            <div class="imp-point {% if trap.yield_star %}priority-critical{% else %}priority-important{% endif %}">
+                <span class="point-num">{{ loop.index }}</span>
+                <span class="point-text">{{ trap.right }}</span>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         COMPLETENESS CHECKLIST
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.completeness_checklist %}
+    <div class="completeness-checklist">
+        <div class="checklist-header">
+            <h2>{{ data.completeness_checklist.title or 'COMPLETENESS CHECK' }}</h2>
+        </div>
+        <div class="checklist-content">
+            {% if data.completeness_checklist.categories and data.completeness_checklist.categories is iterable and data.completeness_checklist.categories is not string %}
+            {% for category in data.completeness_checklist.categories %}
+            <div class="checklist-category">
+                <div class="checklist-category-title">📚 {{ category.category_name }}</div>
+                {% if category.items and category.items is iterable and category.items is not string %}
+                <div class="checklist-items">
+                    {% for item in category.items %}
+                    <div class="checklist-item">{{ item }}</div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            <div class="coverage-badge">
+                ✅ {{ data.completeness_checklist.neet_pg_coverage or '100% NEET-PG COVERAGE ACHIEVED!' }}<br>
+                ✅ {{ data.completeness_checklist.university_coverage or '100% UNIVERSITY EXAM COVERAGE ACHIEVED!' }}
             </div>
         </div>
-
-        {% elif block.type == "comparison_table" %}
-        <div class="comparison-container page-break-inside-avoid">
-            <div class="box-title">🔄 {{ block.title }}</div>
-            <table class="comparison-table">
-                <thead>
-                    <tr>
-                        <th>Parameter</th>
-                        <th>{{ block.columns[0] }}</th>
-                        <th>{{ block.columns[1] }}</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {% for row in block.rows %}
-                    <tr class="{% if row.is_key_diff %}highlight-row{% endif %}">
-                        <td>{{ row.param }}</td>
-                        <td>{{ row.val_a }}</td>
-                        <td>{{ row.val_b }}</td>
-                    </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        </div>
-
-        {% elif block.type == "mli_box" %}
-        <div class="mli-box page-break-inside-avoid">
-            <div class="box-title">⚖️ {{ block.title }}</div>
-            <ul>
-                {% for point in block.points %}
-                <li>{{ point }}</li>
-                {% endfor %}
-            </ul>
-        </div>
-        
-        {% elif block.type == "fact_box" %}
-        <div class="fact-box page-break-inside-avoid">
-            <h4>{{ block.title }}</h4>
-            <ul>
-                {% for item in block.content %}
-                <li>{{ item }}</li>
-                {% endfor %}
-            </ul>
-        </div>
-
-        {% endif %}
-    {% endfor %}
-
-    <div class="trap-section page-break-inside-avoid">
-        <h2>❌ TRAP ALERTS & COMPLETENESS</h2>
-        {% for trap in data.trap_alerts %}
-        <div class="trap-item">
-            <span class="trap-label">TRAP:</span> {{ trap.trap }}<br>
-            <span class="truth-label">TRUTH:</span> {{ trap.truth }}
-        </div>
-        {% endfor %}
     </div>
-
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════ -->
+    <div class="footer">
+        <p><span class="brand">MedAscend</span> Deep Learn Mode | Visual Memory Edition</p>
+        <p>Zero Errors • Zero Omissions • Maximum Retention</p>
+    </div>
 </body>
 </html>

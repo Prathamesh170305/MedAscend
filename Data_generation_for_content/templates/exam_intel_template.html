@@ -2,278 +2,1489 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{{ data.topic_name }} - Exam Intelligence</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ data.header.subtopic_name if data.header else 'Exam Intelligence' }} - MedAscend</title>
     <style>
-        /* --- EMBED LOCAL VARIABLE FONT --- */
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: normal;
-            font-style: normal;
-        }
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: bold;
-            font-style: normal;
-        }
-
-        /* --- PAGE SETTINGS --- */
         @page {
             size: A4;
-            margin: 1cm;
-            @bottom-center {
-                content: "Page " counter(page);
-                font-family: 'Handwriting', cursive;
-                font-size: 12pt;
-                color: #888;
-            }
-        }
-
-        /* --- GLOBAL STYLES --- */
-        body {
-            font-family: 'Handwriting', cursive, sans-serif;
-            font-size: 15pt; /* Compact but legible for cheat sheet */
-            line-height: 1.2;
-            color: #222;
-        }
-
-        /* --- HEADER --- */
-        .header {
-            border: 3px solid #2c3e50;
-            background-color: #fdfefe;
-            padding: 10px;
-            text-align: center;
-            margin-bottom: 20px;
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; /* Sketchy box */
-        }
-        h1 {
-            margin: 0;
-            font-size: 28pt;
-            text-transform: uppercase;
-            color: #c0392b; /* Urgent red marker */
-            letter-spacing: 1px;
-        }
-        .sub-head {
-            font-size: 14pt;
-            color: #f39c12;
-            margin-top: 5px;
-            font-weight: bold;
-            text-transform: uppercase;
-        }
-
-        /* --- INTEL BOXES --- */
-        .intel-box {
-            border: 2px solid #2c3e50;
-            margin-bottom: 15px;
-            page-break-inside: avoid;
-            background-color: #fff;
-            border-radius: 5px;
-        }
-        .intel-title {
-            background-color: #2c3e50;
-            color: #fff;
-            padding: 5px 10px;
-            font-weight: bold;
-            text-transform: uppercase;
-            font-size: 16pt;
-            border-bottom: 2px solid #2c3e50;
-        }
-        .intel-content {
-            padding: 10px;
-        }
-
-        /* --- YIELD ANALYSIS --- */
-        .yield-badge {
-            display: inline-block;
-            padding: 2px 8px;
-            background: #e74c3c;
-            color: white;
-            font-weight: bold;
-            border-radius: 10px;
-            font-size: 14pt;
-            transform: rotate(-2deg); /* Sticker look */
+            margin: 1.2cm;
         }
         
-        /* --- PYQs --- */
-        .pyq-item {
-            border-bottom: 1px dashed #7f8c8d;
-            padding-bottom: 8px;
-            margin-bottom: 8px;
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
-        .pyq-meta {
-            font-size: 12pt;
-            color: #d35400;
-            font-weight: bold;
-            margin-bottom: 2px;
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 10pt;
+            line-height: 1.4;
+            color: #1a1a2e;
+            background: #fff;
         }
-        .pyq-question {
-            font-weight: bold;
-            margin-bottom: 3px;
-            color: #2c3e50;
-        }
-        .pyq-answer {
-            color: #27ae60; /* Green marker */
-            font-weight: bold;
-            font-size: 16pt;
-        }
-        .pyq-trap {
-            background: #fdedec;
-            border-left: 4px solid #c0392b;
-            padding: 5px;
-            font-size: 13pt;
-            margin-top: 5px;
-            font-style: italic;
-        }
-
-        /* --- TABLES (Hand-drawn look) --- */
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14pt;
-        }
-        th {
-            background: #95a5a6;
+        
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
             color: white;
-            padding: 5px;
-            text-align: left;
-            border: 1px solid #2c3e50;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 6px;
         }
-        td {
-            border: 1px solid #bdc3c7;
-            padding: 5px;
+        
+        .header h1 {
+            font-size: 18pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 3px;
         }
-        .keyword-row:nth-child(even) { background: #f2f3f4; }
-
-        /* --- NUMBER HOTLIST --- */
-        .hotlist-item {
+        
+        .header .parent-topic {
+            font-size: 10pt;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+        
+        .header .tagline {
+            font-size: 11pt;
+            font-style: italic;
+            color: #fbbf24;
+        }
+        
+        .header .meta {
+            display: flex;
+            gap: 15px;
+            margin-top: 8px;
+            font-size: 9pt;
+        }
+        
+        .header .meta span {
+            background: rgba(255,255,255,0.2);
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+        
+        /* Intel Section */
+        .intel-section {
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+        
+        .intel-header {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px 6px 0 0;
             display: flex;
             justify-content: space-between;
-            border-bottom: 1px dotted #333;
-            padding: 4px 0;
+            align-items: center;
         }
-        .hotlist-val {
-            font-weight: bold;
-            color: #d35400; /* Orange highlighter */
-            font-size: 16pt;
+        
+        .intel-header .title {
+            font-size: 11pt;
+            font-weight: 700;
         }
-
-        /* --- VIGNETTES --- */
-        .vignette-box {
-            background: #eafaf1; /* Light green paper */
-            border: 2px solid #27ae60;
-            padding: 10px;
-            margin-bottom: 10px;
+        
+        .intel-header .intel-num {
+            background: #7c3aed;
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 9pt;
+        }
+        
+        .intel-content {
+            border: 1px solid #e2e8f0;
+            border-top: none;
+            padding: 12px 15px;
+            border-radius: 0 0 6px 6px;
+            background: #fff;
+        }
+        
+        .yield-star {
+            color: #f59e0b;
+            font-size: 9pt;
+        }
+        
+        /* INTEL 1: Yield Analysis */
+        .overall-yield {
+            background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .overall-yield .rating {
             font-size: 14pt;
-            border-radius: 0px 15px 0px 15px; /* Folded corner look */
+            font-weight: 700;
         }
-        .vignette-step {
-            margin-left: 10px;
-            border-left: 3px solid #27ae60;
-            padding-left: 8px;
+        
+        .overall-yield .expected {
+            font-size: 10pt;
+            opacity: 0.9;
+        }
+        
+        .concept-yield {
+            display: flex;
+            gap: 8px;
+            padding: 8px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            align-items: center;
+        }
+        
+        .concept-yield:last-child {
+            border-bottom: none;
+        }
+        
+        .concept-yield .icon {
+            font-size: 12pt;
+        }
+        
+        .concept-yield .concept {
+            flex: 1;
+            font-weight: 500;
+        }
+        
+        .concept-yield .percentage {
+            font-weight: 700;
+            color: #7c3aed;
+        }
+        
+        .concept-yield .priority {
+            font-size: 8pt;
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+        
+        .concept-yield .priority.must-master {
+            background: #fef2f2;
+            color: #dc2626;
+        }
+        
+        .concept-yield .priority.high {
+            background: #fef3c7;
+            color: #d97706;
+        }
+        
+        .concept-yield .priority.basic {
+            background: #f1f5f9;
+            color: #64748b;
+        }
+        
+        /* INTEL 2: Question Type */
+        .qtype-item {
+            background: #f8fafc;
+            border-radius: 6px;
+            padding: 10px 12px;
+            margin-bottom: 8px;
+        }
+        
+        .qtype-item .top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        
+        .qtype-item .type-name {
+            font-weight: 700;
+            color: #1e293b;
+        }
+        
+        .qtype-item .frequency {
+            background: #7c3aed;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 9pt;
+            font-weight: 700;
+        }
+        
+        .qtype-item .example {
+            font-size: 9pt;
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+        
+        .qtype-item .strategy {
+            font-size: 9pt;
+            color: #059669;
+        }
+        
+        /* INTEL 3: PYQ Cards */
+        .pyq-card {
+            background: #f8fafc;
+            border-left: 4px solid #7c3aed;
+            padding: 12px 15px;
+            margin-bottom: 12px;
+            border-radius: 0 6px 6px 0;
+        }
+        
+        .pyq-card .pyq-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .pyq-card .pyq-num {
+            font-weight: 700;
+            color: #7c3aed;
+        }
+        
+        .pyq-card .exam-tag {
+            background: #ddd6fe;
+            color: #5b21b6;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 8pt;
+            font-weight: 600;
+        }
+        
+        .pyq-card .question {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-size: 10pt;
+        }
+        
+        .pyq-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+        
+        .pyq-option {
+            background: white;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .pyq-option.correct {
+            background: #dcfce7;
+            border-color: #22c55e;
+            color: #166534;
+            font-weight: 600;
+        }
+        
+        .pyq-option.trap {
+            background: #fef2f2;
+            border-color: #fca5a5;
+            color: #dc2626;
+        }
+        
+        .pyq-option .letter {
+            font-weight: 700;
+            margin-right: 5px;
+        }
+        
+        .pyq-explanation {
+            background: #f0fdf4;
+            padding: 8px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+            color: #166534;
+            margin-bottom: 8px;
+        }
+        
+        .pyq-trap-info {
+            background: #fef2f2;
+            padding: 8px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+        }
+        
+        .pyq-trap-info .trap-label {
+            color: #dc2626;
+            font-weight: 600;
+        }
+        
+        .pyq-trap-info .avoid {
+            color: #059669;
             margin-top: 4px;
-            color: #2c3e50;
+        }
+        
+        /* INTEL 4: Keyword Triggers */
+        .keyword-category {
+            margin-bottom: 15px;
+        }
+        
+        .keyword-category .cat-title {
+            background: #f1f5f9;
+            padding: 6px 12px;
+            border-left: 4px solid #7c3aed;
+            font-weight: 600;
+            color: #475569;
+            font-size: 10pt;
+            margin-bottom: 8px;
+        }
+        
+        .keyword-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9pt;
+        }
+        
+        .keyword-table th {
+            background: #334155;
+            color: white;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        
+        .keyword-table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .keyword-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+        
+        .keyword-table .keyword {
+            font-weight: 600;
+            color: #7c3aed;
+        }
+        
+        .keyword-table .answer {
+            color: #059669;
+            font-weight: 500;
+        }
+        
+        /* INTEL 5: Trap Database */
+        .trap-card {
+            background: #fef2f2;
+            border: 1px solid #fca5a5;
+            border-radius: 6px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+        }
+        
+        .trap-card .trap-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .trap-card .trap-name {
+            font-weight: 700;
+            color: #dc2626;
+        }
+        
+        .trap-card .fall-rate {
+            background: #dc2626;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 8pt;
+        }
+        
+        .trap-card .how-asked {
+            font-size: 9pt;
+            color: #9a3412;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        
+        .trap-wrong {
+            background: white;
+            padding: 8px 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        
+        .trap-wrong .label {
+            color: #dc2626;
+            font-weight: 600;
+            font-size: 9pt;
+        }
+        
+        .trap-wrong .answer {
+            font-weight: 700;
+            color: #1e293b;
+        }
+        
+        .trap-wrong .why {
+            font-size: 9pt;
+            color: #64748b;
+            margin-top: 4px;
+        }
+        
+        .trap-truth {
+            background: #dcfce7;
+            padding: 8px 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        
+        .trap-truth .label {
+            color: #16a34a;
+            font-weight: 600;
+            font-size: 9pt;
+        }
+        
+        .trap-truth .answer {
+            font-weight: 700;
+            color: #166534;
+        }
+        
+        .trap-truth .why {
+            font-size: 9pt;
+            color: #166534;
+            margin-top: 4px;
+        }
+        
+        .defense-phrase {
+            background: #fef3c7;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+            color: #92400e;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        /* INTEL 6: High-Yield Facts */
+        .fact-item {
+            display: flex;
+            gap: 10px;
+            padding: 8px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            align-items: flex-start;
+        }
+        
+        .fact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .fact-item .rank {
+            background: #7c3aed;
+            color: white;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 9pt;
+            font-weight: 700;
+        }
+        
+        .fact-item .fact {
+            flex: 1;
+            font-size: 10pt;
+        }
+        
+        .fact-item .priority {
+            font-size: 10pt;
+        }
+        
+        /* INTEL 7: Superlative Lists */
+        .superlative-category {
+            margin-bottom: 12px;
+        }
+        
+        .superlative-category .cat-title {
+            background: #ddd6fe;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #5b21b6;
+            font-size: 10pt;
+            margin-bottom: 8px;
+        }
+        
+        .superlative-item {
+            display: flex;
+            gap: 10px;
+            padding: 6px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 9pt;
+        }
+        
+        .superlative-item:last-child {
+            border-bottom: none;
+        }
+        
+        .superlative-item .question {
+            flex: 1;
+            color: #475569;
+        }
+        
+        .superlative-item .answer {
+            font-weight: 700;
+            color: #7c3aed;
+        }
+        
+        /* INTEL 8: Number Hotlist */
+        .number-category {
+            margin-bottom: 15px;
+        }
+        
+        .number-category .cat-title {
+            background: #dbeafe;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #1d4ed8;
+            font-size: 10pt;
+            margin-bottom: 8px;
+        }
+        
+        .number-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+        
+        .number-box {
+            background: #f0f9ff;
+            border: 1px solid #0ea5e9;
+            border-radius: 6px;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        .number-box .value {
+            font-size: 14pt;
+            font-weight: 700;
+            color: #0369a1;
+        }
+        
+        .number-box .what {
+            font-size: 9pt;
+            color: #64748b;
+        }
+        
+        .number-box .memory-code {
+            font-size: 8pt;
+            color: #059669;
+            font-style: italic;
+            margin-top: 4px;
+        }
+        
+        /* INTEL 9: Clinical Vignette Patterns */
+        .pattern-card {
+            background: #fff7ed;
+            border: 1px solid #f97316;
+            border-radius: 6px;
+            padding: 12px 15px;
+            margin-bottom: 12px;
+        }
+        
+        .pattern-card .pattern-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .pattern-card .pattern-name {
+            font-weight: 700;
+            color: #c2410c;
+            font-size: 11pt;
+        }
+        
+        .pattern-card .pattern-num {
+            background: #f97316;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 9pt;
+        }
+        
+        .pattern-card .structure {
+            font-size: 9pt;
+            color: #9a3412;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .keywords-box {
+            background: white;
+            padding: 8px 10px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        
+        .keywords-box .label {
+            font-weight: 600;
+            color: #c2410c;
+            font-size: 9pt;
+            margin-bottom: 6px;
+        }
+        
+        .keyword-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        
+        .keyword-chip {
+            background: #fed7aa;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 9pt;
+            color: #9a3412;
+        }
+        
+        .solving-algorithm {
+            background: #ecfdf5;
+            padding: 10px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        
+        .solving-algorithm .label {
+            font-weight: 600;
+            color: #059669;
+            font-size: 9pt;
+            margin-bottom: 6px;
+        }
+        
+        .solving-step {
+            display: flex;
+            gap: 8px;
+            padding: 4px 0;
+            font-size: 9pt;
+        }
+        
+        .solving-step .step-num {
+            background: #059669;
+            color: white;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 8pt;
+            font-weight: 700;
+        }
+        
+        .worked-example {
+            background: white;
+            border: 1px dashed #f97316;
+            padding: 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        
+        .worked-example .example-header {
+            font-weight: 600;
+            color: #c2410c;
+            font-size: 9pt;
+            margin-bottom: 6px;
+        }
+        
+        .worked-example .vignette {
+            font-size: 9pt;
+            color: #78350f;
+            font-style: italic;
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+        
+        .worked-example .answer {
+            background: #dcfce7;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+            color: #166534;
+            font-weight: 600;
+        }
+        
+        .quick-formula {
+            background: #fef3c7;
+            padding: 8px 12px;
+            border-radius: 4px;
+            text-align: center;
+            font-weight: 700;
+            color: #92400e;
+            font-size: 10pt;
+        }
+        
+        /* INTEL 10-14: Topic-Specific */
+        .timeline-row {
+            display: flex;
+            gap: 10px;
+            padding: 8px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 9pt;
+            align-items: center;
+        }
+        
+        .timeline-row:last-child {
+            border-bottom: none;
+        }
+        
+        .timeline-row .change {
+            flex: 1;
+            font-weight: 500;
+        }
+        
+        .timeline-row .onset {
+            color: #059669;
+            font-weight: 600;
+            min-width: 80px;
+        }
+        
+        .timeline-row .completion {
+            color: #dc2626;
+            font-weight: 600;
+            min-width: 80px;
+        }
+        
+        .poison-profile {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+        
+        .profile-item {
+            background: #f8fafc;
+            padding: 8px 10px;
+            border-radius: 4px;
+        }
+        
+        .profile-item .label {
+            font-size: 8pt;
+            color: #64748b;
+            text-transform: uppercase;
+        }
+        
+        .profile-item .value {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 10pt;
+        }
+        
+        .legal-section {
+            background: #f8fafc;
+            padding: 10px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        
+        .legal-section .offense {
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+        
+        .legal-section .sections {
+            display: flex;
+            gap: 15px;
+            font-size: 9pt;
+        }
+        
+        .legal-section .ipc {
+            color: #dc2626;
+        }
+        
+        .legal-section .bns {
+            color: #059669;
+        }
+        
+        /* INTEL 15: Last Minute */
+        .last-minute-section {
+            margin-bottom: 12px;
+        }
+        
+        .last-minute-section .section-title {
+            font-weight: 600;
+            color: #7c3aed;
+            font-size: 10pt;
+            margin-bottom: 6px;
+            border-bottom: 1px solid #ddd6fe;
+            padding-bottom: 4px;
+        }
+        
+        .lm-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+        }
+        
+        .lm-item {
+            background: #f8fafc;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 9pt;
+        }
+        
+        .lm-item .key {
+            color: #64748b;
+        }
+        
+        .lm-item .value {
+            font-weight: 600;
+            color: #7c3aed;
+        }
+        
+        .dont-confuse {
+            background: #fef2f2;
+            padding: 8px 10px;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            font-size: 9pt;
+        }
+        
+        .dont-confuse .concepts {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        
+        .dont-confuse .vs {
+            background: #1e293b;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 8pt;
+        }
+        
+        .dont-confuse .diff {
+            color: #dc2626;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 1px solid #e2e8f0;
+            color: #94a3b8;
+            font-size: 8pt;
+        }
+        
+        /* Page Break */
+        .page-break {
+            page-break-before: always;
         }
     </style>
 </head>
 <body>
-
+    <!-- Header -->
+    {% if data.header %}
     <div class="header">
-        <h1>📊 {{ data.topic_name }}</h1>
-        <div class="sub-head">Exam Intelligence v8.0 | Unfair Advantage</div>
-    </div>
-
-    <div class="intel-box">
-        <div class="intel-title">📊 INTEL 1: Topic Yield Analysis</div>
-        <div class="intel-content">
-            <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size: 14pt;">
-                <span>Rating: <span class="yield-badge">{{ data.yield_analysis.rating }}</span></span>
-                <span>Expected Qs: <strong>{{ data.yield_analysis.expected_qs }}</strong></span>
-                <span>Trend: <strong>{{ data.yield_analysis.trend }}</strong></span>
-            </div>
-            <table>
-                <tr>
-                    <th style="width: 50%;">Subtopic</th>
-                    <th>Yield %</th>
-                    <th>Priority</th>
-                </tr>
-                {% for sub in data.yield_analysis.subtopics %}
-                <tr>
-                    <td>{{ sub.name }}</td>
-                    <td>{{ sub.percent }}</td>
-                    <td>{{ sub.priority }}</td>
-                </tr>
-                {% endfor %}
-            </table>
+        <h1>📊 {{ data.header.subtopic_name or 'EXAM INTELLIGENCE' }}</h1>
+        {% if data.header.parent_topic %}<div class="parent-topic">{{ data.header.parent_topic }}</div>{% endif %}
+        <div class="tagline">{{ data.header.tagline or 'Unfair Exam Advantage' }}</div>
+        <div class="meta">
+            <span>📚 {{ data.header.mode or 'EXAM INTELLIGENCE v8.0' }}</span>
+            <span>⏱️ {{ data.header.duration or '15-20 min read' }}</span>
         </div>
     </div>
-
-    <div class="intel-box">
-        <div class="intel-title">🔄 INTEL 3: Verified Repeat PYQs</div>
+    {% endif %}
+    
+    <!-- INTEL 1: Subtopic Yield Analysis -->
+    {% if data.intel_1_subtopic_yield_analysis %}
+    {% set intel1 = data.intel_1_subtopic_yield_analysis %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">📈 SUBTOPIC YIELD ANALYSIS</span>
+            <span class="intel-num">INTEL 1</span>
+        </div>
         <div class="intel-content">
-            {% for pyq in data.pyqs %}
-            <div class="pyq-item">
-                <div class="pyq-meta">📅 {{ pyq.exam }}</div>
-                <div class="pyq-question">Q: {{ pyq.question }}</div>
-                <div style="margin-left: 15px; font-size: 13pt; color: #555;">
-                    <div>A) {{ pyq.options.A }}</div>
-                    <div>B) {{ pyq.options.B }}</div>
-                    <div>C) {{ pyq.options.C }}</div>
-                    <div>D) {{ pyq.options.D }}</div>
+            {% if intel1.overall_yield %}
+            <div class="overall-yield">
+                <div>
+                    <div class="rating">{{ intel1.overall_yield.rating }} YIELD</div>
+                    <div class="expected">{{ intel1.overall_yield.rating_description }}</div>
                 </div>
-                <div style="margin-top:5px;">✅ Ans: <span class="pyq-answer">{{ pyq.correct_option }}</span></div>
-                {% if pyq.trap_alert %}
-                <div class="pyq-trap">⚠️ TRAP: {{ pyq.trap_alert }}</div>
+                {% if intel1.overall_yield.trend %}
+                <div style="text-align: right;">
+                    <div style="font-size: 9pt;">Trend: {{ intel1.overall_yield.trend }}</div>
+                </div>
+                {% endif %}
+            </div>
+            {% endif %}
+            
+            {% if intel1.concept_yield_distribution %}
+            {% for concept in intel1.concept_yield_distribution %}
+            <div class="concept-yield">
+                <span class="icon">{{ concept.priority_icon or '🔵' }}</span>
+                <span class="concept">{{ concept.concept }}</span>
+                <span class="percentage">{{ concept.yield_percentage }}%</span>
+                <span class="priority {% if concept.priority == 'Must Master' %}must-master{% elif concept.priority == 'High Priority' %}high{% else %}basic{% endif %}">{{ concept.priority }}</span>
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            {% if intel1.strategy_note %}
+            <div style="margin-top: 10px; background: #fef3c7; padding: 8px 12px; border-radius: 4px; font-size: 9pt; color: #92400e;">
+                💡 {{ intel1.strategy_note }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 2: Question Type Distribution -->
+    {% if data.intel_2_question_type_distribution %}
+    {% set intel2 = data.intel_2_question_type_distribution %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">📝 QUESTION TYPE DISTRIBUTION</span>
+            <span class="intel-num">INTEL 2</span>
+        </div>
+        <div class="intel-content">
+            {% for qtype in intel2.question_types %}
+            <div class="qtype-item">
+                <div class="top-row">
+                    <span class="type-name">{{ qtype.type }}</span>
+                    <span class="frequency">{{ qtype.frequency_percentage }}%</span>
+                </div>
+                {% if qtype.example_phrasing %}<div class="example">"{{ qtype.example_phrasing }}"</div>{% endif %}
+                {% if qtype.strategy %}<div class="strategy">💡 {{ qtype.strategy }}</div>{% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 3: PYQ Favorites -->
+    {% if data.intel_3_pyq_favorites %}
+    {% set intel3 = data.intel_3_pyq_favorites %}
+    <div class="intel-section page-break">
+        <div class="intel-header">
+            <span class="title">🎯 PYQ FAVORITES</span>
+            <span class="intel-num">INTEL 3</span>
+        </div>
+        <div class="intel-content">
+            {% for pyq in intel3.pyqs %}
+            <div class="pyq-card">
+                <div class="pyq-header">
+                    <span class="pyq-num">Q{{ pyq.pyq_number }}</span>
+                    <span class="exam-tag">{{ pyq.exam }} {{ pyq.year }}</span>
+                </div>
+                <div class="question">{{ pyq.question }}</div>
+                
+                {% if pyq.options %}
+                <div class="pyq-options">
+                    {% for opt in pyq.options %}
+                    <div class="pyq-option {% if pyq.correct_answer and opt.letter == pyq.correct_answer.letter %}correct{% elif pyq.trap_option and opt.letter == pyq.trap_option.letter %}trap{% endif %}">
+                        <span class="letter">{{ opt.letter }}.</span> {{ opt.text }}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+                {% if pyq.explanation %}
+                <div class="pyq-explanation">
+                    <strong>✅ Answer:</strong> {{ pyq.correct_answer.letter if pyq.correct_answer else '' }} - {{ pyq.explanation }}
+                </div>
+                {% endif %}
+                
+                {% if pyq.why_students_pick_trap %}
+                <div class="pyq-trap-info">
+                    <div class="trap-label">⚠️ Trap: {{ pyq.trap_option.letter if pyq.trap_option else '' }} - {{ pyq.why_students_pick_trap }}</div>
+                    {% if pyq.how_to_avoid_trap %}<div class="avoid">🛡️ Defense: {{ pyq.how_to_avoid_trap }}</div>{% endif %}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+            
+            {% if intel3.pyq_summary %}
+            <div style="background: #f8fafc; padding: 10px; border-radius: 6px; margin-top: 10px;">
+                <div style="font-weight: 700; color: #475569; margin-bottom: 8px;">📊 PYQ Summary</div>
+                <div style="font-size: 9pt; color: #64748b;">
+                    Total: {{ intel3.pyq_summary.total_documented }} | 
+                    Most Repeated: {{ intel3.pyq_summary.most_repeated_concept }} | 
+                    Common Trap: {{ intel3.pyq_summary.most_common_trap }}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 4: Keyword Triggers -->
+    {% if data.intel_4_keyword_triggers %}
+    {% set intel4 = data.intel_4_keyword_triggers %}
+    <div class="intel-section page-break">
+        <div class="intel-header">
+            <span class="title">🔑 KEYWORD TRIGGERS</span>
+            <span class="intel-num">INTEL 4</span>
+        </div>
+        <div class="intel-content">
+            {% if intel4.categories %}
+            {% for cat_key, cat in intel4.categories.items() %}
+            {% if cat.triggers %}
+            <div class="keyword-category">
+                <div class="cat-title">{{ cat.category_name }}</div>
+                <table class="keyword-table">
+                    <thead>
+                        <tr>
+                            <th>When You See...</th>
+                            <th>Think...</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for trigger in cat.triggers %}
+                        <tr>
+                            <td class="keyword">"{{ trigger.keyword }}"</td>
+                            <td class="answer">{{ trigger.answer }} {% if trigger.yield_rating %}<span class="yield-star">{% for i in range(trigger.yield_rating) %}⭐{% endfor %}</span>{% endif %}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+            {% endfor %}
+            {% endif %}
+            
+            {% if intel4.summary %}
+            <div style="text-align: center; margin-top: 10px; color: #64748b; font-size: 9pt;">
+                Total Keywords: {{ intel4.summary.total_keywords }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 5: Trap Database -->
+    {% if data.intel_5_trap_database %}
+    {% set intel5 = data.intel_5_trap_database %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">⚠️ TRAP DATABASE</span>
+            <span class="intel-num">INTEL 5</span>
+        </div>
+        <div class="intel-content">
+            {% for trap in intel5.traps %}
+            <div class="trap-card">
+                <div class="trap-header">
+                    <span class="trap-name">Trap {{ trap.trap_number }}: {{ trap.trap_name }}</span>
+                    {% if trap.the_trap.estimated_fall_percentage %}
+                    <span class="fall-rate">{{ trap.the_trap.estimated_fall_percentage }}% fall for this</span>
+                    {% endif %}
+                </div>
+                
+                {% if trap.how_asked %}<div class="how-asked">"{{ trap.how_asked }}"</div>{% endif %}
+                
+                <div class="trap-wrong">
+                    <div class="label">❌ WRONG ANSWER:</div>
+                    <div class="answer">{{ trap.the_trap.wrong_answer }}</div>
+                    {% if trap.the_trap.why_picked %}<div class="why">Why picked: {{ trap.the_trap.why_picked }}</div>{% endif %}
+                </div>
+                
+                <div class="trap-truth">
+                    <div class="label">✅ CORRECT ANSWER:</div>
+                    <div class="answer">{{ trap.the_truth.correct_answer }}</div>
+                    {% if trap.the_truth.key_distinguishing_fact %}<div class="why">Key fact: {{ trap.the_truth.key_distinguishing_fact }}</div>{% endif %}
+                </div>
+                
+                {% if trap.defense_phrase %}
+                <div class="defense-phrase">🛡️ "{{ trap.defense_phrase }}"</div>
                 {% endif %}
             </div>
             {% endfor %}
         </div>
     </div>
-
-    <div class="intel-box">
-        <div class="intel-title">🎯 INTEL 4: Keyword Triggers</div>
+    {% endif %}
+    
+    <!-- INTEL 6: High-Yield Facts -->
+    {% if data.intel_6_high_yield_facts %}
+    {% set intel6 = data.intel_6_high_yield_facts %}
+    <div class="intel-section page-break">
+        <div class="intel-header">
+            <span class="title">💎 80/20 HIGH-YIELD FACTS</span>
+            <span class="intel-num">INTEL 6</span>
+        </div>
         <div class="intel-content">
-            <table>
-                <tr>
-                    <th style="width: 40%;">👁️ See Keyword</th>
-                    <th>✅ Answer Is</th>
-                </tr>
-                {% for kw in data.keywords %}
-                <tr class="keyword-row">
-                    <td>{{ kw.trigger }}</td>
-                    <td><strong>{{ kw.target }}</strong></td>
-                </tr>
+            {% if intel6.guarantee_note %}
+            <div style="background: #dcfce7; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 9pt; color: #166534; font-weight: 600;">
+                ✅ {{ intel6.guarantee_note }}
+            </div>
+            {% endif %}
+            
+            {% for fact in intel6.facts %}
+            <div class="fact-item">
+                <span class="rank">{{ fact.rank }}</span>
+                <span class="fact">{{ fact.fact }}</span>
+                <span class="priority">{{ fact.priority }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 7: Superlative Lists -->
+    {% if data.intel_7_superlative_lists %}
+    {% set intel7 = data.intel_7_superlative_lists %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">🏆 SUPERLATIVE LISTS</span>
+            <span class="intel-num">INTEL 7</span>
+        </div>
+        <div class="intel-content">
+            {% if intel7.categories %}
+            {% for cat_key, cat in intel7.categories.items() %}
+            {% if cat.items %}
+            <div class="superlative-category">
+                <div class="cat-title">{{ cat.category_name }}</div>
+                {% for item in cat.items %}
+                <div class="superlative-item">
+                    <span class="question">{{ item.question or item.statement or item.finding }}</span>
+                    <span class="answer">{{ item.answer or item.fact or item.diagnostic_of }}</span>
+                    {% if item.yield_rating %}<span class="yield-star">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>{% endif %}
+                </div>
                 {% endfor %}
-            </table>
+            </div>
+            {% endif %}
+            {% endfor %}
+            {% endif %}
         </div>
     </div>
-
-    <div class="intel-box">
-        <div class="intel-title">🔢 INTEL 8: Number Hotlist (Indian Data)</div>
+    {% endif %}
+    
+    <!-- INTEL 8: Number Hotlist -->
+    {% if data.intel_8_number_hotlist %}
+    {% set intel8 = data.intel_8_number_hotlist %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">🔢 NUMBER HOTLIST</span>
+            <span class="intel-num">INTEL 8</span>
+        </div>
         <div class="intel-content">
-            {% for num in data.numbers %}
-            <div class="hotlist-item">
-                <span>{{ num.label }}</span>
-                <span class="hotlist-val">{{ num.value }}</span>
+            {% if intel8.categories %}
+            {% for cat_key, cat in intel8.categories.items() %}
+            {% if cat.items %}
+            <div class="number-category">
+                <div class="cat-title">{{ cat.category_name }}</div>
+                <div class="number-grid">
+                    {% for item in cat.items %}
+                    <div class="number-box">
+                        <div class="value">{{ item.time or item.value or item.percentage or item.age or item.temperature or item.dose or item.ipc_section }}</div>
+                        <div class="what">{{ item.what or item.offense_concept }}</div>
+                        {% if item.memory_code %}<div class="memory-code">💡 {{ item.memory_code }}</div>{% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 9: Clinical Vignette Patterns -->
+    {% if data.intel_9_clinical_vignette_patterns %}
+    {% set intel9 = data.intel_9_clinical_vignette_patterns %}
+    <div class="intel-section page-break">
+        <div class="intel-header">
+            <span class="title">🏥 CLINICAL VIGNETTE PATTERNS</span>
+            <span class="intel-num">INTEL 9</span>
+        </div>
+        <div class="intel-content">
+            {% for pattern in intel9.patterns %}
+            <div class="pattern-card">
+                <div class="pattern-header">
+                    <span class="pattern-name">{{ pattern.pattern_name }}</span>
+                    <span class="pattern-num">Pattern {{ pattern.pattern_number }}</span>
+                </div>
+                
+                {% if pattern.typical_question_structure %}
+                <div class="structure">"{{ pattern.typical_question_structure }}"</div>
+                {% endif %}
+                
+                {% if pattern.keywords_to_spot %}
+                <div class="keywords-box">
+                    <div class="label">🔍 Keywords to Spot:</div>
+                    <div class="keyword-chips">
+                        {% for kw in pattern.keywords_to_spot.keywords %}
+                        <span class="keyword-chip">{{ kw.keyword }} → {{ kw.points_to }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endif %}
+                
+                {% if pattern.solving_algorithm %}
+                <div class="solving-algorithm">
+                    <div class="label">⚙️ Solving Algorithm:</div>
+                    <div class="solving-step"><span class="step-num">1</span> {{ pattern.solving_algorithm.step_1 }}</div>
+                    <div class="solving-step"><span class="step-num">2</span> {{ pattern.solving_algorithm.step_2 }}</div>
+                    <div class="solving-step"><span class="step-num">3</span> {{ pattern.solving_algorithm.step_3 }}</div>
+                    <div class="solving-step"><span class="step-num">4</span> {{ pattern.solving_algorithm.step_4 }}</div>
+                </div>
+                {% endif %}
+                
+                {% if pattern.worked_examples %}
+                {% for ex in pattern.worked_examples %}
+                <div class="worked-example">
+                    <div class="example-header">Example {{ ex.example_number }}:</div>
+                    <div class="vignette">"{{ ex.vignette }}"</div>
+                    <div class="answer">→ {{ ex.answer }}</div>
+                </div>
+                {% endfor %}
+                {% endif %}
+                
+                {% if pattern.quick_solve_formula %}
+                <div class="quick-formula">🎯 {{ pattern.quick_solve_formula }}</div>
+                {% endif %}
             </div>
             {% endfor %}
         </div>
     </div>
-
-    <div class="intel-box">
-        <div class="intel-title">🏥 INTEL 9: Clinical Vignette Patterns</div>
+    {% endif %}
+    
+    <!-- INTEL 10: Postmortem Timeline (Conditional) -->
+    {% if data.intel_10_postmortem_timeline and data.intel_10_postmortem_timeline.timeline %}
+    {% set intel10 = data.intel_10_postmortem_timeline %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">⏱️ POSTMORTEM TIMELINE</span>
+            <span class="intel-num">INTEL 10</span>
+        </div>
         <div class="intel-content">
-            {% for pat in data.vignettes %}
-            <div class="vignette-box">
-                <strong style="color: #27ae60; font-size: 16pt;">{{ pat.name }}</strong>
-                <div style="font-style:italic; margin:4px 0; color: #555;">"{{ pat.typical_text }}"</div>
-                <div class="vignette-step">1. Spot: <strong>{{ pat.keywords }}</strong></div>
-                <div class="vignette-step">2. Diagnose: <strong>{{ pat.diagnosis }}</strong></div>
-                <div class="vignette-step">3. Confirm: {{ pat.confirmation }}</div>
+            <div style="background: #fef3c7; padding: 6px 10px; border-radius: 4px; margin-bottom: 10px; font-size: 9pt; color: #92400e;">
+                ⚠️ {{ intel10.note or 'ALL timings for Indian/Tropical climate' }}
+            </div>
+            {% for item in intel10.timeline %}
+            <div class="timeline-row">
+                <span class="change">{{ item.change }}</span>
+                <span class="onset">Onset: {{ item.onset }}</span>
+                <span class="completion">End: {{ item.completion_resolution }}</span>
+                {% if item.yield_rating %}<span class="yield-star">{% for i in range(item.yield_rating) %}⭐{% endfor %}</span>{% endif %}
             </div>
             {% endfor %}
         </div>
     </div>
-
+    {% endif %}
+    
+    <!-- INTEL 11: Poison Profile (Conditional) -->
+    {% if data.intel_11_poison_profile and data.intel_11_poison_profile.profile %}
+    {% set intel11 = data.intel_11_poison_profile %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">☠️ POISON PROFILE</span>
+            <span class="intel-num">INTEL 11</span>
+        </div>
+        <div class="intel-content">
+            <div class="poison-profile">
+                <div class="profile-item">
+                    <div class="label">Poison</div>
+                    <div class="value">{{ intel11.profile.poison_name }}</div>
+                </div>
+                <div class="profile-item">
+                    <div class="label">Fatal Dose</div>
+                    <div class="value">{{ intel11.profile.fatal_dose }}</div>
+                </div>
+                <div class="profile-item">
+                    <div class="label">Fatal Period</div>
+                    <div class="value">{{ intel11.profile.fatal_period }}</div>
+                </div>
+                <div class="profile-item">
+                    <div class="label">Antidote</div>
+                    <div class="value">{{ intel11.profile.specific_antidote }}</div>
+                </div>
+                <div class="profile-item">
+                    <div class="label">Pathognomonic</div>
+                    <div class="value">{{ intel11.profile.pathognomonic_finding }}</div>
+                </div>
+                <div class="profile-item">
+                    <div class="label">Confirmatory Test</div>
+                    <div class="value">{{ intel11.profile.confirmatory_test }}</div>
+                </div>
+            </div>
+            {% if intel11.profile.mechanism %}
+            <div style="margin-top: 10px; background: #f8fafc; padding: 8px 10px; border-radius: 4px; font-size: 9pt;">
+                <strong>Mechanism:</strong> {{ intel11.profile.mechanism }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 12: Legal Framework (Conditional) -->
+    {% if data.intel_12_legal_framework and data.intel_12_legal_framework.sections %}
+    {% set intel12 = data.intel_12_legal_framework %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">⚖️ LEGAL FRAMEWORK</span>
+            <span class="intel-num">INTEL 12</span>
+        </div>
+        <div class="intel-content">
+            {% for section in intel12.sections %}
+            <div class="legal-section">
+                <div class="offense">{{ section.offense_concept }}</div>
+                <div class="sections">
+                    <span class="ipc">IPC: {{ section.ipc_section }}</span>
+                    <span class="bns">BNS: {{ section.bns_section }}</span>
+                </div>
+                {% if section.key_elements %}
+                <div style="margin-top: 6px; font-size: 9pt; color: #64748b;">
+                    Key: {{ section.key_elements | join(' | ') }}
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 13: Injury Differentiation (Conditional) -->
+    {% if data.intel_13_injury_differentiation and data.intel_13_injury_differentiation.differentiating_features %}
+    {% set intel13 = data.intel_13_injury_differentiation %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">🔬 INJURY DIFFERENTIATION</span>
+            <span class="intel-num">INTEL 13</span>
+        </div>
+        <div class="intel-content">
+            {% for diff in intel13.differentiating_features %}
+            <div style="margin-bottom: 12px; padding: 10px; background: #f8fafc; border-radius: 4px;">
+                <div style="font-weight: 700; color: #475569; margin-bottom: 8px;">{{ diff.feature }}</div>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; font-size: 9pt;">
+                    <div style="background: #fef2f2; padding: 6px 8px; border-radius: 4px;">
+                        <span style="font-weight: 600; color: #dc2626;">{{ diff.type_a.name }}:</span> {{ diff.type_a.characteristic }}
+                    </div>
+                    <div style="background: #dcfce7; padding: 6px 8px; border-radius: 4px;">
+                        <span style="font-weight: 600; color: #16a34a;">{{ diff.type_b.name }}:</span> {{ diff.type_b.characteristic }}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 14: Identification Parameters (Conditional) -->
+    {% if data.intel_14_identification_parameters and data.intel_14_identification_parameters.parameters %}
+    {% set intel14 = data.intel_14_identification_parameters %}
+    <div class="intel-section">
+        <div class="intel-header">
+            <span class="title">🔎 IDENTIFICATION PARAMETERS</span>
+            <span class="intel-num">INTEL 14</span>
+        </div>
+        <div class="intel-content">
+            {% for param in intel14.parameters %}
+            <div style="margin-bottom: 10px; padding: 10px; background: #f8fafc; border-radius: 4px;">
+                <div style="font-weight: 700; color: #7c3aed; margin-bottom: 6px;">{{ param.parameter }}</div>
+                <ul style="font-size: 9pt; color: #475569; padding-left: 20px;">
+                    {% for fact in param.key_facts %}
+                    <li>{{ fact }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- INTEL 15: Last-Minute Rapid Recall -->
+    {% if data.intel_15_last_minute_rapid_recall %}
+    {% set intel15 = data.intel_15_last_minute_rapid_recall %}
+    <div class="intel-section page-break">
+        <div class="intel-header">
+            <span class="title">⚡ LAST-MINUTE RAPID RECALL</span>
+            <span class="intel-num">INTEL 15</span>
+        </div>
+        <div class="intel-content">
+            <div style="background: #fef3c7; padding: 10px; border-radius: 6px; margin-bottom: 15px; text-align: center;">
+                <strong style="color: #92400e;">⏰ 30 SECONDS BEFORE EXAM - READ ONLY THIS!</strong>
+            </div>
+            
+            {% if intel15.key_numbers %}
+            <div class="last-minute-section">
+                <div class="section-title">🔢 Key Numbers</div>
+                <div class="lm-grid">
+                    {% for item in intel15.key_numbers %}
+                    <div class="lm-item">
+                        <span class="value">{{ item.number }}</span> = <span class="key">{{ item.represents }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+            
+            {% if intel15.keyword_to_answer %}
+            <div class="last-minute-section">
+                <div class="section-title">🔑 Keyword → Answer</div>
+                <div class="lm-grid">
+                    {% for item in intel15.keyword_to_answer %}
+                    <div class="lm-item">
+                        <span class="key">"{{ item.keyword }}"</span> → <span class="value">{{ item.answer }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+            
+            {% if intel15.dont_confuse %}
+            <div class="last-minute-section">
+                <div class="section-title">⚠️ Don't Confuse</div>
+                {% for item in intel15.dont_confuse %}
+                <div class="dont-confuse">
+                    <div class="concepts">
+                        <span>{{ item.concept_a }}</span>
+                        <span class="vs">VS</span>
+                        <span>{{ item.concept_b }}</span>
+                    </div>
+                    <div class="diff">🔑 {{ item.key_difference }}</div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            
+            {% if intel15.superlatives %}
+            <div class="last-minute-section">
+                <div class="section-title">🏆 Superlatives</div>
+                <div class="lm-grid">
+                    {% if intel15.superlatives.first %}<div class="lm-item"><span class="key">First:</span> <span class="value">{{ intel15.superlatives.first }}</span></div>{% endif %}
+                    {% if intel15.superlatives.last %}<div class="lm-item"><span class="key">Last:</span> <span class="value">{{ intel15.superlatives.last }}</span></div>{% endif %}
+                    {% if intel15.superlatives.most_common %}<div class="lm-item"><span class="key">Most Common:</span> <span class="value">{{ intel15.superlatives.most_common }}</span></div>{% endif %}
+                    {% if intel15.superlatives.most_reliable %}<div class="lm-item"><span class="key">Most Reliable:</span> <span class="value">{{ intel15.superlatives.most_reliable }}</span></div>{% endif %}
+                    {% if intel15.superlatives.pathognomonic %}<div class="lm-item"><span class="key">Pathognomonic:</span> <span class="value">{{ intel15.superlatives.pathognomonic }}</span></div>{% endif %}
+                </div>
+            </div>
+            {% endif %}
+            
+            {% if intel15.mnemonics %}
+            <div class="last-minute-section">
+                <div class="section-title">🧠 Mnemonics</div>
+                {% for m in intel15.mnemonics %}
+                <div class="lm-item" style="margin-bottom: 6px;">
+                    <span class="value" style="font-weight: 700; letter-spacing: 1px;">{{ m.mnemonic }}</span> = <span class="key">{{ m.remembers }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            
+            {% if intel15.trap_defense %}
+            <div class="last-minute-section">
+                <div class="section-title">🛡️ Trap Defense</div>
+                {% for item in intel15.trap_defense %}
+                <div style="display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px dashed #e2e8f0; font-size: 9pt;">
+                    <span style="color: #dc2626; text-decoration: line-through;">{{ item.wrong_pick }}</span>
+                    <span>→</span>
+                    <span style="color: #059669; font-weight: 600;">{{ item.correct_answer }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- Footer -->
+    <div class="footer">
+        <p>MedAscend Exam Intelligence v8.0 | Unfair Exam Advantage 📊</p>
+        {% if data.header.verification_note %}<p style="font-size: 7pt; margin-top: 3px;">{{ data.header.verification_note }}</p>{% endif %}
+    </div>
 </body>
 </html>

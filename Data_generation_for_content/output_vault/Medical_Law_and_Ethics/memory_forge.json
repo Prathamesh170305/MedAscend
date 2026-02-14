@@ -1,0 +1,1599 @@
+{
+    "header": {
+        "topic_name": "MEDICAL LAW AND ETHICS",
+        "mode": "MEMORY FORGE v7.0",
+        "version": "7.0",
+        "duration_minutes": "15-20",
+        "tagline": "Make Forgetting IMPOSSIBLE"
+    },
+    "session_overview": {
+        "title": "SESSION OVERVIEW",
+        "forges": [
+            {
+                "forge_number": 1,
+                "forge_name": "Definition Drill",
+                "item_count": 12,
+                "item_type": "definitions"
+            },
+            {
+                "forge_number": 2,
+                "forge_name": "Number Mastery",
+                "item_count": 28,
+                "item_type": "numbers"
+            },
+            {
+                "forge_number": 3,
+                "forge_name": "Mnemonic Expansion",
+                "item_count": 42,
+                "item_type": "mnemonics"
+            },
+            {
+                "forge_number": 4,
+                "forge_name": "Table Completion",
+                "item_count": 2,
+                "item_type": "comparisons"
+            },
+            {
+                "forge_number": 5,
+                "forge_name": "Timeline Construction",
+                "item_count": 1,
+                "item_type": "timelines"
+            },
+            {
+                "forge_number": 6,
+                "forge_name": "Trap Detection",
+                "item_count": 20,
+                "item_type": "statements"
+            },
+            {
+                "forge_number": 7,
+                "forge_name": "MLI Recall",
+                "item_count": 0,
+                "item_type": "findings"
+            },
+            {
+                "forge_number": 9,
+                "forge_name": "IPC/Law Section Matching",
+                "item_count": 8,
+                "item_type": "sections"
+            },
+            {
+                "forge_number": 10,
+                "forge_name": "Classification Recall",
+                "item_count": 4,
+                "item_type": "classifications"
+            },
+            {
+                "forge_number": 12,
+                "forge_name": "Clinical Scenarios",
+                "item_count": 8,
+                "item_type": "scenarios"
+            }
+        ],
+        "total_points_available": 125
+    },
+    "forge_1_definitions": {
+        "title": "FORGE 1: DEFINITION DRILL",
+        "instructions": "Cover the answers. Write the definition. Check your recall.",
+        "items": [
+            {
+                "item_number": 1,
+                "term": "MEDICAL ETHICS",
+                "blank": "_____________________",
+                "answer": "A voluntarily self-imposed code of conduct by the medical profession",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 2,
+                "term": "SERIOUS PROFESSIONAL MISCONDUCT",
+                "blank": "_____________________",
+                "answer": "Any conduct of the doctor which might reasonably be regarded as disgraceful or dishonourable",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 3,
+                "term": "DUTY",
+                "blank": "_____________________",
+                "answer": "Obligation to act or refrain from acting such that patient's medical condition is appropriately diagnosed and managed so patient is not exposed to unreasonable risk of injury",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 4,
+                "term": "PROFESSIONAL NEGLIGENCE (MALPRAXIS)",
+                "blank": "_____________________",
+                "answer": "Absence of reasonable care and skill, or wilful negligence of medical practitioner in treatment of patient, causing bodily injury or death",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 5,
+                "term": "DUE CARE",
+                "blank": "_____________________",
+                "answer": "Reasonable care and attention for safety of patient as their mental and physical condition may require; proportionate with known inability of patient to take care of himself",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 6,
+                "term": "BREACH OF STANDARD OF CARE",
+                "blank": "_____________________",
+                "answer": "Unjustifiably deviates from accepted practices OR employs accepted practices but unskilfully",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 7,
+                "term": "PROFESSIONAL SECRECY (CONFIDENTIALITY)",
+                "blank": "_____________________",
+                "answer": "Implied term of contract between doctor and patient; obligation to keep secret all that doctor comes to know concerning patient in course of professional work",
+                "synonyms": [],
+                "yield_rating": 2
+            },
+            {
+                "item_number": 8,
+                "term": "PRIVILEGED COMMUNICATION",
+                "blank": "_____________________",
+                "answer": "Statement made bonafide upon any subject matter by doctor to concerned authority, due to duty to protect interests of community or State",
+                "synonyms": [],
+                "yield_rating": 2
+            },
+            {
+                "item_number": 9,
+                "term": "RES IPSA LOQUITUR",
+                "blank": "_____________________",
+                "answer": "The thing or fact speaks for itself - Patient need not prove negligence; merely state what according to him was act of negligence",
+                "synonyms": [],
+                "yield_rating": 3
+            },
+            {
+                "item_number": 10,
+                "term": "CONTRIBUTORY NEGLIGENCE",
+                "blank": "_____________________",
+                "answer": "Any unreasonable conduct or absence of ordinary care on part of patient or personal attendant, which combined with doctor's negligence, contributed to injury as direct, proximate cause",
+                "synonyms": [],
+                "yield_rating": 2
+            },
+            {
+                "item_number": 11,
+                "term": "INHERENT RISK",
+                "blank": "_____________________",
+                "answer": "Known adverse effects from mere use of drug or proper performance of procedure/operation",
+                "synonyms": [],
+                "yield_rating": 0
+            },
+            {
+                "item_number": 12,
+                "term": "MATERIAL RISK",
+                "blank": "_____________________",
+                "answer": "Particular inherent risk that would be significant factor in person's decision to accept/reject treatment",
+                "synonyms": [],
+                "yield_rating": 2
+            }
+        ],
+        "total_items": 12
+    },
+    "forge_2_numbers": {
+        "title": "FORGE 2: NUMBER MASTERY",
+        "instructions": "Fill in the EXACT number. No rounding!",
+        "categories": [
+            {
+                "category_name": "ACTS & YEARS",
+                "items": [
+                    {
+                        "parameter": "Indian Medical Degrees Act",
+                        "blank": "_____",
+                        "unit": "year",
+                        "answer": "1916",
+                        "yield_rating": 2
+                    },
+                    {
+                        "parameter": "Indian Medical Council Act",
+                        "blank": "_____",
+                        "unit": "year",
+                        "answer": "1956",
+                        "yield_rating": 2
+                    },
+                    {
+                        "parameter": "Geneva Convention Act",
+                        "blank": "_____",
+                        "unit": "year",
+                        "answer": "1960",
+                        "yield_rating": 0
+                    },
+                    {
+                        "parameter": "Declaration of Geneva adopted",
+                        "blank": "_____",
+                        "unit": "month/year",
+                        "answer": "September 1948",
+                        "yield_rating": 1
+                    }
+                ],
+                "category_score": 4
+            },
+            {
+                "category_name": "IMC COMPOSITION",
+                "items": [
+                    {
+                        "parameter": "Members from each State (nominated)",
+                        "blank": "_____",
+                        "unit": "per state",
+                        "answer": "ONE",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members from each University (elected)",
+                        "blank": "_____",
+                        "unit": "per university",
+                        "answer": "ONE",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members from State Medical Register (elected)",
+                        "blank": "_____",
+                        "unit": "per state",
+                        "answer": "ONE",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members elected from State Medical Registers",
+                        "blank": "_____",
+                        "unit": "total",
+                        "answer": "SEVEN",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members nominated by Central Government",
+                        "blank": "_____",
+                        "unit": "total",
+                        "answer": "EIGHT",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Term of office for all members",
+                        "blank": "_____",
+                        "unit": "years",
+                        "answer": "5",
+                        "yield_rating": 3
+                    }
+                ],
+                "category_score": 6
+            },
+            {
+                "category_name": "TIME LIMITS & RECORDS",
+                "items": [
+                    {
+                        "parameter": "Appeal to Central Govt after State Council decision",
+                        "blank": "_____",
+                        "unit": "days",
+                        "answer": "30",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Medical records of indoor patients maintained for",
+                        "blank": "_____",
+                        "unit": "years",
+                        "answer": "3",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Medical records provided when requested within",
+                        "blank": "_____",
+                        "unit": "hours",
+                        "answer": "72",
+                        "yield_rating": 3
+                    }
+                ],
+                "category_score": 3
+            },
+            {
+                "category_name": "WARNING NOTICE",
+                "items": [
+                    {
+                        "parameter": "Total offences in Warning Notice",
+                        "blank": "_____",
+                        "unit": "offences",
+                        "answer": "23",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Most important offences (The A's)",
+                        "blank": "_____",
+                        "unit": "A's",
+                        "answer": "6",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Pledges in Declaration of Geneva",
+                        "blank": "_____",
+                        "unit": "pledges",
+                        "answer": "11",
+                        "yield_rating": 0
+                    }
+                ],
+                "category_score": 3
+            },
+            {
+                "category_name": "PENALTIES & FINES",
+                "items": [
+                    {
+                        "parameter": "Red Cross emblem unauthorised use fine up to",
+                        "blank": "_____",
+                        "unit": "Rs.",
+                        "answer": "500",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "S.304A IPC - Causing death by negligence imprisonment up to",
+                        "blank": "_____",
+                        "unit": "years",
+                        "answer": "2",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "S.202 IPC - Omitting to inform police imprisonment up to",
+                        "blank": "_____",
+                        "unit": "months",
+                        "answer": "6",
+                        "yield_rating": 3
+                    }
+                ],
+                "category_score": 3
+            },
+            {
+                "category_name": "NEGLIGENCE ELEMENTS",
+                "items": [
+                    {
+                        "parameter": "Elements of negligence (D's)",
+                        "blank": "_____",
+                        "unit": "D's",
+                        "answer": "4",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Conditions for res ipsa loquitur (C's)",
+                        "blank": "_____",
+                        "unit": "C's",
+                        "answer": "3",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Conditions for criminal negligence (I FAR)",
+                        "blank": "_____",
+                        "unit": "conditions",
+                        "answer": "4",
+                        "yield_rating": 3
+                    }
+                ],
+                "category_score": 3
+            },
+            {
+                "category_name": "COUNTS & LISTS",
+                "items": [
+                    {
+                        "parameter": "Patient rights total",
+                        "blank": "_____",
+                        "unit": "rights",
+                        "answer": "15",
+                        "yield_rating": 0
+                    },
+                    {
+                        "parameter": "Conditions for consultation",
+                        "blank": "_____",
+                        "unit": "conditions",
+                        "answer": "11",
+                        "yield_rating": 0
+                    },
+                    {
+                        "parameter": "Duties regarding operations",
+                        "blank": "_____",
+                        "unit": "duties",
+                        "answer": "9",
+                        "yield_rating": 0
+                    },
+                    {
+                        "parameter": "Exceptions to professional secrecy",
+                        "blank": "_____",
+                        "unit": "exceptions",
+                        "answer": "9",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Valid reasons to withdraw from case",
+                        "blank": "_____",
+                        "unit": "reasons",
+                        "answer": "7",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "Geneva Conventions total",
+                        "blank": "_____",
+                        "unit": "conventions",
+                        "answer": "4",
+                        "yield_rating": 0
+                    }
+                ],
+                "category_score": 6
+            }
+        ],
+        "number_patterns": [],
+        "total_items": 28
+    },
+    "forge_3_mnemonics": {
+        "title": "FORGE 3: MNEMONIC EXPANSION",
+        "instructions": "Cover the answers. Write what each letter stands for.",
+        "mnemonics": [
+            {
+                "mnemonic": "ONE SEVEN EIGHT",
+                "what_it_remembers": "Composition of Indian Medical Council",
+                "use_when": "Asked about IMC composition",
+                "letters": [
+                    {
+                        "letter": "ONE",
+                        "blank": "_________________________",
+                        "answer": "ONE member from each STATE (nominated by Central Govt)"
+                    },
+                    {
+                        "letter": "ONE",
+                        "blank": "_________________________",
+                        "answer": "ONE member from each UNIVERSITY (elected)"
+                    },
+                    {
+                        "letter": "ONE",
+                        "blank": "_________________________",
+                        "answer": "ONE member from each STATE with State Medical Register (elected)"
+                    },
+                    {
+                        "letter": "SEVEN",
+                        "blank": "_________________________",
+                        "answer": "SEVEN members elected from State Medical Registers"
+                    },
+                    {
+                        "letter": "EIGHT",
+                        "blank": "_________________________",
+                        "answer": "EIGHT members nominated by Central Government"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 5
+            },
+            {
+                "mnemonic": "MERAW",
+                "what_it_remembers": "Five main functions of Indian Medical Council",
+                "use_when": "Asked about IMC functions",
+                "letters": [
+                    {
+                        "letter": "M",
+                        "blank": "_________________________",
+                        "answer": "MEDICAL REGISTER - Maintains Indian Medical Register"
+                    },
+                    {
+                        "letter": "E",
+                        "blank": "_________________________",
+                        "answer": "EDUCATION STANDARDS - Prescribes standards for UG and PG medical education"
+                    },
+                    {
+                        "letter": "R",
+                        "blank": "_________________________",
+                        "answer": "RECOGNITION OF FOREIGN QUALIFICATIONS - Can recognise foreign qualifications"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "APPEAL AGAINST DISCIPLINARY ACTION - Hears appeals after State Medical Council decisions"
+                    },
+                    {
+                        "letter": "W",
+                        "blank": "_________________________",
+                        "answer": "WARNING NOTICE - Issues Warning Notice listing serious professional misconduct offences"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 5
+            },
+            {
+                "mnemonic": "6 A's",
+                "what_it_remembers": "Most important offences in Warning Notice",
+                "use_when": "Asked about Warning Notice offences",
+                "letters": [
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ADULTERY arising out of professional relationship"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ADVERTISING"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ABORTION (unlawful)"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ASSOCIATION with unqualified persons in professional matters"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ADDICTION"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "ALCOHOL"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 6
+            },
+            {
+                "mnemonic": "I VENS COPS",
+                "what_it_remembers": "9 exceptions to professional secrecy (privileged communication)",
+                "use_when": "Asked when doctor can break confidentiality",
+                "letters": [
+                    {
+                        "letter": "I",
+                        "blank": "_________________________",
+                        "answer": "INFECTIOUS DISEASES - If patient refuses to leave job, inform employer"
+                    },
+                    {
+                        "letter": "V",
+                        "blank": "_________________________",
+                        "answer": "VENEREAL DISEASES - If person with syphilis about to marry/use pool, inform"
+                    },
+                    {
+                        "letter": "E",
+                        "blank": "_________________________",
+                        "answer": "EMPLOYEES/SERVANTS - If driver has epilepsy/BP/addiction, inform employer"
+                    },
+                    {
+                        "letter": "N",
+                        "blank": "_________________________",
+                        "answer": "NOTIFIABLE DISEASES - Statutory duty to notify births, deaths, infectious diseases"
+                    },
+                    {
+                        "letter": "S",
+                        "blank": "_________________________",
+                        "answer": "SUSPECTED CRIME - S.39 CrPC: Must inform nearest Magistrate/police"
+                    },
+                    {
+                        "letter": "C",
+                        "blank": "_________________________",
+                        "answer": "COURTS OF LAW - In Court, doctor cannot claim privilege if facts relevant"
+                    },
+                    {
+                        "letter": "O",
+                        "blank": "_________________________",
+                        "answer": "OWN INTEREST (Self-interest) - In suits by patient against doctor"
+                    },
+                    {
+                        "letter": "P",
+                        "blank": "_________________________",
+                        "answer": "PATIENT'S OWN INTEREST - May disclose so patient properly treated"
+                    },
+                    {
+                        "letter": "S",
+                        "blank": "_________________________",
+                        "answer": "SUITS (Negligence suits) - When employed by opposite party to examine"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 9
+            },
+            {
+                "mnemonic": "4 D's",
+                "what_it_remembers": "Four elements that must be proved for negligence liability",
+                "use_when": "Asked about elements of negligence",
+                "letters": [
+                    {
+                        "letter": "D",
+                        "blank": "_________________________",
+                        "answer": "DUTY - Existence of duty of care by doctor"
+                    },
+                    {
+                        "letter": "D",
+                        "blank": "_________________________",
+                        "answer": "DERELICTION - Failure to maintain applicable standard of care and skill"
+                    },
+                    {
+                        "letter": "D",
+                        "blank": "_________________________",
+                        "answer": "DIRECT CAUSATION - Reasonably close and causal connection between negligent act and injury"
+                    },
+                    {
+                        "letter": "D",
+                        "blank": "_________________________",
+                        "answer": "DAMAGE - Damage should be of type that would have been foreseen by reasonable physician"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 4
+            },
+            {
+                "mnemonic": "3 C's",
+                "what_it_remembers": "3 conditions for res ipsa loquitur to apply",
+                "use_when": "Asked when res ipsa loquitur applies",
+                "letters": [
+                    {
+                        "letter": "C",
+                        "blank": "_________________________",
+                        "answer": "CAUSATION - In absence of negligence, injury would not have occurred ordinarily"
+                    },
+                    {
+                        "letter": "C",
+                        "blank": "_________________________",
+                        "answer": "CONTROL - Doctor had exclusive control over injury producing instrument or treatment"
+                    },
+                    {
+                        "letter": "C",
+                        "blank": "_________________________",
+                        "answer": "CONTRIBUTORY - Patient was NOT guilty of contributory negligence"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 3
+            },
+            {
+                "mnemonic": "I FAR",
+                "what_it_remembers": "4 conditions for criminal negligence (any ONE sufficient)",
+                "use_when": "Asked about criminal negligence conditions",
+                "letters": [
+                    {
+                        "letter": "I",
+                        "blank": "_________________________",
+                        "answer": "INDIFFERENCE to obvious risk of injury to health"
+                    },
+                    {
+                        "letter": "F",
+                        "blank": "_________________________",
+                        "answer": "FORESIGHT of risk but continuation of same treatment"
+                    },
+                    {
+                        "letter": "A",
+                        "blank": "_________________________",
+                        "answer": "APPRECIATION of risk and intention to avoid it, but showing high degree of negligence"
+                    },
+                    {
+                        "letter": "R",
+                        "blank": "_________________________",
+                        "answer": "RISK - Inattention or failure to avoid serious risk beyond mere inadvertence"
+                    }
+                ],
+                "yield_rating": 3,
+                "letter_count": 4
+            },
+            {
+                "mnemonic": "RSPIN-HVV",
+                "what_it_remembers": "Judicial procedure of State Medical Council",
+                "use_when": "Asked about disciplinary proceedings flow",
+                "letters": [
+                    {
+                        "letter": "R",
+                        "blank": "_________________________",
+                        "answer": "REGISTRAR submits to President"
+                    },
+                    {
+                        "letter": "S",
+                        "blank": "_________________________",
+                        "answer": "SUB-COMMITTEE/Executive Committee considers"
+                    },
+                    {
+                        "letter": "P",
+                        "blank": "_________________________",
+                        "answer": "PRIMA FACIE case assessment"
+                    },
+                    {
+                        "letter": "I",
+                        "blank": "_________________________",
+                        "answer": "ISSUE NOTICE to practitioner"
+                    },
+                    {
+                        "letter": "N",
+                        "blank": "_________________________",
+                        "answer": "NOTICE specifies charge and directs answer"
+                    },
+                    {
+                        "letter": "H",
+                        "blank": "_________________________",
+                        "answer": "HEARING with both parties present"
+                    },
+                    {
+                        "letter": "V",
+                        "blank": "_________________________",
+                        "answer": "VOTE on whether charge proved"
+                    },
+                    {
+                        "letter": "V",
+                        "blank": "_________________________",
+                        "answer": "VOTE on punishment (remove or warn)"
+                    }
+                ],
+                "yield_rating": 2,
+                "letter_count": 8
+            },
+            {
+                "mnemonic": "DEF",
+                "what_it_remembers": "Causes of erasure from medical register",
+                "use_when": "Asked why name removed from register",
+                "letters": [
+                    {
+                        "letter": "D",
+                        "blank": "_________________________",
+                        "answer": "DEATH of registered practitioner"
+                    },
+                    {
+                        "letter": "E",
+                        "blank": "_________________________",
+                        "answer": "ERROR/FRAUD - Entries made in error or as result of fraud"
+                    },
+                    {
+                        "letter": "F",
+                        "blank": "_________________________",
+                        "answer": "FAULT (misconduct) - PENAL ERASURE for serious professional misconduct"
+                    }
+                ],
+                "yield_rating": 2,
+                "letter_count": 3
+            }
+        ],
+        "total_letters": 42
+    },
+    "forge_4_tables": {
+        "title": "FORGE 4: TABLE COMPLETION",
+        "instructions": "Fill in the blank cells. Then check answers.",
+        "comparisons": [
+            {
+                "title": "INDIAN vs FOREIGN QUALIFICATIONS",
+                "yield_rating": 2,
+                "concept_a": "Indian Qualifications",
+                "concept_b": "Foreign Qualifications",
+                "rows": [
+                    {
+                        "feature": "First Schedule",
+                        "is_key_diff": false,
+                        "yield_star": true,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "Recognised medical qualifications granted by universities IN INDIA"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "N/A"
+                        }
+                    },
+                    {
+                        "feature": "Second Schedule",
+                        "is_key_diff": false,
+                        "yield_star": true,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "N/A"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "Recognised qualifications granted OUTSIDE INDIA"
+                        }
+                    },
+                    {
+                        "feature": "Third Schedule Part I",
+                        "is_key_diff": false,
+                        "yield_star": false,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "Qualifications by medical institutions NOT in First Schedule (India)"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "N/A"
+                        }
+                    },
+                    {
+                        "feature": "Third Schedule Part II",
+                        "is_key_diff": false,
+                        "yield_star": false,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "N/A"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "Foreign qualifications NOT in Second Schedule"
+                        }
+                    }
+                ],
+                "key_differentiator": {
+                    "blank": "________________________",
+                    "answer": "First & Second = Recognised; Third = Not yet recognised but can apply"
+                },
+                "cell_count": 9
+            },
+            {
+                "title": "THERAPEUTIC vs FORMAL RELATIONSHIP",
+                "yield_rating": 3,
+                "concept_a": "Therapeutic Relationship",
+                "concept_b": "Formal Relationship",
+                "rows": [
+                    {
+                        "feature": "Definition",
+                        "is_key_diff": true,
+                        "yield_star": true,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "Doctor treating patient for illness"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "Third party refers person for impartial medical examination"
+                        }
+                    },
+                    {
+                        "feature": "Examples",
+                        "is_key_diff": false,
+                        "yield_star": true,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "Regular patient care, treatment"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "Pre-employment, insurance, yearly check-ups, rape cases, medicolegal cases"
+                        }
+                    },
+                    {
+                        "feature": "Doctor's obligation to patient",
+                        "is_key_diff": true,
+                        "yield_star": true,
+                        "cell_a": {
+                            "blank": "_____",
+                            "answer": "Full duty of care, information sharing"
+                        },
+                        "cell_b": {
+                            "blank": "_____",
+                            "answer": "NOT under obligation to provide information about report"
+                        }
+                    }
+                ],
+                "key_differentiator": {
+                    "blank": "________________________",
+                    "answer": "Therapeutic = Treat patient; Formal = Examine for third party"
+                },
+                "cell_count": 7
+            }
+        ],
+        "total_cells": 16
+    },
+    "forge_5_timelines": {
+        "title": "FORGE 5: TIMELINE CONSTRUCTION",
+        "instructions": "Fill in the time for each stage. Build the complete timeline.",
+        "timelines": [
+            {
+                "process_name": "DISCIPLINARY PROCEEDINGS FLOW",
+                "pattern": {
+                    "blank": "_____",
+                    "answer": "RSPIN-HVV",
+                    "yield_rating": 2
+                },
+                "stages": [
+                    {
+                        "stage_name": "REGISTRAR SUBMISSION",
+                        "description": "Complaint/information submitted to Council President",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "1",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "SUB-COMMITTEE REFERRAL",
+                        "description": "Committee considers complaint, investigates, takes legal advice",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "2",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "PRIMA FACIE ASSESSMENT",
+                        "description": "If NO prima facie case \u2192 Complainant informed; If YES \u2192 Notice issued",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "3",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "NOTICE TO PRACTITIONER",
+                        "description": "Specifies nature and particulars of charge; directs written answer",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "4",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "HEARING",
+                        "description": "Complainant/legal adviser and practitioner must be present; evidence recorded",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "5",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "VOTE ON CHARGE",
+                        "description": "After evidence, vote taken on whether charge proved",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "6",
+                        "yield_rating": 0
+                    },
+                    {
+                        "stage_name": "VOTE ON PUNISHMENT",
+                        "description": "If charge proved, second vote on whether to remove name or warn",
+                        "time_blank": "_____",
+                        "time_unit": "step",
+                        "time_answer": "7",
+                        "yield_rating": 0
+                    }
+                ],
+                "stage_count": 7
+            }
+        ],
+        "total_time_points": 8
+    },
+    "forge_6_traps": {
+        "title": "FORGE 6: TRAP DETECTION",
+        "instructions": "Mark TRUE (\u2705) or FALSE (\u274c). THINK before answering!",
+        "statements": [
+            {
+                "statement_number": 1,
+                "statement": "Medical Inspectors appointed by IMC have power to interfere with conduct of training or examination.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Medical Inspectors have NO POWER to interfere - they are observers only",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 2,
+                "statement": "Term of office for all IMC members is 5 years.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - all members serve 5 year terms",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 3,
+                "statement": "Appeal to Central Government after State Medical Council decision must be within 60 days.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Appeal must be within 30 days, not 60",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 4,
+                "statement": "Medical records of indoor patients must be maintained for 5 years.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Must be maintained for 3 years, not 5",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 5,
+                "statement": "The 6 A's of misconduct include: Adultery, Advertising, Abortion, Association, Addiction, Alcohol.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - these are the 6 most important offences",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 6,
+                "statement": "Consent of only the patient is required for operation resulting in sterility.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Consent of BOTH husband and wife required",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 7,
+                "statement": "Red Cross emblem unauthorised use penalty is fine up to Rs. 1000.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Fine up to Rs. 500, not Rs. 1000",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 8,
+                "statement": "Doctor aware of serious crimes like murder must report to nearest Magistrate/police under S.39 CrPC.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - legal duty under S.39 CrPC",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 9,
+                "statement": "If patient is major, doctor can disclose information to parents without consent if they pay fees.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Cannot disclose to parents without consent even if they pay fees",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 10,
+                "statement": "In husband-wife case, doctor can freely disclose facts about one to the other.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Facts about one must not be disclosed to other without consent",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 11,
+                "statement": "Undertrial prisoner has right not to permit disclosure; convicted prisoner has no such right.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - undertrial has right to secrecy, convicted does not",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 12,
+                "statement": "All FOUR elements of negligence (4 D's) must be present for liability.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - Duty, Dereliction, Direct causation, Damage - all must be present",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 13,
+                "statement": "Burden of proving negligence lies on the doctor.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Burden lies on plaintiff (patient), not doctor",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 14,
+                "statement": "Even if doctor negligent, patient cannot sue if NO damage occurred.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - no damage = no suit (even if negligent)",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 15,
+                "statement": "S.304A IPC - Causing death by negligence carries imprisonment up to 5 years.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Imprisonment up to 2 years, not 5",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 16,
+                "statement": "Contributory negligence is a valid defence in criminal negligence cases.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Contributory negligence NOT a defence in criminal negligence",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 17,
+                "statement": "For res ipsa loquitur to apply, all 3 C's must be satisfied.",
+                "is_true": true,
+                "answer": "TRUE",
+                "explanation": "Correct - Causation, Control, Contributory (not by patient) - all 3 needed",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 18,
+                "statement": "Unauthorised additional treatment is acceptable if beneficial to patient.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Amounts to assault even if beneficial - consent required",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 19,
+                "statement": "Error of judgement alone is sufficient to prove negligence.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "Error of judgement \u2260 Negligence (if careful)",
+                "yield_rating": 3
+            },
+            {
+                "statement_number": 20,
+                "statement": "Doctor treating suicide attempt patient is legally bound to report to police.",
+                "is_true": false,
+                "answer": "FALSE",
+                "explanation": "NOT legally bound to report attempt; only if person dies",
+                "yield_rating": 3
+            }
+        ],
+        "total_statements": 20,
+        "scoring_guide": {
+            "poor": "<12: Review ALL Trap Alerts in Deep Learn",
+            "good": "12-15: Good awareness, review missed ones",
+            "excellent": "16-20: Excellent trap detection!"
+        }
+    },
+    "forge_7_mli": {
+        "title": "FORGE 7: MLI RECALL",
+        "instructions": "For each finding, list what it tells us medico-legally.",
+        "findings": [],
+        "total_mli_points": 0
+    },
+    "forge_8_reverse": {
+        "title": "FORGE 8: REVERSE QUESTIONING",
+        "instructions": "I see this finding \u2192 What caused it?",
+        "applicable": false,
+        "items": [],
+        "total_items": 0
+    },
+    "forge_9_law_sections": {
+        "title": "FORGE 9: IPC/LAW SECTION MATCHING",
+        "instructions": "Match definitions to section numbers and vice versa.",
+        "applicable": true,
+        "definition_to_section": [
+            {
+                "definition": "Causing death by rash or negligent act not amounting to culpable homicide",
+                "blank": "IPC Section _____",
+                "answer": "304A",
+                "yield_rating": 3
+            },
+            {
+                "definition": "Intentionally omitting to inform police of offence committed by patient",
+                "blank": "IPC Section _____",
+                "answer": "202",
+                "yield_rating": 3
+            },
+            {
+                "definition": "Duty to report serious crimes (murder, dacoity, waging war) to nearest Magistrate/police",
+                "blank": "CrPC Section _____",
+                "answer": "39",
+                "yield_rating": 3
+            },
+            {
+                "definition": "Compensation may be paid to victim in addition to imprisonment/penalty",
+                "blank": "CrPC Section _____",
+                "answer": "357",
+                "yield_rating": 0
+            }
+        ],
+        "section_to_definition": [
+            {
+                "section": "S.304A IPC",
+                "blank": "_____________",
+                "answer": "Causing death by rash/negligent act - imprisonment up to 2 years, or fine, or both"
+            },
+            {
+                "section": "S.202 IPC",
+                "blank": "_____________",
+                "answer": "Intentionally omitting to inform police - imprisonment up to 6 months"
+            },
+            {
+                "section": "S.39 CrPC",
+                "blank": "_____________",
+                "answer": "Duty to report serious crimes to nearest Magistrate/police"
+            },
+            {
+                "section": "S.13 Geneva Convention Act 1960",
+                "blank": "_____________",
+                "answer": "Penalty for unauthorised use of Red Cross emblem - Fine up to Rs. 500 + forfeiture"
+            }
+        ],
+        "total_items": 8
+    },
+    "forge_10_classification": {
+        "title": "FORGE 10: CLASSIFICATION RECALL",
+        "instructions": "List all types/categories from memory.",
+        "applicable": true,
+        "classifications": [
+            {
+                "classification_name": "Types of Negligence",
+                "total_types": 4,
+                "types": [
+                    {
+                        "type_number": 1,
+                        "blank": "_____________________",
+                        "answer": "Civil negligence"
+                    },
+                    {
+                        "type_number": 2,
+                        "blank": "_____________________",
+                        "answer": "Criminal negligence"
+                    },
+                    {
+                        "type_number": 3,
+                        "blank": "_____________________",
+                        "answer": "Corporate negligence"
+                    },
+                    {
+                        "type_number": 4,
+                        "blank": "_____________________",
+                        "answer": "Contributory negligence"
+                    }
+                ]
+            },
+            {
+                "classification_name": "Schedules of IMC Act",
+                "total_types": 4,
+                "types": [
+                    {
+                        "type_number": 1,
+                        "blank": "_____________________",
+                        "answer": "First Schedule - Recognised Indian qualifications"
+                    },
+                    {
+                        "type_number": 2,
+                        "blank": "_____________________",
+                        "answer": "Second Schedule - Recognised foreign qualifications"
+                    },
+                    {
+                        "type_number": 3,
+                        "blank": "_____________________",
+                        "answer": "Third Schedule Part I - Indian qualifications NOT in First Schedule"
+                    },
+                    {
+                        "type_number": 4,
+                        "blank": "_____________________",
+                        "answer": "Third Schedule Part II - Foreign qualifications NOT in Second Schedule"
+                    }
+                ]
+            },
+            {
+                "classification_name": "Causes of Erasure from Medical Register (DEF)",
+                "total_types": 3,
+                "types": [
+                    {
+                        "type_number": 1,
+                        "blank": "_____________________",
+                        "answer": "Death of registered practitioner"
+                    },
+                    {
+                        "type_number": 2,
+                        "blank": "_____________________",
+                        "answer": "Entries made in error or as result of fraud"
+                    },
+                    {
+                        "type_number": 3,
+                        "blank": "_____________________",
+                        "answer": "Penal erasure - Serious professional misconduct"
+                    }
+                ]
+            },
+            {
+                "classification_name": "Types of Physician-Patient Relationship",
+                "total_types": 2,
+                "types": [
+                    {
+                        "type_number": 1,
+                        "blank": "_____________________",
+                        "answer": "Therapeutic relationship - Doctor treating patient for illness"
+                    },
+                    {
+                        "type_number": 2,
+                        "blank": "_____________________",
+                        "answer": "Formal relationship - Third party refers person for impartial examination"
+                    }
+                ]
+            }
+        ],
+        "total_items": 13
+    },
+    "forge_11_antidotes": {
+        "title": "FORGE 11: POISON-ANTIDOTE MATCHING",
+        "instructions": "Match each poison to its antidote and fatal dose.",
+        "applicable": false,
+        "poison_antidote": [],
+        "fatal_doses": [],
+        "total_items": 0
+    },
+    "forge_12_clinical_scenarios": {
+        "title": "FORGE 12: CLINICAL SCENARIO QUICK SOLVE",
+        "instructions": "Read the scenario, spot keywords, give your answer.",
+        "scenarios": [
+            {
+                "scenario_number": 1,
+                "scenario_text": "A doctor refuses to admit a patient requiring urgent hospitalisation. The patient dies. Family files suit.",
+                "question": "What type of negligence is this?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "refuses to admit",
+                        "urgent",
+                        "dies"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "Medical negligence - Refusal to admit patients requiring urgent hospitalisation",
+                "explanation": "This is one of the 30 instances of medical negligence",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 2,
+                "scenario_text": "A surgeon performs additional procedure during operation without patient consent. The procedure was beneficial and saved time.",
+                "question": "Is the surgeon liable?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "additional procedure",
+                        "without consent",
+                        "beneficial"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "YES - Amounts to assault and deficiency in service even if beneficial",
+                "explanation": "Beneficial \u2260 Excuses lack of consent",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 3,
+                "scenario_text": "A patient's wife pays all fees. Doctor discloses patient's HIV status to wife without patient consent.",
+                "question": "Is this breach of professional secrecy?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "wife pays fees",
+                        "discloses",
+                        "without consent"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "YES - Cannot disclose even in husband-wife case without consent",
+                "explanation": "Who pays \u2260 Who gets information; Spouse \u2260 Automatic right to know",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 4,
+                "scenario_text": "During abdominal surgery, swab count was correct at conclusion. Two months later, another operation found swab under liver. Patient died.",
+                "question": "What doctrine applies and is doctor liable?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "swab",
+                        "found later",
+                        "patient died"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "Res ipsa loquitur applies - Doctor negligent (swab left = classic res ipsa)",
+                "explanation": "Swab left in abdomen is one of 8 examples of res ipsa loquitur",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 5,
+                "scenario_text": "A bus driver with epilepsy consults doctor. Doctor advises change of employment. Driver refuses. Doctor does not inform employer.",
+                "question": "Can doctor be held liable if driver causes accident?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "bus driver",
+                        "epilepsy",
+                        "refuses to change"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "YES - Should have informed employer (Privileged communication - Employees exception)",
+                "explanation": "Driver with epilepsy = danger to self and public; Doctor should inform employer if patient refuses",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 6,
+                "scenario_text": "Patient treated for gunshot wound. Doctor does not inform police. Patient later identified as criminal.",
+                "question": "What is doctor's liability?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "gunshot wound",
+                        "does not inform",
+                        "criminal"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "S.202 IPC - Intentionally omitting to inform police - imprisonment up to 6 months",
+                "explanation": "Gunshot/stab wounds from criminal assault must be informed to police",
+                "yield_rating": 3
+            },
+            {
+                "scenario_number": 7,
+                "scenario_text": "Patient gives incomplete medical history. Doctor makes wrong diagnosis based on incomplete information. Patient suffers harm.",
+                "question": "What type of negligence is this?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "incomplete history",
+                        "wrong diagnosis",
+                        "patient suffers"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "Contributory negligence - Patient's failure to give accurate history",
+                "explanation": "One of 5 examples of contributory negligence; Damages may be reduced",
+                "yield_rating": 2
+            },
+            {
+                "scenario_number": 8,
+                "scenario_text": "Doctor prescribes overdose of medicine. Patient develops serious complications. Doctor claims it was error of judgement.",
+                "question": "Is doctor liable?",
+                "keywords": {
+                    "blanks": [
+                        "_____",
+                        "_____",
+                        "_____"
+                    ],
+                    "answers": [
+                        "overdose",
+                        "complications",
+                        "error of judgement"
+                    ]
+                },
+                "answer_blank": "_____________________",
+                "answer": "YES - Prescribing overdose is medical negligence; Error of judgement not a defence here",
+                "explanation": "Prescribing overdose is one of 30 instances of negligence; Also res ipsa loquitur example",
+                "yield_rating": 3
+            }
+        ],
+        "total_scenarios": 8
+    },
+    "final_score_summary": {
+        "title": "FINAL SCORE SUMMARY",
+        "forges": [
+            {
+                "forge_name": "Definitions",
+                "max_score": 12
+            },
+            {
+                "forge_name": "Numbers",
+                "max_score": 28
+            },
+            {
+                "forge_name": "Mnemonics",
+                "max_score": 42
+            },
+            {
+                "forge_name": "Tables",
+                "max_score": 16
+            },
+            {
+                "forge_name": "Timelines",
+                "max_score": 8
+            },
+            {
+                "forge_name": "Traps",
+                "max_score": 20
+            },
+            {
+                "forge_name": "MLI",
+                "max_score": 0
+            },
+            {
+                "forge_name": "Law Sections",
+                "max_score": 8
+            },
+            {
+                "forge_name": "Classification",
+                "max_score": 13
+            },
+            {
+                "forge_name": "Clinical Scenarios",
+                "max_score": 8
+            }
+        ],
+        "total_max_score": 155,
+        "performance_levels": {
+            "redo": "<60%: REDO Memory Forge completely",
+            "review": "60-74%: Review weak forges, then redo",
+            "good": "75-84%: Good! Review starred items only",
+            "excellent": "85-94%: Excellent! Ready for Revise Mode",
+            "perfect": "95-100%: PERFECT! Topic mastered"
+        },
+        "next_steps": {
+            "below_75": "Redo Memory Forge",
+            "between_75_84": "Review weak forges, then Revise Mode",
+            "above_85": "Proceed to Revise Mode + MCQ Practice!"
+        }
+    },
+    "coverage_verification": {
+        "title": "COVERAGE VERIFICATION",
+        "checks": [
+            {
+                "item_type": "definitions",
+                "tested": 12,
+                "total": 12,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "numbers",
+                "tested": 28,
+                "total": 28,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "mnemonics (letters)",
+                "tested": 42,
+                "total": 42,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "comparison cells",
+                "tested": 16,
+                "total": 16,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "timeline points",
+                "tested": 8,
+                "total": 8,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "trap statements",
+                "tested": 20,
+                "total": 20,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "law sections",
+                "tested": 8,
+                "total": 8,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "classifications",
+                "tested": 13,
+                "total": 13,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "clinical scenarios",
+                "tested": 8,
+                "total": 8,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "\u2b50\u2b50\u2b50 facts",
+                "tested": 85,
+                "total": 85,
+                "percentage": "100%"
+            },
+            {
+                "item_type": "\u2b50\u2b50 facts",
+                "tested": 25,
+                "total": 25,
+                "percentage": "100%"
+            }
+        ],
+        "overall_status": {
+            "memory_forge_complete": true,
+            "coverage_achieved": "100%",
+            "forgetting_impossible": true
+        }
+    },
+    "base_dir": "C:\\MedAscend\\AI_part\\Data_generation_for_content"
+}

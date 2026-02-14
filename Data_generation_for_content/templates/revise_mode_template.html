@@ -2,229 +2,1343 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{{ data.topic_name }} - Revise Mode</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ data.header.topic_name if data.header else 'Revise Mode' }} - MedAscend</title>
     <style>
-        /* --- EMBED LOCAL VARIABLE FONT --- */
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: normal;
-            font-style: normal;
-        }
-        @font-face {
-            font-family: 'Handwriting';
-            src: url('file://{{ data.base_dir }}/fonts/Caveat-VariableFont_wgh.ttf');
-            font-weight: bold;
-            font-style: normal;
-        }
-
-        /* --- PAGE SETTINGS --- */
+        /* ═══════════════════════════════════════════════════════════════
+           MEDASCEND REVISE MODE v7.0 - ULTRA-CONDENSED TEMPLATE
+           5x Compression | Zero Content Loss | 5-8 Minutes
+           ═══════════════════════════════════════════════════════════════ */
+        
         @page {
             size: A4;
-            margin: 1cm;
-            @bottom-center {
-                content: "Revise Mode | Page " counter(page);
-                font-family: 'Handwriting', cursive;
-                font-size: 12pt;
-                color: #888;
-            }
-        }
-
-        /* --- GLOBAL STYLES --- */
-        body {
-            font-family: 'Handwriting', cursive, sans-serif;
-            font-size: 15pt; /* Increased for handwritten readability */
-            color: #222;
-            line-height: 1.25;
-        }
-
-        /* --- HEADERS --- */
-        h1 {
-            font-size: 28pt;
-            color: #c0392b; /* Urgent Red */
-            border-bottom: 3px solid #c0392b;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            font-weight: bold;
-        }
-
-        h2 {
-            background-color: #2c3e50;
-            color: white;
-            font-size: 18pt;
-            padding: 5px 12px;
-            margin-top: 20px;
-            /* Sketchy border radius */
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-            text-transform: uppercase;
-            font-weight: bold;
-            display: inline-block;
-        }
-
-        /* --- DEFINITIONS (2-Column) --- */
-        .def-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            font-size: 14pt;
-            margin-bottom: 20px;
-        }
-        .def-item {
-            border-bottom: 1px dashed #7f8c8d;
-            padding-bottom: 4px;
-        }
-        .term { 
-            font-weight: bold; 
-            color: #2980b9; 
-            font-size: 16pt;
-        }
-
-        /* --- RAPID BLOCKS (Hand-drawn Boxes) --- */
-        .rapid-block {
-            border: 2px solid #2c3e50;
-            /* Hand-drawn box effect */
-            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-            margin-bottom: 15px;
-            page-break-inside: avoid;
-            background-color: #fff;
-            overflow: hidden; /* Keeps content inside rounded corners */
-        }
-        .block-header {
-            background-color: #ecf0f1;
-            padding: 6px 12px;
-            font-weight: bold;
-            font-size: 16pt;
-            border-bottom: 2px solid #2c3e50;
-            color: #2c3e50;
-        }
-        .block-content {
-            padding: 8px 12px;
-            font-size: 14pt;
-        }
-        .block-content ul {
-            margin: 0;
-            padding-left: 20px;
-        }
-        .block-content li {
-            margin-bottom: 4px;
-        }
-
-        /* --- TABLES --- */
-        table { 
-            width: 100%; 
-            border-collapse: collapse; 
-            font-size: 14pt; 
-            margin: 15px 0; 
-        }
-        th { 
-            background: #95a5a6; 
-            color: white; 
-            padding: 6px; 
-            text-align: left; 
-            font-size: 15pt;
-            border: 1px solid #2c3e50;
-        }
-        td { 
-            border: 1px solid #7f8c8d; 
-            padding: 6px; 
-            vertical-align: top;
-        }
-        tr:nth-child(even) { background: #f4f6f7; }
-
-        /* --- TRAP ALERTS (Urgent Look) --- */
-        .trap-box {
-            border: 3px solid #c0392b;
-            background: #fdedec;
-            padding: 10px;
-            margin: 15px 0;
-            font-size: 14pt;
-            border-radius: 5px;
-            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
-        }
-        .trap-item {
-            margin-bottom: 6px;
-            border-bottom: 1px dashed #c0392b;
-            padding-bottom: 4px;
-        }
-        .trap-item:last-child { border-bottom: none; }
-
-        /* --- Q&A SECTION --- */
-        .qa-table td.answer { 
-            color: #27ae60; /* Green ink */
-            font-weight: bold; 
-            background-color: #eafaf1;
+            margin: 1.2cm 1cm;
         }
         
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            font-size: 9pt;
+            line-height: 1.4;
+            color: #1a1a2e;
+            background: #ffffff;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           HEADER - Clean, no mode/version/duration tags
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .main-header {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+        }
+        
+        .main-header h1 {
+            font-size: 16pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 1: QUICK DEFINITIONS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .frame {
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+        
+        .frame-header {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 8px 8px 0 0;
+            font-weight: 700;
+            font-size: 10pt;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .frame-content {
+            border: 1px solid #e2e8f0;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 12px 15px;
+            background: #fafbfc;
+        }
+        
+        .definition-item {
+            display: flex;
+            align-items: baseline;
+            padding: 5px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 9pt;
+        }
+        
+        .definition-item:last-child {
+            border-bottom: none;
+        }
+        
+        .definition-item .term {
+            font-weight: 700;
+            color: #1e40af;
+            min-width: 140px;
+            flex-shrink: 0;
+        }
+        
+        .definition-item .arrow {
+            color: #94a3b8;
+            margin: 0 10px;
+            flex-shrink: 0;
+        }
+        
+        .definition-item .meaning {
+            color: #334155;
+            flex: 1;
+        }
+        
+        .definition-item .synonyms {
+            color: #6b7280;
+            font-style: italic;
+            font-size: 8pt;
+        }
+        
+        .definition-item .yield-stars {
+            color: #fbbf24;
+            margin-left: 8px;
+            flex-shrink: 0;
+        }
+        
+        .types-line {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            font-size: 9pt;
+        }
+        
+        .types-line .label {
+            font-weight: 700;
+            color: #0369a1;
+        }
+        
+        .types-line .items {
+            color: #0c4a6e;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 2: RAPID BLOCKS - Mnemonic-focused formatting
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .rapid-block {
+            border: 2px solid #6366f1;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            page-break-inside: avoid;
+        }
+        
+        .rapid-block-header {
+            background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+            color: white;
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 11pt;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .rapid-block-header .title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .rapid-block-header .block-num {
+            background: rgba(255,255,255,0.2);
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 8pt;
+        }
+        
+        .rapid-block-content {
+            padding: 12px 15px;
+            background: white;
+            font-size: 9pt;
+        }
+        
+        .rb-row {
+            display: flex;
+            align-items: baseline;
+            padding: 4px 0;
+            border-bottom: 1px dotted #e5e7eb;
+        }
+        
+        .rb-row:last-child {
+            border-bottom: none;
+        }
+        
+        .rb-row .icon {
+            width: 24px;
+            flex-shrink: 0;
+        }
+        
+        .rb-row .label {
+            font-weight: 600;
+            color: #4b5563;
+            min-width: 80px;
+            flex-shrink: 0;
+        }
+        
+        .rb-row .value {
+            flex: 1;
+            color: #1f2937;
+        }
+        
+        .rb-row .yield-stars {
+            color: #fbbf24;
+            margin-left: 8px;
+            flex-shrink: 0;
+        }
+        
+        .rb-row.mechanism .value {
+            font-family: 'Consolas', 'Monaco', monospace;
+            color: #059669;
+            font-weight: 600;
+        }
+        
+        .rb-row.timeline .value {
+            color: #7c3aed;
+            font-weight: 700;
+        }
+        
+        /* Key facts as structured items, not paragraphs */
+        .rb-key-facts {
+            margin-top: 4px;
+        }
+        
+        .rb-key-fact-item {
+            display: flex;
+            align-items: baseline;
+            padding: 3px 0;
+            font-size: 8.5pt;
+        }
+        
+        .rb-key-fact-item .fact-name {
+            color: #475569;
+            min-width: 100px;
+            flex-shrink: 0;
+        }
+        
+        .rb-key-fact-item .fact-arrow {
+            color: #94a3b8;
+            margin: 0 6px;
+            flex-shrink: 0;
+        }
+        
+        .rb-key-fact-item .fact-value {
+            font-weight: 700;
+            color: #1e293b;
+            flex: 1;
+        }
+        
+        .rb-key-fact-item .fact-stars {
+            color: #fbbf24;
+            margin-left: 6px;
+            flex-shrink: 0;
+        }
+        
+        .rb-factors {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        .rb-factor {
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-size: 8pt;
+        }
+        
+        .rb-factor.early {
+            background: #fef2f2;
+            border-left: 3px solid #ef4444;
+        }
+        
+        .rb-factor.late {
+            background: #f0fdf4;
+            border-left: 3px solid #22c55e;
+        }
+        
+        .rb-factor.absent {
+            background: #fefce8;
+            border-left: 3px solid #eab308;
+        }
+        
+        .rb-factor .factor-label {
+            font-weight: 700;
+            font-size: 7pt;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+        
+        .rb-factor.early .factor-label { color: #dc2626; }
+        .rb-factor.late .factor-label { color: #16a34a; }
+        .rb-factor.absent .factor-label { color: #ca8a04; }
+        
+        .rb-factor .mnemonic {
+            font-weight: 700;
+            color: #1f2937;
+        }
+        
+        .rb-factor .expansion {
+            font-size: 7pt;
+            color: #6b7280;
+        }
+        
+        .rb-special {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: #fdf4ff;
+            border-radius: 6px;
+            border-left: 3px solid #d946ef;
+        }
+        
+        .rb-mli {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: #fdf2f8;
+            border-radius: 6px;
+            border-left: 3px solid #ec4899;
+        }
+        
+        /* Mnemonic highlight inside blocks */
+        .rb-mnemonic-inline {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: #ecfdf5;
+            border-radius: 6px;
+            border-left: 3px solid #10b981;
+            font-size: 8.5pt;
+        }
+        
+        .rb-mnemonic-inline .mnemonic-key {
+            font-weight: 800;
+            color: #047857;
+            letter-spacing: 0.5px;
+        }
+        
+        .rb-mnemonic-inline .mnemonic-exp {
+            color: #374151;
+        }
+        
+        /* Important point inside block (replaces trap) */
+        .rb-important {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: #eff6ff;
+            border-radius: 6px;
+            border-left: 3px solid #3b82f6;
+            color: #1e40af;
+            font-weight: 600;
+        }
+        
+        .rb-important::before {
+            content: '🎯 ';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 3: CONSOLIDATED TABLES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        /* Numbers Table */
+        .numbers-frame .frame-header {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        
+        .numbers-category {
+            margin-bottom: 10px;
+        }
+        
+        .numbers-category-title {
+            font-weight: 700;
+            color: #1e40af;
+            font-size: 9pt;
+            margin-bottom: 5px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #dbeafe;
+        }
+        
+        .number-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 4px 8px;
+            font-size: 8pt;
+            border-bottom: 1px dotted #e5e7eb;
+        }
+        
+        .number-item:nth-child(even) {
+            background: #f8fafc;
+        }
+        
+        .number-item .param {
+            color: #475569;
+        }
+        
+        .number-item .val {
+            font-weight: 700;
+            color: #1e40af;
+        }
+        
+        .number-patterns {
+            margin-top: 10px;
+            padding: 8px;
+            background: #eff6ff;
+            border-radius: 6px;
+        }
+        
+        .number-patterns-title {
+            font-weight: 700;
+            font-size: 8pt;
+            color: #1e40af;
+            margin-bottom: 5px;
+        }
+        
+        .pattern-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 3px 0;
+            font-size: 8pt;
+        }
+        
+        .pattern-item .pattern {
+            font-weight: 800;
+            color: #4f46e5;
+            letter-spacing: 1px;
+        }
+        
+        /* Mnemonics Table */
+        .mnemonics-frame .frame-header {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        
+        .mnemonic-category {
+            margin-bottom: 10px;
+        }
+        
+        .mnemonic-category-title {
+            font-weight: 700;
+            color: #047857;
+            font-size: 9pt;
+            margin-bottom: 5px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #d1fae5;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .mnemonic-item {
+            display: flex;
+            align-items: center;
+            padding: 5px 8px;
+            background: #ecfdf5;
+            border-radius: 5px;
+            margin-bottom: 4px;
+            font-size: 8pt;
+        }
+        
+        .mnemonic-item .key {
+            font-weight: 800;
+            color: #047857;
+            min-width: 100px;
+            letter-spacing: 0.5px;
+        }
+        
+        .mnemonic-item .exp {
+            flex: 1;
+            color: #374151;
+        }
+        
+        .mnemonic-item .for-what {
+            font-size: 7pt;
+            color: #6b7280;
+            background: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+        
+        .mnemonic-item .yield-stars {
+            color: #fbbf24;
+            margin-left: 8px;
+        }
+        
+        /* Comparisons Table */
+        .comparisons-frame .frame-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+        }
+        
+        .comparison-item {
+            border: 1px solid #e9d5ff;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        
+        .comparison-title {
+            background: #f5f3ff;
+            padding: 8px 12px;
+            font-weight: 700;
+            color: #6d28d9;
+            font-size: 9pt;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .comparison-body {
+            padding: 10px 12px;
+            font-size: 8pt;
+        }
+        
+        .comparison-row {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 10px;
+            padding: 4px 0;
+        }
+        
+        .comparison-row .concept-name {
+            font-weight: 700;
+        }
+        
+        .comparison-row.concept-a .concept-name { color: #dc2626; }
+        .comparison-row.concept-b .concept-name { color: #16a34a; }
+        
+        .comparison-row .points {
+            color: #374151;
+        }
+        
+        .comparison-key {
+            margin-top: 8px;
+            padding: 6px 10px;
+            background: #fef3c7;
+            border-radius: 5px;
+            font-size: 8pt;
+        }
+        
+        .comparison-key::before {
+            content: '🎯 KEY: ';
+            font-weight: 700;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 4: MLI SUMMARY + MOST IMPORTANT POINTS
+           ═══════════════════════════════════════════════════════════════ */
+        
+        /* MLI Summary */
+        .mli-frame .frame-header {
+            background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+        }
+        
+        .mli-item {
+            display: flex;
+            align-items: baseline;
+            padding: 6px 0;
+            border-bottom: 1px dotted #fce7f3;
+            font-size: 9pt;
+        }
+        
+        .mli-item:last-child {
+            border-bottom: none;
+        }
+        
+        .mli-item .finding {
+            font-weight: 700;
+            color: #be185d;
+            min-width: 120px;
+        }
+        
+        .mli-item .arrow {
+            color: #f472b6;
+            margin: 0 10px;
+        }
+        
+        .mli-item .tells-us {
+            color: #831843;
+        }
+        
+        /* Most Important Points (replaces Trap Alerts) */
+        .important-frame .frame-header {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+        }
+        
+        .imp-point-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 8px 10px;
+            margin-bottom: 6px;
+            border-radius: 6px;
+            font-size: 8.5pt;
+            line-height: 1.5;
+        }
+        
+        .imp-point-item .point-num {
+            background: #0ea5e9;
+            color: white;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 8pt;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        
+        .imp-point-item .point-text {
+            flex: 1;
+            color: #1e293b;
+        }
+        
+        .imp-point-item .point-stars {
+            color: #fbbf24;
+            flex-shrink: 0;
+        }
+        
+        .imp-point-item.priority-critical {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            border-left: 3px solid #ef4444;
+        }
+        .imp-point-item.priority-critical .point-num { background: #ef4444; }
+        .imp-point-item.priority-critical .point-text { font-weight: 700; color: #991b1b; }
+        
+        .imp-point-item.priority-high {
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+            border-left: 3px solid #f97316;
+        }
+        .imp-point-item.priority-high .point-num { background: #f97316; }
+        .imp-point-item.priority-high .point-text { font-weight: 600; color: #9a3412; }
+        
+        .imp-point-item.priority-important {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            border-left: 3px solid #3b82f6;
+        }
+        .imp-point-item.priority-important .point-num { background: #3b82f6; }
+        .imp-point-item.priority-important .point-text { color: #1e40af; }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 5: RAPID FIRE Q&A (MOST IMPORTANT)
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .qa-frame {
+            page-break-before: always;
+        }
+        
+        .qa-frame .frame-header {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            font-size: 12pt;
+        }
+        
+        .qa-instructions {
+            background: #fef3c7;
+            padding: 10px 15px;
+            border-bottom: 2px dashed #f59e0b;
+            font-size: 9pt;
+            color: #92400e;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .qa-category {
+            margin-bottom: 12px;
+        }
+        
+        .qa-category-title {
+            font-weight: 700;
+            color: #b45309;
+            font-size: 10pt;
+            padding: 8px 0 5px;
+            border-bottom: 2px solid #fde68a;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .qa-table {
+            width: 100%;
+            font-size: 8pt;
+            border-collapse: collapse;
+        }
+        
+        .qa-table thead th {
+            padding: 6px 10px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 8pt;
+        }
+        
+        .qa-table thead th:first-child {
+            background: #fef3c7;
+            color: #92400e;
+            width: 50%;
+        }
+        
+        .qa-table thead th:last-child {
+            background: #d1fae5;
+            color: #065f46;
+            width: 50%;
+        }
+        
+        .qa-table tbody td {
+            padding: 5px 10px;
+            vertical-align: top;
+            border-bottom: 1px dotted #e5e7eb;
+        }
+        
+        .qa-table tbody td:first-child {
+            background: #fffbeb;
+            color: #78350f;
+        }
+        
+        .qa-table tbody td:first-child::before {
+            content: '❓ ';
+        }
+        
+        .qa-table tbody td:last-child {
+            background: #ecfdf5;
+            color: #065f46;
+            font-weight: 500;
+        }
+        
+        .qa-table tbody tr.yield-star td:last-child::after {
+            content: ' ⭐';
+        }
+        
+        .qa-table tbody tr.yield-2 td:last-child::after {
+            content: ' ⭐⭐';
+        }
+        
+        .qa-table tbody tr.yield-3 td:last-child::after {
+            content: ' ⭐⭐⭐';
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           FRAME 6: COMPLETION FOOTER
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .completion-footer {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .completion-footer h2 {
+            font-size: 16pt;
+            margin-bottom: 15px;
+        }
+        
+        .completion-footer h2::before {
+            content: '✅ ';
+        }
+        
+        .completion-stats {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .stat-item {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 9pt;
+        }
+        
+        .stat-item .num {
+            font-weight: 800;
+            font-size: 12pt;
+        }
+        
+        .completion-next {
+            padding: 10px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .completion-next .label {
+            font-size: 8pt;
+            opacity: 0.9;
+        }
+        
+        .completion-next .action {
+            font-weight: 700;
+            font-size: 10pt;
+        }
+        
+        .completion-motivation {
+            font-size: 12pt;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+        
+        /* ═══════════════════════════════════════════════════════════════
+           UTILITY CLASSES
+           ═══════════════════════════════════════════════════════════════ */
+        
+        .yield-stars {
+            color: #fbbf24;
+        }
+        
+        .page-break {
+            page-break-before: always;
+        }
+        
+        .no-break {
+            page-break-inside: avoid;
+        }
+        
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
     </style>
 </head>
 <body>
-
-    <h1>⚡ {{ data.topic_name }} <span style="font-size: 18pt; color: #7f8c8d; text-transform: none; font-weight: normal;">(Rapid Review)</span></h1>
-    
-    <div class="def-container">
-        {% for def in data.definitions %}
-        <div class="def-item">
-            <span class="term">{{ def.term }}</span>: {{ def.text }} {{ def.stars }}
-        </div>
-        {% endfor %}
+    <!-- ═══════════════════════════════════════════════════════════════
+         HEADER - Clean, no mode/version/duration
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.header %}
+    <div class="main-header">
+        <h1>🎓 {{ data.header.topic_name or 'TOPIC' }}</h1>
     </div>
-
-    {% if data.rapid_blocks %}
-    <h2>⚡ Rapid Blocks (Scan Fast)</h2>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 1: QUICK DEFINITIONS
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.quick_definitions %}
+    <div class="frame">
+        <div class="frame-header">
+            <span>📖</span>
+            <span>{{ data.quick_definitions.title or 'QUICK DEFINITIONS' }}</span>
+        </div>
+        <div class="frame-content">
+            {% if data.quick_definitions.definitions and data.quick_definitions.definitions is iterable and data.quick_definitions.definitions is not string %}
+            {% for def in data.quick_definitions.definitions %}
+            <div class="definition-item">
+                <span class="term">{{ def.term }}</span>
+                <span class="arrow">───────→</span>
+                <span class="meaning">
+                    {{ def.definition }}
+                    {% if def.synonyms and def.synonyms is iterable and def.synonyms is not string and def.synonyms|length > 0 %}
+                    <span class="synonyms">(Syn: {{ def.synonyms | join(', ') }})</span>
+                    {% endif %}
+                </span>
+                {% if def.yield_rating and def.yield_rating > 0 %}
+                <span class="yield-stars">{% for i in range(def.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            <!-- Only render types_classification if it has actual items -->
+            {% if data.quick_definitions.types_classification and data.quick_definitions.types_classification.items and data.quick_definitions.types_classification.items is iterable and data.quick_definitions.types_classification.items is not string and data.quick_definitions.types_classification.items|length > 0 %}
+            <div class="types-line">
+                <span class="label">📊 {{ data.quick_definitions.types_classification.label or 'TYPES' }}:</span>
+                <span class="items">{{ data.quick_definitions.types_classification.items | join(' | ') }}</span>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 2: RAPID BLOCKS
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.rapid_blocks and data.rapid_blocks is iterable and data.rapid_blocks is not string %}
     {% for block in data.rapid_blocks %}
-    <div class="rapid-block">
-        <div class="block-header">{{ block.title }}</div>
-        <div class="block-content">
-            <ul>
-                {% for line in block.lines %}
-                <li>{{ line | safe }}</li>
+    <div class="rapid-block no-break">
+        <div class="rapid-block-header">
+            <div class="title">
+                <span>{{ block.emoji or '⚡' }}</span>
+                <span>{{ block.concept_name or 'CONCEPT' }}</span>
+            </div>
+            <span class="block-num">BLOCK {{ block.block_number }}</span>
+        </div>
+        <div class="rapid-block-content">
+            <!-- Definition -->
+            {% if block.definition %}
+            <div class="rb-row">
+                <span class="icon">📖</span>
+                <span class="label">Definition</span>
+                <span class="value">
+                    {{ block.definition.text }}
+                    {% if block.definition.synonyms and block.definition.synonyms is iterable and block.definition.synonyms is not string and block.definition.synonyms|length > 0 %}
+                    <span style="color:#6b7280;font-style:italic;font-size:8pt;">(Syn: {{ block.definition.synonyms | join(', ') }})</span>
+                    {% endif %}
+                </span>
+            </div>
+            {% endif %}
+            
+            <!-- Mechanism -->
+            {% if block.mechanism and block.mechanism.chain %}
+            <div class="rb-row mechanism">
+                <span class="icon">🔬</span>
+                <span class="label">Mechanism</span>
+                <span class="value">{{ block.mechanism.chain }}</span>
+                {% if block.mechanism.mnemonic %}
+                <span class="yield-stars" style="color:#059669;font-size:8pt;">💡 {{ block.mechanism.mnemonic }}</span>
+                {% endif %}
+            </div>
+            {% endif %}
+            
+            <!-- Timeline -->
+            {% if block.timeline %}
+            <div class="rb-row timeline">
+                <span class="icon">⏰</span>
+                <span class="label">Timeline</span>
+                <span class="value">"{{ block.timeline.pattern }}" → {{ block.timeline.expansion }}</span>
+                {% if block.timeline.yield_rating and block.timeline.yield_rating > 0 %}
+                <span class="yield-stars">{% for i in range(block.timeline.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endif %}
+            
+            <!-- Key Facts - structured items, not paragraph -->
+            {% if block.key_facts and block.key_facts is iterable and block.key_facts is not string %}
+            <div class="rb-row">
+                <span class="icon">🔑</span>
+                <span class="label">Key Facts</span>
+                <span class="value">
+                    <div class="rb-key-facts">
+                    {% for fact in block.key_facts %}
+                    <div class="rb-key-fact-item">
+                        <span class="fact-name">{{ fact.fact }}</span>
+                        <span class="fact-arrow">→</span>
+                        <span class="fact-value">{{ fact.value }}</span>
+                        {% if fact.yield_rating and fact.yield_rating > 0 %}
+                        <span class="fact-stars">{% for i in range(fact.yield_rating) %}⭐{% endfor %}</span>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                    </div>
+                </span>
+            </div>
+            {% endif %}
+            
+            <!-- Factors -->
+            {% if block.factors %}
+            <div class="rb-factors">
+                {% if block.factors.early and block.factors.early.mnemonic %}
+                <div class="rb-factor early">
+                    <div class="factor-label">🚀 EARLY</div>
+                    <div class="mnemonic">"{{ block.factors.early.mnemonic }}"</div>
+                    <div class="expansion">= {{ block.factors.early.expansion }}</div>
+                </div>
+                {% endif %}
+                
+                {% if block.factors.late and block.factors.late.mnemonic %}
+                <div class="rb-factor late">
+                    <div class="factor-label">🐢 LATE</div>
+                    <div class="mnemonic">"{{ block.factors.late.mnemonic }}"</div>
+                    <div class="expansion">= {{ block.factors.late.expansion }}</div>
+                </div>
+                {% endif %}
+                
+                {% if block.factors.absent and block.factors.absent.mnemonic %}
+                <div class="rb-factor absent">
+                    <div class="factor-label">🚫 ABSENT {% if block.factors.absent.yield_rating and block.factors.absent.yield_rating > 0 %}{% for i in range(block.factors.absent.yield_rating) %}⭐{% endfor %}{% endif %}</div>
+                    <div class="mnemonic">"{{ block.factors.absent.mnemonic }}"</div>
+                    <div class="expansion">= {{ block.factors.absent.expansion }}</div>
+                </div>
+                {% endif %}
+            </div>
+            {% endif %}
+            
+            <!-- Special Features -->
+            {% if block.special_features and block.special_features is iterable and block.special_features is not string %}
+            <div class="rb-special">
+                <strong>🎨 SPECIAL:</strong>
+                {% for sf in block.special_features %}
+                {{ sf.feature }} → {{ sf.indicates }}{% if sf.yield_rating and sf.yield_rating > 0 %} {% for i in range(sf.yield_rating) %}⭐{% endfor %}{% endif %}{% if not loop.last %} · {% endif %}
                 {% endfor %}
-            </ul>
+            </div>
+            {% endif %}
+            
+            <!-- Mnemonics inline (new) -->
+            {% if block.mnemonics and block.mnemonics is iterable and block.mnemonics is not string %}
+            {% for mn in block.mnemonics %}
+            <div class="rb-mnemonic-inline">
+                <span class="mnemonic-key">💡 "{{ mn.mnemonic }}"</span>
+                <span class="mnemonic-exp"> → {{ mn.expansion }}{% if mn.for_what %} ({{ mn.for_what }}){% endif %}</span>
+                {% if mn.yield_rating and mn.yield_rating > 0 %}
+                <span class="yield-stars">{% for i in range(mn.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            <!-- MLI -->
+            {% if block.mli %}
+            <div class="rb-mli">
+                <strong>⚖️ MLI:</strong> {{ block.mli }}
+            </div>
+            {% endif %}
+            
+            <!-- Important point (replaces trap) -->
+            {% if block.important_point %}
+            <div class="rb-important">{{ block.important_point }}</div>
+            {% endif %}
+            
+            <!-- BACKWARD COMPAT: Old trap format renders as important point -->
+            {% if block.trap and not block.important_point %}
+            <div class="rb-important">{{ block.trap.right }}{% if block.trap.yield_rating and block.trap.yield_rating > 0 %} {% for i in range(block.trap.yield_rating) %}⭐{% endfor %}{% endif %}</div>
+            {% endif %}
         </div>
     </div>
     {% endfor %}
     {% endif %}
-
-    {% if data.reference_data %}
-    <h2>🔢 Numbers & Mnemonics</h2>
-    <table>
-        <tr><th style="width: 25%">Category</th><th>Details</th></tr>
-        {% for ref in data.reference_data %}
-        <tr>
-            <td><strong>{{ ref.category }}</strong></td>
-            <td>{{ ref.content | safe }}</td>
-        </tr>
-        {% endfor %}
-    </table>
-    {% endif %}
-
-    {% if data.traps %}
-    <h2>⚠️ Trap Alerts</h2>
-    <div class="trap-box">
-        {% for trap in data.traps %}
-        <div class="trap-item">
-            ❌ {{ trap.wrong }} &nbsp; ➡️ &nbsp; ✅ <strong>{{ trap.right }}</strong>
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 3: CONSOLIDATED REFERENCE TABLES
+         ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- Numbers -->
+    {% if data.consolidated_numbers %}
+    <div class="frame numbers-frame no-break">
+        <div class="frame-header">
+            <span>🔢</span>
+            <span>{{ data.consolidated_numbers.title or 'ALL NUMBERS - QUICK REFERENCE' }}</span>
         </div>
-        {% endfor %}
+        <div class="frame-content">
+            {% if data.consolidated_numbers.categories and data.consolidated_numbers.categories is iterable and data.consolidated_numbers.categories is not string %}
+            {% for category in data.consolidated_numbers.categories %}
+            <div class="numbers-category">
+                <div class="numbers-category-title">{{ category.category_name }}</div>
+                {% if category.items and category.items is iterable and category.items is not string %}
+                {% for item in category.items %}
+                <div class="number-item">
+                    <span class="param">{{ item.parameter }}</span>
+                    <span class="val">{{ item.value }}{% if item.yield_rating and item.yield_rating > 0 %} {% for i in range(item.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+            
+            {% if data.consolidated_numbers.number_patterns and data.consolidated_numbers.number_patterns is iterable and data.consolidated_numbers.number_patterns is not string %}
+            <div class="number-patterns">
+                <div class="number-patterns-title">💡 NUMBER PATTERNS</div>
+                {% for pattern in data.consolidated_numbers.number_patterns %}
+                <div class="pattern-item">
+                    <span class="pattern">{{ pattern.pattern }}</span>
+                    <span>= {{ pattern.represents }}{% if pattern.yield_rating and pattern.yield_rating > 0 %} {% for i in range(pattern.yield_rating) %}⭐{% endfor %}{% endif %}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
     </div>
     {% endif %}
-
-    {% if data.qa_list %}
-    <h2>🎯 Self-Test</h2>
-    <table class="qa-table">
-        <thead>
-            <tr><th style="width: 60%;">❓ Question</th><th>✅ Answer</th></tr>
-        </thead>
-        <tbody>
-            {% for qa in data.qa_list %}
-            <tr>
-                <td>{{ qa.question }}</td>
-                <td class="answer">{{ qa.answer }}</td>
-            </tr>
+    
+    <!-- Mnemonics -->
+    {% if data.consolidated_mnemonics %}
+    <div class="frame mnemonics-frame no-break">
+        <div class="frame-header">
+            <span>🎯</span>
+            <span>{{ data.consolidated_mnemonics.title or 'ALL MNEMONICS - QUICK REFERENCE' }}</span>
+        </div>
+        <div class="frame-content">
+            {% if data.consolidated_mnemonics.categories and data.consolidated_mnemonics.categories is iterable and data.consolidated_mnemonics.categories is not string %}
+            {% for category in data.consolidated_mnemonics.categories %}
+            <div class="mnemonic-category">
+                <div class="mnemonic-category-title">
+                    <span>{{ category.emoji or '📚' }}</span>
+                    <span>{{ category.category_name }}</span>
+                </div>
+                {% if category.mnemonics and category.mnemonics is iterable and category.mnemonics is not string %}
+                {% for m in category.mnemonics %}
+                <div class="mnemonic-item">
+                    <span class="key">"{{ m.mnemonic }}"</span>
+                    <span class="exp">→ {{ m.expansion }}</span>
+                    {% if m.for_what %}<span class="for-what">{{ m.for_what }}</span>{% endif %}
+                    {% if m.yield_rating and m.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(m.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                {% endfor %}
+                {% endif %}
+            </div>
             {% endfor %}
-        </tbody>
-    </table>
+            {% endif %}
+        </div>
+    </div>
     {% endif %}
-
+    
+    <!-- Comparisons -->
+    {% if data.consolidated_comparisons and data.consolidated_comparisons.comparisons %}
+    <div class="frame comparisons-frame">
+        <div class="frame-header">
+            <span>⚔️</span>
+            <span>{{ data.consolidated_comparisons.title or 'KEY COMPARISONS - DIFFERENTIATORS ONLY' }}</span>
+        </div>
+        <div class="frame-content">
+            {% if data.consolidated_comparisons.comparisons is iterable and data.consolidated_comparisons.comparisons is not string %}
+            {% for comp in data.consolidated_comparisons.comparisons %}
+            <div class="comparison-item no-break">
+                <div class="comparison-title">
+                    <span>⚔️ {{ comp.title }}</span>
+                    {% if comp.yield_rating and comp.yield_rating > 0 %}
+                    <span class="yield-stars">{% for i in range(comp.yield_rating) %}⭐{% endfor %}</span>
+                    {% endif %}
+                </div>
+                <div class="comparison-body">
+                    {% if comp.concept_a %}
+                    <div class="comparison-row concept-a">
+                        <span class="concept-name">{{ comp.concept_a.name }}:</span>
+                        <span class="points">
+                            {% if comp.concept_a.key_points and comp.concept_a.key_points is iterable and comp.concept_a.key_points is not string %}
+                            {{ comp.concept_a.key_points | join(' | ') }}
+                            {% endif %}
+                        </span>
+                    </div>
+                    {% endif %}
+                    {% if comp.concept_b %}
+                    <div class="comparison-row concept-b">
+                        <span class="concept-name">{{ comp.concept_b.name }}:</span>
+                        <span class="points">
+                            {% if comp.concept_b.key_points and comp.concept_b.key_points is iterable and comp.concept_b.key_points is not string %}
+                            {{ comp.concept_b.key_points | join(' | ') }}
+                            {% endif %}
+                            {% if comp.concept_b.yield_rating and comp.concept_b.yield_rating > 0 %}
+                            {% for i in range(comp.concept_b.yield_rating) %}⭐{% endfor %}
+                            {% endif %}
+                        </span>
+                    </div>
+                    {% endif %}
+                    {% if comp.key_difference %}
+                    <div class="comparison-key">{{ comp.key_difference }}</div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 4: MLI SUMMARY + MOST IMPORTANT POINTS
+         ═══════════════════════════════════════════════════════════════ -->
+    
+    <!-- MLI Summary -->
+    {% if data.mli_summary %}
+    <div class="frame mli-frame no-break">
+        <div class="frame-header">
+            <span>⚖️</span>
+            <span>{{ data.mli_summary.title or 'MLI SUMMARY - WHAT EACH FINDING TELLS US' }}</span>
+        </div>
+        <div class="frame-content">
+            {% if data.mli_summary.findings and data.mli_summary.findings is iterable and data.mli_summary.findings is not string %}
+            {% for finding in data.mli_summary.findings %}
+            <div class="mli-item">
+                <span class="finding">{{ finding.finding }}</span>
+                <span class="arrow">→</span>
+                <span class="tells-us">
+                    {% if finding.tells_us and finding.tells_us is iterable and finding.tells_us is not string %}
+                    {{ finding.tells_us | join(' | ') }}
+                    {% elif finding.tells_us %}
+                    {{ finding.tells_us }}
+                    {% endif %}
+                    {% if finding.yield_rating and finding.yield_rating > 0 %}
+                    {% for i in range(finding.yield_rating) %}⭐{% endfor %}
+                    {% endif %}
+                </span>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- Most Important Points (new - replaces Trap Alerts) -->
+    {% if data.important_points %}
+    <div class="frame important-frame no-break">
+        <div class="frame-header">
+            <span>🎯</span>
+            <span>{{ data.important_points.title or 'MOST IMPORTANT POINTS' }} ({{ data.important_points.total_count or 0 }} key facts)</span>
+        </div>
+        <div class="frame-content">
+            {% if data.important_points.points and data.important_points.points is iterable and data.important_points.points is not string %}
+            {% for point in data.important_points.points %}
+            <div class="imp-point-item priority-{{ point.priority or 'important' }}">
+                <span class="point-num">{{ loop.index }}</span>
+                <span class="point-text">{{ point.text }}</span>
+                {% if point.yield_rating and point.yield_rating > 0 %}
+                <span class="point-stars">{% for i in range(point.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- BACKWARD COMPAT: Old trap_alerts format → render as important points -->
+    {% if data.trap_alerts and not data.important_points %}
+    <div class="frame important-frame no-break">
+        <div class="frame-header">
+            <span>🎯</span>
+            <span>MOST IMPORTANT POINTS ({{ data.trap_alerts.total_count or 0 }} key facts)</span>
+        </div>
+        <div class="frame-content">
+            {% if data.trap_alerts.traps and data.trap_alerts.traps is iterable and data.trap_alerts.traps is not string %}
+            {% for trap in data.trap_alerts.traps %}
+            <div class="imp-point-item {% if trap.yield_rating and trap.yield_rating >= 2 %}priority-critical{% else %}priority-important{% endif %}">
+                <span class="point-num">{{ loop.index }}</span>
+                <span class="point-text">{{ trap.right }}</span>
+                {% if trap.yield_rating and trap.yield_rating > 0 %}
+                <span class="point-stars">{% for i in range(trap.yield_rating) %}⭐{% endfor %}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 5: RAPID FIRE Q&A
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.rapid_fire_qa %}
+    <div class="frame qa-frame">
+        <div class="frame-header">
+            <span>🎯</span>
+            <span>{{ data.rapid_fire_qa.title or 'RAPID FIRE Q&A - TEST YOURSELF!' }}</span>
+            <span style="font-size:9pt;opacity:0.9;">({{ data.rapid_fire_qa.total_questions or 0 }} Questions)</span>
+        </div>
+        <div class="qa-instructions">
+            💡 {{ data.rapid_fire_qa.instructions or 'Cover the ANSWER column. 5 seconds per question. GO!' }}
+        </div>
+        <div class="frame-content">
+            {% if data.rapid_fire_qa.categories and data.rapid_fire_qa.categories is iterable and data.rapid_fire_qa.categories is not string %}
+            {% for category in data.rapid_fire_qa.categories %}
+            {% if category.questions and category.questions is iterable and category.questions is not string and category.questions|length > 0 %}
+            <div class="qa-category">
+                <div class="qa-category-title">
+                    <span>{{ category.emoji or '📚' }}</span>
+                    <span>{{ category.category_name }}</span>
+                </div>
+                <table class="qa-table">
+                    <thead>
+                        <tr>
+                            <th>❓ QUESTION</th>
+                            <th>✅ ANSWER</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for q in category.questions %}
+                        <tr class="{% if q.yield_rating == 1 %}yield-star{% elif q.yield_rating == 2 %}yield-2{% elif q.yield_rating == 3 %}yield-3{% endif %}">
+                            <td>{{ q.question }}</td>
+                            <td>{{ q.answer }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+            {% endfor %}
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- ═══════════════════════════════════════════════════════════════
+         FRAME 6: COMPLETION FOOTER
+         ═══════════════════════════════════════════════════════════════ -->
+    {% if data.completion_footer %}
+    <div class="completion-footer">
+        <h2>{{ data.completion_footer.title or 'REVISION COMPLETE!' }}</h2>
+        
+        {% if data.completion_footer.stats %}
+        <div class="completion-stats">
+            <div class="stat-item">
+                <span>⏱️</span>
+                <span>{{ data.completion_footer.stats.total_revision_time or '~5-8 minutes' }}</span>
+            </div>
+            <div class="stat-item">
+                <span>📦</span>
+                <span class="num">{{ data.completion_footer.stats.rapid_blocks_covered or 0 }}</span>
+                <span>Blocks</span>
+            </div>
+            <div class="stat-item">
+                <span>🔢</span>
+                <span class="num">{{ data.completion_footer.stats.numbers_reviewed or 0 }}</span>
+                <span>Numbers</span>
+            </div>
+            <div class="stat-item">
+                <span>🎯</span>
+                <span class="num">{{ data.completion_footer.stats.mnemonics_reinforced or 0 }}</span>
+                <span>Mnemonics</span>
+            </div>
+            <div class="stat-item">
+                <span>❓</span>
+                <span class="num">{{ data.completion_footer.stats.qa_questions or 0 }}</span>
+                <span>Q&A</span>
+            </div>
+        </div>
+        {% endif %}
+        
+        <div class="completion-next">
+            <div class="label">🎯 NEXT STEP:</div>
+            <div class="action">{{ data.completion_footer.next_step or 'Practice MCQs to test application!' }}</div>
+        </div>
+        
+        <div class="completion-motivation">
+            💪 {{ data.completion_footer.motivation or "You've got this! Go crush that exam!" }}
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- Footer branding -->
+    <div style="text-align:center;padding:15px;color:#94a3b8;font-size:8pt;margin-top:20px;border-top:1px solid #e2e8f0;">
+        <span style="font-weight:700;color:#f59e0b;">MedAscend</span> Revise Mode | 5x Compression | Zero Content Loss
+    </div>
 </body>
 </html>

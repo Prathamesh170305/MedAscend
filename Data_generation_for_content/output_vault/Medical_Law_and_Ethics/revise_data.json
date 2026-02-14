@@ -1,0 +1,1889 @@
+{
+    "header": {
+        "topic_name": "MEDICAL LAW AND ETHICS"
+    },
+    "quick_definitions": {
+        "title": "QUICK DEFINITIONS",
+        "definitions": [
+            {
+                "term": "Medical Ethics",
+                "definition": "Voluntarily self-imposed code of conduct by medical profession, formulated by Medical Councils and WMA",
+                "synonyms": [
+                    "Code of Conduct",
+                    "Professional Ethics"
+                ],
+                "yield_rating": 1
+            },
+            {
+                "term": "Serious Professional Misconduct",
+                "definition": "Conduct reasonably regarded as disgraceful or dishonourable by professional men of good repute; involves abuse of professional position",
+                "synonyms": [
+                    "Professional Misconduct"
+                ],
+                "yield_rating": 2
+            },
+            {
+                "term": "Professional Secrecy",
+                "definition": "Implied contract term; obligation to keep secret all that doctor knows about patient in professional work",
+                "synonyms": [
+                    "Confidentiality",
+                    "Doctor-Patient Privilege"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "term": "Privileged Communication",
+                "definition": "Statement made bonafide by doctor to authority due to duty to protect community/State interests",
+                "synonyms": [
+                    "Exceptions to Secrecy"
+                ],
+                "yield_rating": 2
+            },
+            {
+                "term": "Duty",
+                "definition": "Obligation to diagnose and manage appropriately so patient not exposed to unreasonable risk of injury",
+                "synonyms": [
+                    "Professional Obligation"
+                ],
+                "yield_rating": 2
+            }
+        ],
+        "types_classification": {
+            "label": "THREE MAJOR ACTS",
+            "items": [
+                "Indian Medical Degrees Act 1916",
+                "Indian Medical Council Act 1956",
+                "Geneva Convention Act 1960"
+            ]
+        }
+    },
+    "rapid_blocks": [
+        {
+            "block_number": 1,
+            "concept_name": "INDIAN MEDICAL COUNCIL (IMC) - COMPOSITION",
+            "emoji": "\ud83c\udfdb\ufe0f",
+            "definition": {
+                "text": "Central body regulating medical education and practice in India",
+                "synonyms": [
+                    "MCI",
+                    "Medical Council of India"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "Members from each STATE",
+                    "value": "ONE (nominated by Central Govt in consultation with State Govt)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Members from each UNIVERSITY",
+                    "value": "ONE (elected by Senate/Court from medical faculty)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Members from each STATE with Register",
+                    "value": "ONE (elected by registered persons)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Members elected from State Medical Registers",
+                    "value": "SEVEN",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Members nominated by Central Government",
+                    "value": "EIGHT",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Term of office",
+                    "value": "5 YEARS for all members",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Executive Committee",
+                    "value": "President + Vice-President + 7-10 members",
+                    "yield_rating": 1
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "ONE SEVEN EIGHT",
+                    "expansion": "ONE per state, ONE per university, ONE per state register, SEVEN elected, EIGHT nominated",
+                    "for_what": "Composition of IMC",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "IMC has ONE member from each state, nominated by Central Govt in consultation with State Govt"
+        },
+        {
+            "block_number": 2,
+            "concept_name": "IMC FUNCTIONS",
+            "emoji": "\u2699\ufe0f",
+            "key_facts": [
+                {
+                    "fact": "Medical Register",
+                    "value": "Maintains Indian Medical Register from all State Registers; removal from State = removal from Indian",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Education Standards",
+                    "value": "Prescribes UG/PG standards; prior approval for new colleges/seats/PG courses; appoints Medical Inspectors",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Recognition of Foreign Qualifications",
+                    "value": "Can recognise on reciprocal basis; Indian nationals with unrecognised degrees can apply",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Appeal Handling",
+                    "value": "Hears appeals after State Council decisions; appeal within 30 DAYS; Central Govt decision binding",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Warning Notice",
+                    "value": "Issues list of serious professional misconduct offences; prescribes Code of Ethics",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Medical Inspectors Power",
+                    "value": "NO POWER to interfere with training/examination conduct (observers only)",
+                    "yield_rating": 3
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "MERAW",
+                    "expansion": "Medical register, Education standards, Recognition of foreign qualifications, Appeal handling, Warning notices",
+                    "for_what": "Five main functions of IMC",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Medical Inspectors have NO POWER to interfere with conduct of training or examination"
+        },
+        {
+            "block_number": 3,
+            "concept_name": "IMC SCHEDULES",
+            "emoji": "\ud83d\udccb",
+            "key_facts": [
+                {
+                    "fact": "First Schedule",
+                    "value": "Recognised medical qualifications granted by universities IN INDIA",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Second Schedule",
+                    "value": "Recognised qualifications granted OUTSIDE INDIA",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Third Schedule Part I",
+                    "value": "Indian qualifications NOT in First Schedule (can apply)",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "Third Schedule Part II",
+                    "value": "Foreign qualifications NOT in Second Schedule (can apply)",
+                    "yield_rating": 1
+                }
+            ],
+            "important_point": "First & Second Schedules = Recognised qualifications; Third Schedule = Not yet recognised but can apply"
+        },
+        {
+            "block_number": 4,
+            "concept_name": "STATE MEDICAL COUNCILS - REGISTRATION",
+            "emoji": "\ud83c\udfe2",
+            "key_facts": [
+                {
+                    "fact": "Medical Register Contents",
+                    "value": "Name, Residence, Qualifications, Date of each qualification (NRQD)",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "Provisional Registration",
+                    "value": "Given to person who passed exam but undergoing training before qualification granted",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Medical Records Maintenance",
+                    "value": "Indoor patient records for 3 YEARS; provide within 72 HOURS when requested",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Registration Number Display",
+                    "value": "Must display on clinic, prescriptions, certificates",
+                    "yield_rating": 2
+                }
+            ],
+            "important_point": "Medical records of indoor patients must be maintained for 3 YEARS and provided within 72 HOURS when requested"
+        },
+        {
+            "block_number": 5,
+            "concept_name": "DECLARATION OF GENEVA",
+            "emoji": "\ud83d\udcdc",
+            "definition": {
+                "text": "Modern version of Hippocratic Oath; given at registration; contains 11 pledges",
+                "synonyms": [
+                    "Geneva Declaration",
+                    "Modern Hippocratic Oath"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "Adopted",
+                    "value": "World Medical Association, Geneva, September 1948 (amended 1983, 2006)",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "Total Pledges",
+                    "value": "11 pledges",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "Pledge 4",
+                    "value": "Health of patient will be FIRST consideration",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Pledge 5",
+                    "value": "Respect secrets confided EVEN AFTER PATIENT HAS DIED",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Pledge 8",
+                    "value": "NO DISCRIMINATION based on age, disease, disability, creed, ethnic origin, gender, nationality, political affiliation, race, sexual orientation, social standing",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Professional secrecy continues EVEN AFTER PATIENT HAS DIED (Declaration of Geneva Point 5)"
+        },
+        {
+            "block_number": 6,
+            "concept_name": "PENAL ERASURE FROM REGISTER",
+            "emoji": "\u274c",
+            "definition": {
+                "text": "Removal of name from Medical Register for serious professional misconduct",
+                "synonyms": [
+                    "Professional Death Sentence"
+                ]
+            },
+            "factors": {
+                "early": {
+                    "mnemonic": "DEF",
+                    "expansion": "Death, Error/fraud, Fault (misconduct)",
+                    "items": [
+                        "Death of registered practitioner",
+                        "Entries made in error or as result of fraud",
+                        "PENAL ERASURE - Serious professional misconduct"
+                    ]
+                }
+            },
+            "key_facts": [
+                {
+                    "fact": "Effect",
+                    "value": "Deprives ALL privileges of registered practitioner; cannot practice legally; cannot issue certificates",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Called",
+                    "value": "Professional Death Sentence",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Publication",
+                    "value": "Must be widely published in local press and medical publications",
+                    "yield_rating": 1
+                }
+            ],
+            "important_point": "Penal erasure deprives practitioner of ALL privileges of registered practitioner"
+        },
+        {
+            "block_number": 7,
+            "concept_name": "DISCIPLINARY PROCEEDINGS FLOW",
+            "emoji": "\u2696\ufe0f",
+            "mechanism": {
+                "chain": "Information/Complaint \u2192 Registrar \u2192 Sub-committee \u2192 Prima facie assessment \u2192 Notice to practitioner \u2192 Hearing \u2192 Vote on charge \u2192 Vote on punishment \u2192 Removal/Warning",
+                "mnemonic": "RSPIN-HVV"
+            },
+            "key_facts": [
+                {
+                    "fact": "Prima facie case",
+                    "value": "If NO \u2192 Complainant informed; If YES \u2192 Notice issued",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Hearing requirement",
+                    "value": "Both complainant and practitioner must be present; evidence recorded",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Two votes",
+                    "value": "First on whether charge proved; Second on whether to remove or warn",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Council powers",
+                    "value": "Same as Civil Courts under CPC 1908; enquiries = JUDICIAL PROCEEDINGS (S.193, 219, 228 IPC)",
+                    "yield_rating": 3
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "RSPIN-HVV",
+                    "expansion": "Registrar, Sub-committee, Prima facie, Issue notice, Hearing, Vote on charge, Vote on punishment",
+                    "for_what": "Judicial procedure of State Medical Council",
+                    "yield_rating": 2
+                }
+            ],
+            "important_point": "State Medical Council has same powers as Civil Courts; all enquiries are JUDICIAL PROCEEDINGS"
+        },
+        {
+            "block_number": 8,
+            "concept_name": "WARNING NOTICE - THE 6 A's",
+            "emoji": "\ud83d\udd34",
+            "definition": {
+                "text": "List of examples of serious professional misconduct; NOT exhaustive; published by MCI and State Councils",
+                "synonyms": [
+                    "Code of Medical Ethics",
+                    "Misconduct List"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "Total offences",
+                    "value": "23 offences listed",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "ADULTERY",
+                    "value": "Arising out of professional relationship; abuse of professional position with patient",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "ADVERTISING",
+                    "value": "Improper advertising, large signboards, soliciting patients",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "ABORTION",
+                    "value": "Unlawful abortion without medical/surgical/psychological indication",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "ASSOCIATION",
+                    "value": "With unqualified persons; issuing certificates to unqualified; employing touts",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "ADDICTION",
+                    "value": "Drug addiction affecting practice",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "ALCOHOL",
+                    "value": "Drunk and disorderly interfering with practice",
+                    "yield_rating": 3
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "6 A's",
+                    "expansion": "Adultery, Advertising, Abortion, Association, Addiction, Alcohol",
+                    "for_what": "Most important offences in Warning Notice",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "The 6 A's of misconduct: Adultery, Advertising, Abortion, Association, Addiction, Alcohol"
+        },
+        {
+            "block_number": 9,
+            "concept_name": "KEY WARNING NOTICE OFFENCES",
+            "emoji": "\u26a0\ufe0f",
+            "key_facts": [
+                {
+                    "fact": "Medical records",
+                    "value": "Indoor patients 3 YEARS; provide within 72 HOURS when requested",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Registration number",
+                    "value": "Must display on clinic, prescriptions, certificates",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Sex determination",
+                    "value": "Test with intent to terminate female foetus (female foeticide) - PROHIBITED",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "False certificates",
+                    "value": "Issuing false/misleading/improper certificates (sickness, insurance, passport, attendance, public services)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Sterility operation consent",
+                    "value": "BOTH husband AND wife consent required",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "IVF/AI consent",
+                    "value": "THREE written consents: patient + spouse + donor",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Signboard content",
+                    "value": "Only: name, qualifications, titles, speciality, registration number, State Council name",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Professional secrecy exceptions",
+                    "value": "Court order, serious risk to specific person/community, notifiable diseases",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Claiming specialist",
+                    "value": "Without special qualification in that branch - PROHIBITED",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Using touts",
+                    "value": "For procuring patients - PROHIBITED",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Consent of BOTH husband and wife required for operation resulting in sterility"
+        },
+        {
+            "block_number": 10,
+            "concept_name": "RED CROSS EMBLEM",
+            "emoji": "\ud83d\udeab",
+            "key_facts": [
+                {
+                    "fact": "What it is",
+                    "value": "Distinctive sign of army medical services (protective sign in war)",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "Who can use",
+                    "value": "Army formations, national Red Cross Societies, recognised relief societies assisting army",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Legal provision",
+                    "value": "Geneva Convention Act 1960, S.12 - prohibits use without Government approval",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Penalty",
+                    "value": "S.13 - Fine up to Rs. 500 + forfeiture of goods",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Medical practitioners",
+                    "value": "Use PROHIBITED (only Army Medical Corps and Red Cross Society)",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Red Cross emblem unauthorised use: Fine up to Rs. 500 + forfeiture of goods (S.13, Geneva Convention Act 1960)"
+        },
+        {
+            "block_number": 11,
+            "concept_name": "DUTY - WHEN IT ARISES",
+            "emoji": "\ud83d\udd14",
+            "definition": {
+                "text": "Obligation to diagnose and manage appropriately so patient not exposed to unreasonable risk",
+                "synonyms": [
+                    "Professional Obligation",
+                    "Doctor's Duty"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "Duty arises by",
+                    "value": "Examining for illness/trauma, Accepting patient onto list, Giving advice over telephone",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "No advice over phone",
+                    "value": "No duty arises (Exception: acute emergency life-saving instructions)",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Hospital duty",
+                    "value": "Arises once patient admitted; A&E units owe general duty",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Doctor does NOT guarantee",
+                    "value": "Cure or assured improvement",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Diagnostic error",
+                    "value": "Mistake in diagnosis alone NOT negligence (unless due to lack of care)",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Doctor does NOT guarantee cure; diagnostic error alone is NOT negligence"
+        },
+        {
+            "block_number": 12,
+            "concept_name": "DUTY TO ATTEND & WITHDRAW",
+            "emoji": "\ud83d\udc68\u200d\u2695\ufe0f",
+            "key_facts": [
+                {
+                    "fact": "Can withdraw after",
+                    "value": "Giving reasonable notice OR when asked by patient",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "7 valid reasons to withdraw",
+                    "value": "Doctor sick, Patient malingering, Other remedies used, Instructions ignored, Financial obligations not fulfilled, Another practitioner attending, Patient using intoxicants/poisons",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Police cases",
+                    "value": "May give first aid/advice but NO doctor-patient relationship established",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Right to refuse",
+                    "value": "May arbitrarily refuse even if no other physician available (BUT Code of Ethics requires treating emergencies)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "No compulsion",
+                    "value": "No law to compel doctor to attend except during military necessity",
+                    "yield_rating": 2
+                }
+            ],
+            "important_point": "Doctor can withdraw after reasonable notice or when asked; 7 valid reasons exist"
+        },
+        {
+            "block_number": 13,
+            "concept_name": "DUTY TO WARN & CONTROL",
+            "emoji": "\u26a0\ufe0f",
+            "key_facts": [
+                {
+                    "fact": "Warn of drug dangers",
+                    "value": "Known/reasonably foreseeable dangerous effects of drug/device",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Functional impairment",
+                    "value": "If drug affects driving/operating machinery, explain danger to patient/family/employer/authorities",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Medical condition risk",
+                    "value": "If condition may impair control of activities, warn patient/family/employer/authorities",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Reasonable foreseeability",
+                    "value": "Doctor may be liable for injury to others caused by patient due to failure to advise (e.g., epileptic driving)",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Infectious disease",
+                    "value": "Warn patient + third parties in close contact + proper authorities",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Doctor must warn of drug dangers and functional impairment; liable for foreseeable injury to others"
+        },
+        {
+            "block_number": 14,
+            "concept_name": "DUTY TO NOTIFY & REGARDING POISONS",
+            "emoji": "\ud83d\udce2",
+            "key_facts": [
+                {
+                    "fact": "Must notify",
+                    "value": "Communicable diseases, births, deaths to Public Health authorities",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Communicable diseases",
+                    "value": "Smallpox, Chickenpox, Cholera, Plague, Typhoid, Measles, Diphtheria, Yellow fever, Food poisoning",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Poisoning case duty",
+                    "value": "Give immediate treatment + Assist police in determining if accidental/suicidal/homicidal",
+                    "yield_rating": 3
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "SCCP-TMDY-F",
+                    "expansion": "Smallpox, Chickenpox, Cholera, Plague, Typhoid, Measles, Diphtheria, Yellow fever, Food poisoning",
+                    "for_what": "Communicable diseases to notify",
+                    "yield_rating": 2
+                }
+            ],
+            "important_point": "Must notify communicable diseases to Public Health authorities"
+        },
+        {
+            "block_number": 15,
+            "concept_name": "DUTY REGARDING OPERATIONS",
+            "emoji": "\ud83d\udd2a",
+            "key_facts": [
+                {
+                    "fact": "Explain & consent",
+                    "value": "Explain nature and extent; take consent",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Avoid mistakes",
+                    "value": "Wrong patient, wrong limb",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Cannot delegate",
+                    "value": "Must not delegate operation duty to another",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Swab count",
+                    "value": "Make sure all swabs, instruments put in are removed",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Inform of risks",
+                    "value": "If treatment/operation carries special risks, inform patient and obtain consent",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Material risk",
+                    "value": "Particular inherent risk that would be significant factor in person's decision to accept/reject treatment",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Must explain operation, take consent, avoid mistakes, ensure swab count, inform of material risks"
+        },
+        {
+            "block_number": 16,
+            "concept_name": "DUTY REGARDING CONSULTATION",
+            "emoji": "\ud83d\udc65",
+            "key_facts": [
+                {
+                    "fact": "11 conditions for consultation",
+                    "value": "Patient requests, Emergency, Case obscure/serious turn, Quality enhancement, Operation with danger to life, Operation affecting vitality/intellectual/generative functions, Criminal assault injuries, Mutilating operation on unborn, Homicidal poisoning, Therapeutic abortion, Criminal abortion treatment",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Negligent choice doctrine",
+                    "value": "Referring physician liable if consultant incompetent or had reputation as errant physician",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "X-ray duty",
+                    "value": "All accident cases (unless very minor) should be X-rayed",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Referring physician may be liable under 'negligent choice' doctrine if consultant incompetent"
+        },
+        {
+            "block_number": 17,
+            "concept_name": "CRIMINAL MATTERS RESPONSIBILITY",
+            "emoji": "\ud83d\udea8",
+            "key_facts": [
+                {
+                    "fact": "S.39 CrPC + S.176 IPC",
+                    "value": "Doctor aware of serious crimes (murder, dacoity, waging war, helping escape) legally bound to report to nearest Magistrate/police",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "S.202 IPC",
+                    "value": "Intentionally omitting to inform police of offence = imprisonment up to 6 MONTHS",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Suicide attempt",
+                    "value": "NOT legally bound to report; but if person dies, must inform police",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Emergency duty",
+                    "value": "Moral, ethical, humanitarian duty to save life; obliged to give medical aid in medico-legal injury cases",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "S.39 CrPC: Doctor aware of serious crimes legally bound to report to Magistrate/police"
+        },
+        {
+            "block_number": 18,
+            "concept_name": "PATIENT RIGHTS",
+            "emoji": "\u2705",
+            "key_facts": [
+                {
+                    "fact": "Total rights",
+                    "value": "15 rights of every patient",
+                    "yield_rating": 1
+                },
+                {
+                    "fact": "ACCESS",
+                    "value": "To health care regardless of age/sex/religion/economic/social status; to emergency services",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "CONFIDENTIALITY",
+                    "value": "All information kept confidential",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "INFORMATION",
+                    "value": "Receive full information about diagnosis, investigation, treatment plans, alternatives",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "REFUSAL",
+                    "value": "Right to consent or refuse any specific or all measures",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "RECORDS",
+                    "value": "Access to records and demand summary/details",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "COMPENSATION",
+                    "value": "Obtain compensation for medical injuries/negligence",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "Patient has 15 rights including access, confidentiality, information, refusal, records, compensation"
+        },
+        {
+            "block_number": 19,
+            "concept_name": "THERAPEUTIC vs FORMAL RELATIONSHIP",
+            "emoji": "\ud83d\udd17",
+            "key_facts": [
+                {
+                    "fact": "Therapeutic",
+                    "value": "Doctor treating patient for illness; full duty of care",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Formal",
+                    "value": "Third party refers for impartial examination; NOT under obligation to provide information to patient",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Formal examples",
+                    "value": "Pre-employment, insurance, yearly check-ups, rape cases, crime victims, intimate body searches, medicolegal cases, psychiatric cases referred by Courts/police",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Doctor can refuse in 15 situations",
+                    "value": "Beyond hours, not specialty, unwell, consumed alcohol, defaulting payment, non-cooperative/violent, malingerer, refuses consent, demanding specific drugs, rejecting low-cost remedies, night security concerns, unaccompanied minor/female, new patient if not only doctor",
+                    "yield_rating": 1
+                }
+            ],
+            "important_point": "Therapeutic = Treat patient with full duty; Formal = Examine for third party, no obligation to inform patient"
+        },
+        {
+            "block_number": 20,
+            "concept_name": "PROFESSIONAL SECRECY",
+            "emoji": "\ud83d\udd10",
+            "definition": {
+                "text": "Implied contract term; obligation to keep secret all that doctor knows about patient in professional work",
+                "synonyms": [
+                    "Confidentiality",
+                    "Doctor-Patient Privilege"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "Rationale",
+                    "value": "Without confidentiality, patients won't reveal everything, leading to deficient clinical history",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Legal consequence",
+                    "value": "Patient can sue for damages if disclosure voluntary, results in harm, not in public interest",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "Major patient",
+                    "value": "Cannot disclose to parents/relatives without consent even if they pay fees",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Minor/Insane",
+                    "value": "Guardians/parents should be informed",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Husband-wife",
+                    "value": "Facts about one must not be disclosed to other without consent",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Undertrial prisoner",
+                    "value": "Has right not to permit disclosure; Convicted prisoner has no such right",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "Sex determination",
+                    "value": "Sex of unborn detected during ultrasonography should not be disclosed (PNDT Act)",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "If patient is major, cannot disclose to parents/relatives without consent even if they pay fees"
+        },
+        {
+            "block_number": 21,
+            "concept_name": "PRIVILEGED COMMUNICATION - EXCEPTIONS",
+            "emoji": "\ud83e\udd1d",
+            "definition": {
+                "text": "Statement made bonafide by doctor to authority due to duty to protect community/State interests",
+                "synonyms": [
+                    "Exceptions to Secrecy"
+                ]
+            },
+            "key_facts": [
+                {
+                    "fact": "INFECTIOUS DISEASES",
+                    "value": "If patient (cook, waiter, food-handler, teacher, nurse) refuses to leave job, inform employer",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "VENEREAL DISEASES",
+                    "value": "If person with syphilis about to marry/use pool/stay in hostel refuses advice, inform woman/parents/authorities/warden",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "EMPLOYEES",
+                    "value": "If driver/officer has epilepsy/high BP/alcoholism/drug addiction/colour blindness, persuade to change; if fails, inform employer",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "NOTIFIABLE DISEASES",
+                    "value": "Statutory duty to notify births, deaths, infectious diseases to Public Health authorities",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "SUSPECTED CRIME",
+                    "value": "S.39 CrPC: Aware of serious crime must inform Magistrate/police; gunshot/stab wounds from criminal assault must inform police",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "COURTS OF LAW",
+                    "value": "Doctor cannot claim privilege if facts relevant; S.126, 129 IEA: Lawyer can claim privilege, doctor cannot",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "OWN INTEREST",
+                    "value": "In civil/criminal suits by patient against doctor, evidence about patient's condition may be given",
+                    "yield_rating": 2
+                },
+                {
+                    "fact": "PATIENT'S INTEREST",
+                    "value": "May disclose to others so patient properly treated; warn parents/guardians of melancholia, suicidal tendencies",
+                    "yield_rating": 3
+                },
+                {
+                    "fact": "SUITS",
+                    "value": "Physician employed by opposite party to examine patient who filed negligence suit - no privilege (no relationship)",
+                    "yield_rating": 1
+                }
+            ],
+            "mnemonics": [
+                {
+                    "mnemonic": "I VENS COPS",
+                    "expansion": "Infectious diseases, VD, Employees, Notifiable diseases, Suspected crime, Courts, Own interest, Patient's interest, Suits",
+                    "for_what": "9 exceptions to professional secrecy",
+                    "yield_rating": 3
+                }
+            ],
+            "important_point": "9 exceptions to professional secrecy: I VENS COPS"
+        }
+    ],
+    "consolidated_numbers": {
+        "title": "ALL NUMBERS - QUICK REFERENCE",
+        "categories": [
+            {
+                "category_name": "ACTS & YEARS",
+                "items": [
+                    {
+                        "parameter": "Indian Medical Degrees Act",
+                        "value": "1916",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Indian Medical Council Act",
+                        "value": "1956",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Geneva Convention Act",
+                        "value": "1960",
+                        "yield_rating": 2
+                    },
+                    {
+                        "parameter": "Declaration of Geneva adopted",
+                        "value": "September 1948 (amended 1983, 2006)",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "International Code of Medical Ethics",
+                        "value": "October 1948, London",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "Geneva Conventions",
+                        "value": "1949 (4 conventions)",
+                        "yield_rating": 1
+                    }
+                ]
+            },
+            {
+                "category_name": "IMC COMPOSITION",
+                "items": [
+                    {
+                        "parameter": "Members from each State",
+                        "value": "ONE (nominated by Central Govt)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members from each University",
+                        "value": "ONE (elected)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members from State Medical Register",
+                        "value": "ONE (elected)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members elected from State Registers",
+                        "value": "SEVEN",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Members nominated by Central Govt",
+                        "value": "EIGHT",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Term of office",
+                        "value": "5 YEARS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Executive Committee",
+                        "value": "President + VP + 7-10 members",
+                        "yield_rating": 1
+                    }
+                ]
+            },
+            {
+                "category_name": "TIME LIMITS & RECORDS",
+                "items": [
+                    {
+                        "parameter": "Appeal to Central Govt after State Council decision",
+                        "value": "Within 30 DAYS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Medical records maintenance",
+                        "value": "3 YEARS (indoor patients)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Medical records provision",
+                        "value": "Within 72 HOURS when requested",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "WARNING NOTICE",
+                "items": [
+                    {
+                        "parameter": "Total offences in Warning Notice",
+                        "value": "23 offences",
+                        "yield_rating": 2
+                    },
+                    {
+                        "parameter": "Most important offences",
+                        "value": "6 A's (Adultery, Advertising, Abortion, Association, Addiction, Alcohol)",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "DECLARATION OF GENEVA",
+                "items": [
+                    {
+                        "parameter": "Number of pledges",
+                        "value": "11 pledges",
+                        "yield_rating": 1
+                    }
+                ]
+            },
+            {
+                "category_name": "PENALTIES",
+                "items": [
+                    {
+                        "parameter": "Red Cross emblem unauthorised use (S.13)",
+                        "value": "Fine up to Rs. 500 + forfeiture",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "S.304A IPC (death by rash/negligent act)",
+                        "value": "Imprisonment up to 2 YEARS, or fine, or both",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "S.202 IPC (omitting to inform police)",
+                        "value": "Imprisonment up to 6 MONTHS",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "CONSENTS",
+                "items": [
+                    {
+                        "parameter": "Sterility operation consent",
+                        "value": "BOTH husband AND wife",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "IVF/AI consent",
+                        "value": "THREE written consents (patient + spouse + donor)",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "PATIENT RIGHTS & DUTIES",
+                "items": [
+                    {
+                        "parameter": "Total patient rights",
+                        "value": "15 rights",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "Patient duties",
+                        "value": "3 main duties",
+                        "yield_rating": 1
+                    }
+                ]
+            },
+            {
+                "category_name": "EXCEPTIONS & CONDITIONS",
+                "items": [
+                    {
+                        "parameter": "Exceptions to professional secrecy",
+                        "value": "9 exceptions (I VENS COPS)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "parameter": "Valid reasons to withdraw from case",
+                        "value": "7 reasons",
+                        "yield_rating": 2
+                    },
+                    {
+                        "parameter": "Conditions for consultation",
+                        "value": "11 conditions",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "Duties regarding operations",
+                        "value": "9 duties",
+                        "yield_rating": 1
+                    },
+                    {
+                        "parameter": "Situations doctor can refuse treatment",
+                        "value": "15 situations",
+                        "yield_rating": 1
+                    }
+                ]
+            }
+        ],
+        "number_patterns": []
+    },
+    "consolidated_mnemonics": {
+        "title": "ALL MNEMONICS - QUICK REFERENCE",
+        "categories": [
+            {
+                "category_name": "IMC STRUCTURE & FUNCTIONS",
+                "emoji": "\ud83c\udfdb\ufe0f",
+                "mnemonics": [
+                    {
+                        "mnemonic": "ONE SEVEN EIGHT",
+                        "expansion": "ONE per state, ONE per university, ONE per state register, SEVEN elected, EIGHT nominated",
+                        "for_what": "Composition of Indian Medical Council",
+                        "yield_rating": 3
+                    },
+                    {
+                        "mnemonic": "MERAW",
+                        "expansion": "Medical register, Education standards, Recognition of foreign qualifications, Appeal handling, Warning notices",
+                        "for_what": "Five main functions of IMC",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "WARNING NOTICE",
+                "emoji": "\u26a0\ufe0f",
+                "mnemonics": [
+                    {
+                        "mnemonic": "6 A's",
+                        "expansion": "Adultery, Advertising, Abortion, Association, Addiction, Alcohol",
+                        "for_what": "Most important offences in Warning Notice",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "PRIVILEGED COMMUNICATION",
+                "emoji": "\ud83e\udd1d",
+                "mnemonics": [
+                    {
+                        "mnemonic": "I VENS COPS",
+                        "expansion": "Infectious diseases, VD, Employees, Notifiable diseases, Suspected crime, Courts, Own interest, Patient's interest, Suits",
+                        "for_what": "9 exceptions to professional secrecy",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "DISCIPLINARY PROCEEDINGS",
+                "emoji": "\u2696\ufe0f",
+                "mnemonics": [
+                    {
+                        "mnemonic": "RSPIN-HVV",
+                        "expansion": "Registrar, Sub-committee, Prima facie, Issue notice, Hearing, Vote on charge, Vote on punishment",
+                        "for_what": "Judicial procedure of State Medical Council",
+                        "yield_rating": 2
+                    },
+                    {
+                        "mnemonic": "DEF",
+                        "expansion": "Death, Error/fraud, Fault (misconduct)",
+                        "for_what": "Causes of erasure from medical register",
+                        "yield_rating": 2
+                    }
+                ]
+            },
+            {
+                "category_name": "NOTIFIABLE DISEASES",
+                "emoji": "\ud83d\udce2",
+                "mnemonics": [
+                    {
+                        "mnemonic": "SCCP-TMDY-F",
+                        "expansion": "Smallpox, Chickenpox, Cholera, Plague, Typhoid, Measles, Diphtheria, Yellow fever, Food poisoning",
+                        "for_what": "Communicable diseases to notify",
+                        "yield_rating": 2
+                    }
+                ]
+            },
+            {
+                "category_name": "PATIENT INFORMATION",
+                "emoji": "\ud83d\udccb",
+                "mnemonics": [
+                    {
+                        "mnemonic": "NRQD",
+                        "expansion": "Name, Residence, Qualifications, Date",
+                        "for_what": "Contents of State Medical Register",
+                        "yield_rating": 1
+                    }
+                ]
+            }
+        ]
+    },
+    "consolidated_comparisons": {
+        "title": "KEY COMPARISONS - DIFFERENTIATORS ONLY",
+        "comparisons": [
+            {
+                "title": "INDIAN vs FOREIGN QUALIFICATIONS",
+                "yield_rating": 3,
+                "concept_a": {
+                    "name": "Indian Qualifications",
+                    "key_points": [
+                        "First Schedule - Recognised by Indian universities",
+                        "Third Schedule Part I - Not yet recognised but can apply"
+                    ]
+                },
+                "concept_b": {
+                    "name": "Foreign Qualifications",
+                    "key_points": [
+                        "Second Schedule - Recognised outside India",
+                        "Third Schedule Part II - Not yet recognised but can apply"
+                    ],
+                    "yield_rating": 3
+                },
+                "key_difference": "First & Second = Recognised; Third = Not yet recognised but can apply for recognition"
+            },
+            {
+                "title": "THERAPEUTIC vs FORMAL RELATIONSHIP",
+                "yield_rating": 3,
+                "concept_a": {
+                    "name": "Therapeutic Relationship",
+                    "key_points": [
+                        "Doctor treating patient for illness",
+                        "Full duty of care and information sharing",
+                        "Regular patient care, treatment"
+                    ]
+                },
+                "concept_b": {
+                    "name": "Formal Relationship",
+                    "key_points": [
+                        "Third party refers for impartial examination",
+                        "NOT under obligation to provide information to patient",
+                        "Pre-employment, insurance, rape cases, medicolegal cases"
+                    ],
+                    "yield_rating": 3
+                },
+                "key_difference": "Therapeutic = Treat with full duty; Formal = Examine for third party, no obligation to inform patient"
+            },
+            {
+                "title": "MAJOR vs MINOR PATIENT (Secrecy)",
+                "yield_rating": 3,
+                "concept_a": {
+                    "name": "Major Patient",
+                    "key_points": [
+                        "Cannot disclose to parents/relatives without consent",
+                        "Even if parents/relatives pay fees",
+                        "Patient's consent required"
+                    ]
+                },
+                "concept_b": {
+                    "name": "Minor/Insane Patient",
+                    "key_points": [
+                        "Guardians/parents should be informed",
+                        "Guardian's consent needed for disclosure",
+                        "Guardian has right to information"
+                    ],
+                    "yield_rating": 3
+                },
+                "key_difference": "Major = Patient's consent; Minor/Insane = Guardian's consent and right to information"
+            },
+            {
+                "title": "UNDERTRIAL vs CONVICTED PRISONER (Secrecy)",
+                "yield_rating": 3,
+                "concept_a": {
+                    "name": "Undertrial Prisoner",
+                    "key_points": [
+                        "Has right not to permit disclosure",
+                        "Professional secrecy applies",
+                        "Cannot disclose without consent"
+                    ]
+                },
+                "concept_b": {
+                    "name": "Convicted Prisoner",
+                    "key_points": [
+                        "No right to prevent disclosure",
+                        "Professional secrecy does not apply",
+                        "Can disclose without consent"
+                    ],
+                    "yield_rating": 3
+                },
+                "key_difference": "Undertrial = Right to secrecy; Convicted = No right to secrecy"
+            }
+        ]
+    },
+    "mli_summary": {
+        "title": "MLI SUMMARY - WHAT EACH FINDING TELLS US",
+        "findings": [
+            {
+                "finding": "Penal Erasure from Register",
+                "tells_us": [
+                    "Called 'Professional Death Sentence'",
+                    "Deprives ALL privileges of registered practitioner",
+                    "Cannot practice medicine legally or issue certificates"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "finding": "Medical Records Not Maintained",
+                "tells_us": [
+                    "Indoor patient records must be kept for 3 YEARS",
+                    "Must be provided within 72 HOURS when requested",
+                    "Failure = serious professional misconduct"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "finding": "Unauthorised Red Cross Use",
+                "tells_us": [
+                    "Fine up to Rs. 500 + forfeiture of goods",
+                    "Only Army Medical Corps and Red Cross Society can use",
+                    "Medical practitioners PROHIBITED from use"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "finding": "S.39 CrPC Violation",
+                "tells_us": [
+                    "Doctor aware of serious crimes must report to Magistrate/police",
+                    "Serious crimes: murder, dacoity, waging war, helping escape",
+                    "Legal duty under CrPC"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "finding": "S.202 IPC Violation",
+                "tells_us": [
+                    "Intentionally omitting to inform police of offence",
+                    "Punishable with imprisonment up to 6 MONTHS",
+                    "Applies when doctor knows/has reason to believe offence committed"
+                ],
+                "yield_rating": 3
+            },
+            {
+                "finding": "Suicide Attempt Treatment",
+                "tells_us": [
+                    "NOT legally bound to report attempt",
+                    "But if person dies, must inform police",
+                    "Treatment gets priority over reporting"
+                ],
+                "yield_rating": 3
+            }
+        ]
+    },
+    "important_points": {
+        "title": "MOST IMPORTANT POINTS",
+        "total_count": 25,
+        "points": [
+            {
+                "text": "IMC has ONE member from each state, nominated by Central Govt in consultation with State Govt",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "IMC members serve for 5 YEARS (not 3 years)",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Medical Inspectors have NO POWER to interfere with conduct of training or examination (observers only)",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Appeal against State Council decision must be filed within 30 DAYS",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Indoor patient medical records must be maintained for 3 YEARS",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Medical records must be provided within 72 HOURS when requested",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Professional secrecy continues EVEN AFTER PATIENT HAS DIED (Declaration of Geneva Point 5)",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "The 6 A's of misconduct: Adultery, Advertising, Abortion, Association, Addiction, Alcohol",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Consent of BOTH husband AND wife required for operation resulting in sterility",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "IVF/AI requires THREE written consents: patient + spouse + donor",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Red Cross emblem unauthorised use: Fine up to Rs. 500 + forfeiture of goods (S.13, Geneva Convention Act 1960)",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "S.39 CrPC: Doctor aware of serious crimes (murder, dacoity, waging war) legally bound to report to nearest Magistrate/police",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "S.202 IPC: Intentionally omitting to inform police of offence = imprisonment up to 6 MONTHS",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Suicide attempt - NOT legally bound to report; but if person dies, must inform police",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "If patient is MAJOR, cannot disclose to parents/relatives without consent even if they pay fees",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Even in husband-wife case, facts about one must not be disclosed to other without consent",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Undertrial prisoner has right not to permit disclosure; Convicted prisoner has no such right",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Doctor does NOT guarantee cure or assured improvement",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Diagnostic error alone is NOT negligence (unless due to lack of care)",
+                "priority": "critical",
+                "yield_rating": 3
+            },
+            {
+                "text": "Doctor can withdraw from case after giving reasonable notice OR when asked by patient",
+                "priority": "high",
+                "yield_rating": 3
+            },
+            {
+                "text": "In police cases, doctor may give first aid/advice but NO doctor-patient relationship established",
+                "priority": "high",
+                "yield_rating": 3
+            },
+            {
+                "text": "Doctor may arbitrarily refuse treatment even if no other physician available (BUT Code of Ethics requires treating emergencies)",
+                "priority": "high",
+                "yield_rating": 3
+            },
+            {
+                "text": "Doctor must warn of drug dangers and functional impairment; liable for foreseeable injury to others (e.g., epileptic driving)",
+                "priority": "high",
+                "yield_rating": 3
+            },
+            {
+                "text": "Referring physician may be liable under 'negligent choice' doctrine if consultant incompetent",
+                "priority": "high",
+                "yield_rating": 3
+            },
+            {
+                "text": "9 exceptions to professional secrecy: I VENS COPS (Infectious diseases, VD, Employees, Notifiable diseases, Suspected crime, Courts, Own interest, Patient's interest, Suits)",
+                "priority": "high",
+                "yield_rating": 3
+            }
+        ]
+    },
+    "rapid_fire_qa": {
+        "title": "RAPID FIRE Q&A - TEST YOURSELF!",
+        "instructions": "Cover the ANSWER column. 5 seconds per question. GO!",
+        "total_questions": 60,
+        "categories": [
+            {
+                "category_name": "DEFINITIONS",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "What is Medical Ethics?",
+                        "answer": "Voluntarily self-imposed code of conduct by medical profession",
+                        "yield_rating": 1
+                    },
+                    {
+                        "question": "What is Serious Professional Misconduct?",
+                        "answer": "Conduct disgraceful/dishonourable; abuse of professional position",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "What is Professional Secrecy?",
+                        "answer": "Obligation to keep secret all about patient in professional work",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "What is Privileged Communication?",
+                        "answer": "Statement to authority due to duty to protect community/State",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "What is Duty?",
+                        "answer": "Obligation to diagnose/manage appropriately without unreasonable risk",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Another name for Penal Erasure?",
+                        "answer": "Professional Death Sentence",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "NUMBERS & TIMELINES",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "Indian Medical Degrees Act year?",
+                        "answer": "1916",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Indian Medical Council Act year?",
+                        "answer": "1956",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Geneva Convention Act year?",
+                        "answer": "1960",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "IMC members from each state?",
+                        "answer": "ONE (nominated by Central Govt)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "IMC members elected from State Registers?",
+                        "answer": "SEVEN",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "IMC members nominated by Central Govt?",
+                        "answer": "EIGHT",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "IMC term of office?",
+                        "answer": "5 YEARS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Appeal time limit after State Council decision?",
+                        "answer": "Within 30 DAYS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Medical records maintenance period?",
+                        "answer": "3 YEARS (indoor patients)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Medical records provision time?",
+                        "answer": "Within 72 HOURS when requested",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Total offences in Warning Notice?",
+                        "answer": "23 offences",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Declaration of Geneva pledges?",
+                        "answer": "11 pledges",
+                        "yield_rating": 1
+                    },
+                    {
+                        "question": "Red Cross unauthorised use penalty?",
+                        "answer": "Fine up to Rs. 500 + forfeiture",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "S.202 IPC penalty?",
+                        "answer": "Imprisonment up to 6 MONTHS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Sterility operation consent?",
+                        "answer": "BOTH husband AND wife",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "IVF/AI consent requirement?",
+                        "answer": "THREE written consents (patient + spouse + donor)",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "MNEMONICS",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "Mnemonic for IMC composition?",
+                        "answer": "ONE SEVEN EIGHT",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Expand ONE SEVEN EIGHT?",
+                        "answer": "ONE per state, ONE per university, ONE per state register, SEVEN elected, EIGHT nominated",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Mnemonic for IMC functions?",
+                        "answer": "MERAW",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Expand MERAW?",
+                        "answer": "Medical register, Education standards, Recognition, Appeal, Warning",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Mnemonic for Warning Notice offences?",
+                        "answer": "6 A's",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Expand 6 A's?",
+                        "answer": "Adultery, Advertising, Abortion, Association, Addiction, Alcohol",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Mnemonic for privileged communication?",
+                        "answer": "I VENS COPS",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Expand I VENS COPS?",
+                        "answer": "Infectious, VD, Employees, Notifiable, Suspected crime, Courts, Own interest, Patient's interest, Suits",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Mnemonic for disciplinary proceedings?",
+                        "answer": "RSPIN-HVV",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Expand RSPIN-HVV?",
+                        "answer": "Registrar, Sub-committee, Prima facie, Issue notice, Hearing, Vote charge, Vote punishment",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Mnemonic for erasure causes?",
+                        "answer": "DEF",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Expand DEF?",
+                        "answer": "Death, Error/fraud, Fault (misconduct)",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Mnemonic for notifiable diseases?",
+                        "answer": "SCCP-TMDY-F",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Expand SCCP-TMDY-F?",
+                        "answer": "Smallpox, Chickenpox, Cholera, Plague, Typhoid, Measles, Diphtheria, Yellow fever, Food poisoning",
+                        "yield_rating": 2
+                    }
+                ]
+            },
+            {
+                "category_name": "FUNCTIONS & STRUCTURES",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "What does First Schedule contain?",
+                        "answer": "Recognised qualifications by Indian universities",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "What does Second Schedule contain?",
+                        "answer": "Recognised qualifications granted outside India",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Medical Inspectors power?",
+                        "answer": "NO POWER to interfere with training/examination",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "When does duty arise?",
+                        "answer": "Examining, Accepting patient, Giving advice over phone",
+                        "yield_rating": 2
+                    },
+                    {
+                        "question": "Does doctor guarantee cure?",
+                        "answer": "NO - does not guarantee cure or improvement",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Is diagnostic error negligence?",
+                        "answer": "NO - unless due to lack of care",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "SPECIAL FEATURES",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "What is Penal Erasure called?",
+                        "answer": "Professional Death Sentence",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Effect of Penal Erasure?",
+                        "answer": "Deprives ALL privileges; cannot practice/issue certificates",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Who can use Red Cross emblem?",
+                        "answer": "Only Army Medical Corps and Red Cross Society",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Declaration of Geneva Point 5?",
+                        "answer": "Respect secrets EVEN AFTER PATIENT HAS DIED",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "COMPARISONS",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "Therapeutic vs Formal relationship?",
+                        "answer": "Therapeutic = Treat with full duty; Formal = Examine for third party, no obligation to inform",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Major vs Minor patient secrecy?",
+                        "answer": "Major = Patient's consent; Minor = Guardian's consent",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Undertrial vs Convicted prisoner secrecy?",
+                        "answer": "Undertrial = Right to secrecy; Convicted = No right",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "MLI (MEDICO-LEGAL IMPORTANCE)",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "S.39 CrPC tells us?",
+                        "answer": "Doctor must report serious crimes to Magistrate/police",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "S.202 IPC tells us?",
+                        "answer": "Omitting to inform police = imprisonment up to 6 months",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Suicide attempt reporting?",
+                        "answer": "NOT legally bound to report; but if dies, must inform",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Medical records not maintained tells us?",
+                        "answer": "Must keep 3 years; provide within 72 hours; failure = misconduct",
+                        "yield_rating": 3
+                    }
+                ]
+            },
+            {
+                "category_name": "KEY FACTS",
+                "emoji": "\ud83d\udcda",
+                "questions": [
+                    {
+                        "question": "Can disclose major patient info to parents who pay?",
+                        "answer": "NO - cannot disclose without patient consent",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Can disclose husband's info to wife?",
+                        "answer": "NO - not without consent",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Can doctor withdraw from case?",
+                        "answer": "YES - after reasonable notice OR when asked by patient",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Valid reasons to withdraw?",
+                        "answer": "7 reasons: Doctor sick, Patient malingering, Other remedies, Instructions ignored, Financial issues, Another practitioner, Intoxicants",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Police case creates relationship?",
+                        "answer": "NO - may give first aid but no relationship",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Must doctor accept all patients?",
+                        "answer": "NO - may arbitrarily refuse (BUT ethics requires treating emergencies)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Must warn of drug dangers?",
+                        "answer": "YES - known/foreseeable dangerous effects",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Liable for patient injuring others?",
+                        "answer": "YES - if failure to advise of risks (reasonable foreseeability)",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Must notify infectious diseases?",
+                        "answer": "YES - to Public Health authorities",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Poisoning case duty?",
+                        "answer": "Give immediate treatment + Assist police in determining type",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Can delegate operation?",
+                        "answer": "NO - must not delegate operation duty",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Swab count importance?",
+                        "answer": "Must ensure all swabs/instruments removed",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Must inform of material risks?",
+                        "answer": "YES - risks significant to patient's decision",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "Negligent choice doctrine?",
+                        "answer": "Referring physician liable if consultant incompetent",
+                        "yield_rating": 3
+                    },
+                    {
+                        "question": "X-ray in accidents?",
+                        "answer": "All accident cases (unless very minor) should be X-rayed",
+                        "yield_rating": 3
+                    }
+                ]
+            }
+        ]
+    },
+    "completion_footer": {
+        "title": "REVISION COMPLETE!",
+        "stats": {
+            "total_revision_time": "~5-8 minutes",
+            "rapid_blocks_covered": 21,
+            "numbers_reviewed": 40,
+            "mnemonics_reinforced": 8,
+            "qa_questions": 60
+        },
+        "next_step": "Practice MCQs to test application!",
+        "motivation": "You've got this! Go crush that exam!"
+    },
+    "base_dir": "C:\\MedAscend\\AI_part\\Data_generation_for_content"
+}
